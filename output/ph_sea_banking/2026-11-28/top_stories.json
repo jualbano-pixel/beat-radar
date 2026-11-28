@@ -1,0 +1,140 @@
+{
+  "top_stories": [
+    {
+      "title": "Indonesia central bank expects to keep benchmark rate at 6% in 2027: governor",
+      "source": "The Business Times Banking",
+      "date": "2026-11-25T05:32:18.000Z",
+      "summary": "It has raised interest rates by 125 basis points since May in a bid to put a floor under the falling rupiah",
+      "tags": [
+        "banking_regulation",
+        "banking_falling",
+        "banking_system",
+        "banking_driver_policy",
+        "banking_driver_market",
+        "banking_driver_institution",
+        "banking_driver_regional",
+        "banking_regulator"
+      ],
+      "priority_score": 15.1,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "Coin deposit machines back in January – BSP",
+      "source": "Inquirer Business",
+      "date": "2026-11-27T05:52:00.000Z",
+      "summary": "MANILA, Philippines — The Bangko Sentral ng Pilipinas (BSP) is targeting January 2027 for the return of its popular coin deposit machines, with plans to expand partnerships with financial institutions to give users more options in redeeming their account credits. Following the suspension of the program last year, th...",
+      "tags": [
+        "banking_deposits",
+        "banking_regulation",
+        "banking_rising",
+        "banking_system",
+        "banking_driver_policy",
+        "banking_regulator"
+      ],
+      "priority_score": 14.8,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_deposit_funding_signal",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "PH banks stand out in Asia as outlook ‘improving’",
+      "source": "Inquirer Business",
+      "date": "2026-11-27T02:22:00.000Z",
+      "summary": "MANILA, Philippines — Philippine banks are the only ones in emerging Asia-Pacific whose outlook is “improving,” as lenders show signs of recovery from sluggish economic growth and rising bad loans, Fitch Ratings said. In a report published on Thursday, the global debt watcher said the Philippines was an “outlier” am...",
+      "tags": [
+        "banking_lending",
+        "banking_rising",
+        "banking_system",
+        "banking_driver_institution",
+        "banking_driver_regional",
+        "banking_private_bank"
+      ],
+      "priority_score": 14.55,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because it shows banks changing behavior through lending, liquidity, risk appetite, or pricing."
+    },
+    {
+      "title": "BSP tightens watch on banks’ agri loans amid El Niño losses",
+      "source": "Inquirer Business",
+      "date": "2026-11-26T02:30:00.000Z",
+      "summary": "MANILA, Philippines — The Bangko Sentral ng Pilipinas (BSP) has stepped up monitoring of banks’ exposure to the agriculture sector amid the ongoing El Niño phenomenon, while keeping relief measures on standby for lenders hit hard by calamities. BSP Deputy Governor Lyn Javier said the central bank is working with the...",
+      "tags": [
+        "banking_lending",
+        "banking_risk",
+        "banking_regulation",
+        "banking_system",
+        "banking_driver_policy",
+        "banking_driver_institution",
+        "banking_regulator"
+      ],
+      "priority_score": 12.55,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_risk_signal",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "DOF works to bring climate funding",
+      "source": "Department of Finance",
+      "date": "2026-11-25T01:26:54.000Z",
+      "summary": "The Department of Finance (DOF) is beginning the implementation of the Third Readiness and Preparatory Support Programme for the Philippines (RPSP3), in partnership with the Global Green Growth Institute (GGGI), to bring in more global climate funding to the Philippines. Backed by a grant of approximately USD 6.78 m...",
+      "tags": [
+        "banking_funding",
+        "banking_regulation",
+        "banking_rising",
+        "banking_single_bank",
+        "banking_driver_policy",
+        "banking_regulator"
+      ],
+      "priority_score": 12.1,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_deposit_funding_signal",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "Eliminating out-of-pocket hospital bills reduces aid-reliance, senator says",
+      "source": "BusinessWorld Banking",
+      "date": "2026-11-27T08:43:23.000Z",
+      "summary": "Strengthening the broader zero balance billing provision under the Philippines’ Universal Health Care framework will reduce the funding…",
+      "tags": [
+        "banking_funding",
+        "banking_risk",
+        "banking_single_bank",
+        "banking_driver_institution",
+        "banking_private_bank"
+      ],
+      "priority_score": 8.3,
+      "priority_reasons": [
+        "banking_weak_cluster_signal",
+        "banking_risk_signal",
+        "banking_deposit_funding_signal",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because provisioning, NPLs, exposure, or stress signals reveal whether banks are protecting balance sheets or still leaning into growth."
+    }
+  ],
+  "secondary_signals": []
+}

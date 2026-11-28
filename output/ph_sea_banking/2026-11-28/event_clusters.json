@@ -1,0 +1,171 @@
+[
+  {
+    "cluster_id": "banking_001",
+    "cluster_kind": "same_event",
+    "lead_story_id": "65115ea51d13",
+    "story_count": 1,
+    "story_ids": [
+      "65115ea51d13"
+    ],
+    "story_titles": [
+      "Coin deposit machines back in January – BSP"
+    ],
+    "associated_stories": [
+      {
+        "id": "65115ea51d13",
+        "title": "Coin deposit machines back in January – BSP",
+        "url": "https://business.inquirer.net/623079/coin-deposit-machines-back-in-january-bsp",
+        "source": "Inquirer Business",
+        "published_at": "2026-11-27T05:52:00.000Z"
+      }
+    ],
+    "entities": [
+      "regulator"
+    ],
+    "event_label": "Deposits are still growing",
+    "compression_line": "The grouped stories point to deposit movement that could change funding cost, liquidity, or competitive behavior.",
+    "priority_score": 60,
+    "editorial_bucket": "structural_trend",
+    "cluster_type": "event",
+    "cluster_classification": "secondary",
+    "supporting_story_ids": []
+  },
+  {
+    "cluster_id": "banking_002",
+    "cluster_kind": "same_event",
+    "lead_story_id": "b995a0eb3db5",
+    "story_count": 1,
+    "story_ids": [
+      "b995a0eb3db5"
+    ],
+    "story_titles": [
+      "Indonesia central bank expects to keep benchmark rate at 6% in 2027: governor"
+    ],
+    "associated_stories": [
+      {
+        "id": "b995a0eb3db5",
+        "title": "Indonesia central bank expects to keep benchmark rate at 6% in 2027: governor",
+        "url": "https://www.businesstimes.com.sg/international/asean/indonesia-central-bank-expects-keep-benchmark-rate-6-2027-governor",
+        "source": "The Business Times Banking",
+        "published_at": "2026-11-25T05:32:18.000Z"
+      }
+    ],
+    "entities": [
+      "regulator"
+    ],
+    "event_label": "Credit rules are moving onto the watchlist",
+    "compression_line": "Loan rules and regulatory signals are putting credit discipline back on the banking desk's watchlist.",
+    "priority_score": 64,
+    "editorial_bucket": "structural_trend",
+    "cluster_type": "event",
+    "cluster_classification": "secondary",
+    "supporting_story_ids": []
+  },
+  {
+    "cluster_id": "banking_003",
+    "cluster_kind": "same_event",
+    "lead_story_id": "05132109cd2f",
+    "story_count": 1,
+    "story_ids": [
+      "05132109cd2f"
+    ],
+    "story_titles": [
+      "DOF works to bring climate funding"
+    ],
+    "associated_stories": [
+      {
+        "id": "05132109cd2f",
+        "title": "DOF works to bring climate funding",
+        "url": "https://www.dof.gov.ph/dof-works-to-bring-climate-funding",
+        "source": "Department of Finance",
+        "published_at": "2026-11-25T01:26:54.000Z"
+      }
+    ],
+    "entities": [
+      "regulator"
+    ],
+    "event_label": "Funding costs are pressing margins",
+    "compression_line": "Loan rules and regulatory signals are putting credit discipline back on the banking desk's watchlist.",
+    "priority_score": 48,
+    "editorial_bucket": "structural_trend",
+    "cluster_type": "event",
+    "cluster_classification": "secondary",
+    "supporting_story_ids": []
+  },
+  {
+    "cluster_id": "banking_004",
+    "cluster_kind": "same_event",
+    "lead_story_id": "a57be9adaf30",
+    "story_count": 2,
+    "story_ids": [
+      "a57be9adaf30",
+      "a4c824f3ac85"
+    ],
+    "story_titles": [
+      "PH banks stand out in Asia as outlook ‘improving’",
+      "BSP tightens watch on banks’ agri loans amid El Niño losses"
+    ],
+    "associated_stories": [
+      {
+        "id": "a57be9adaf30",
+        "title": "PH banks stand out in Asia as outlook ‘improving’",
+        "url": "https://business.inquirer.net/623008/ph-banks-stand-out-in-asia-as-outlook-improving",
+        "source": "Inquirer Business",
+        "published_at": "2026-11-27T02:22:00.000Z"
+      },
+      {
+        "id": "a4c824f3ac85",
+        "title": "BSP tightens watch on banks’ agri loans amid El Niño losses",
+        "url": "https://business.inquirer.net/622865/bsp-tightens-watch-on-banks-agri-loans-amid-el-nino-losses",
+        "source": "Inquirer Business",
+        "published_at": "2026-11-26T02:30:00.000Z"
+      }
+    ],
+    "entities": [
+      "private_bank",
+      "regulator"
+    ],
+    "event_label": "Risk is starting to surface",
+    "compression_line": "Bad-loan and borrower-capacity signals suggest risk is beginning to surface beneath still-active lending.",
+    "priority_score": 60,
+    "editorial_bucket": "structural_trend",
+    "cluster_type": "pattern",
+    "cluster_classification": "secondary",
+    "primary_theme_id": "risk_surface",
+    "primary_theme_label": "Risk is starting to surface",
+    "supporting_story_ids": [
+      "a4c824f3ac85"
+    ]
+  },
+  {
+    "cluster_id": "banking_005",
+    "cluster_kind": "same_event",
+    "lead_story_id": "988c9cef5a95",
+    "story_count": 1,
+    "story_ids": [
+      "988c9cef5a95"
+    ],
+    "story_titles": [
+      "Eliminating out-of-pocket hospital bills reduces aid-reliance, senator says"
+    ],
+    "associated_stories": [
+      {
+        "id": "988c9cef5a95",
+        "title": "Eliminating out-of-pocket hospital bills reduces aid-reliance, senator says",
+        "url": "https://bworldonline.com/the-nation/2026/11/27/797294/eliminating-out-of-pocket-hospital-bills-reduces-aid-reliance-senator-says",
+        "source": "BusinessWorld Banking",
+        "published_at": "2026-11-27T08:43:23.000Z"
+      }
+    ],
+    "entities": [
+      "private_bank"
+    ],
+    "event_label": "Risk is starting to surface",
+    "compression_line": "Bad-loan and borrower-capacity signals suggest risk is beginning to surface beneath still-active lending.",
+    "priority_score": 32,
+    "editorial_bucket": "context_watch",
+    "cluster_type": "event",
+    "cluster_classification": "watch",
+    "supporting_story_ids": []
+  }
+]
