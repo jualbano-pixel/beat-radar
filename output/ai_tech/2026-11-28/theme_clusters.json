@@ -1,0 +1,391 @@
+[
+  {
+    "theme_id": "enterprise_technology",
+    "theme_label": "enterprise technology adoption",
+    "theme_summary": "enterprise technology adoption is the shared editorial thread across 17 related stories. The strongest signal is enterprise adoption pressure rising.",
+    "story_count": 17,
+    "cluster_ids": [],
+    "story_ids": [
+      "ecbae4212ba3",
+      "ec2251ce13b3",
+      "500f4960a4d2",
+      "6f63732b535d",
+      "af492be500a4",
+      "66e7f24c2a5b",
+      "f6b558250f61",
+      "d3d44a20e0a2",
+      "53d809d7420a",
+      "99be0c0a7e07",
+      "b43ef08ac3ed",
+      "9092d5eb66f2",
+      "37e4452e64c8",
+      "caa9073cefb4",
+      "981785a01550",
+      "34e7d6261520",
+      "fc87a45dcfbf"
+    ],
+    "associated_stories": [
+      {
+        "id": "66e7f24c2a5b",
+        "title": "Choosing the Best ERP Software for Enterprise AI Deployment in Singapore’s Engineering Industry",
+        "url": "https://e27.co/erp-software-enterprise-ai-deployment-engineering-industry-singapore-20261126",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-11-27T00:00:12.000Z"
+      },
+      {
+        "id": "af492be500a4",
+        "title": "AI-powered customer service platform bags fourth international award",
+        "url": "https://www.philstar.com/technology/2026/11/28/2573262/ai-powered-customer-service-platform-bags-fourth-international-award",
+        "source": "Philippine Star Business AI/Tech",
+        "published_at": "2026-11-28T08:37:00.000Z"
+      },
+      {
+        "id": "500f4960a4d2",
+        "title": "Plastering House Bill 11014 against real world AI workflows",
+        "url": "https://technology.inquirer.net/150617/plastering-house-bill-11014-against-real-world-ai-workflows",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-24T21:18:10.000Z"
+      },
+      {
+        "id": "6f63732b535d",
+        "title": "AI use rises in PH amid Asean push, Pax Silica protests",
+        "url": "https://technology.inquirer.net/150462/ai-use-rises-in-ph-amid-asean-push-pax-silica-protests",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-18T07:59:18.000Z"
+      },
+      {
+        "id": "b43ef08ac3ed",
+        "title": "Astra for Law leads in legal intelligence",
+        "url": "https://openai.com/index/astra-law-6-2",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-17T00:00:00.000Z"
+      },
+      {
+        "id": "caa9073cefb4",
+        "title": "ChatGPT Enterprise now available in AWS Marketplace",
+        "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-09T19:00:00.000Z"
+      },
+      {
+        "id": "981785a01550",
+        "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
+        "url": "https://openai.com/index/devrev-enterprise-self-service",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-04T00:00:00.000Z"
+      },
+      {
+        "id": "53d809d7420a",
+        "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+        "url": "https://openai.com/business/customer-stories/sumitomo-life",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-18T08:00:00.000Z"
+      },
+      {
+        "id": "34e7d6261520",
+        "title": "How Cisco defends at machine speed with OpenAI",
+        "url": "https://openai.com/index/cisco-cyber",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-03T08:00:00.000Z"
+      },
+      {
+        "id": "fc87a45dcfbf",
+        "title": "Heimstaden is changing residential real estate management with AI",
+        "url": "https://openai.com/index/heimstaden",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-03T08:00:00.000Z"
+      },
+      {
+        "id": "99be0c0a7e07",
+        "title": "Managing frontier AI risk: From training to deployment",
+        "url": "https://openai.com/index/managing-frontier-ai-risk",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-18T06:00:00.000Z"
+      },
+      {
+        "id": "9092d5eb66f2",
+        "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+        "url": "https://openai.com/index/singapore-airlines-travel-work",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-10T08:00:00.000Z"
+      },
+      {
+        "id": "37e4452e64c8",
+        "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+        "url": "https://openai.com/index/cogent-security",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-10T00:00:00.000Z"
+      },
+      {
+        "id": "f6b558250f61",
+        "title": "In Southeast Asia, collateral isn’t always collateral: The startup gap in vehicle-title lending",
+        "url": "https://e27.co/in-southeast-asia-collateral-isnt-always-collateral-the-startup-gap-in-vehicle-title-lending-20261123",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-11-26T04:00:42.000Z"
+      },
+      {
+        "id": "ec2251ce13b3",
+        "title": "Telco reintroduces zero lock-in postpaid plans",
+        "url": "https://technology.inquirer.net/150620/telco-reintroduces-zero-lock-in-postpaid-plans",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-25T08:23:11.000Z"
+      },
+      {
+        "id": "ecbae4212ba3",
+        "title": "SAP weighs cutting at least 10,000 positions in AI restructuring",
+        "url": "https://bworldonline.com/bloomberg/2026/11/27/797239/sap-weighs-cutting-at-least-10000-positions-in-ai-restructuring",
+        "source": "BusinessWorld AI/Tech",
+        "published_at": "2026-11-27T02:29:59.000Z"
+      },
+      {
+        "id": "d3d44a20e0a2",
+        "title": "OpenAI made AI mention data free. In Southeast Asia, that changes less than it first appears",
+        "url": "https://e27.co/openai-made-ai-mention-data-free-in-southeast-asia-that-changes-less-than-it-first-appears-20261123",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-11-25T04:00:50.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "developing_pattern",
+      "policy_regulatory_move",
+      "market_signal"
+    ],
+    "dominant_angle_signals": [
+      "enterprise adoption pressure rising",
+      "investment caution showing",
+      "demand still unproven"
+    ],
+    "top_story_refs": [
+      "66e7f24c2a5b",
+      "af492be500a4",
+      "500f4960a4d2"
+    ]
+  },
+  {
+    "theme_id": "data_centers_infrastructure",
+    "theme_label": "data centers and digital infrastructure",
+    "theme_summary": "data centers and digital infrastructure is the shared editorial thread across 6 related stories. The strongest signal is infrastructure lag visible.",
+    "story_count": 6,
+    "cluster_ids": [],
+    "story_ids": [
+      "06c1374fcc99",
+      "f4672bead40f",
+      "ef02d096cf97",
+      "ef83b8dc18b1",
+      "2e34e84f0999",
+      "25fa4dd18ec7"
+    ],
+    "associated_stories": [
+      {
+        "id": "ef02d096cf97",
+        "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
+        "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it",
+        "source": "TechCrunch AI",
+        "published_at": "2026-11-25T15:41:43.000Z"
+      },
+      {
+        "id": "f4672bead40f",
+        "title": "US chip curbs split China’s AI field into owners and renters",
+        "url": "https://e27.co/us-chip-curbs-split-chinas-ai-field-into-owners-and-renters-20261125",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-11-25T09:17:01.000Z"
+      },
+      {
+        "id": "06c1374fcc99",
+        "title": "Microsoft Outlook outage: perils of relying on big tech",
+        "url": "https://technology.inquirer.net/150382/microsoft-outlook-outage-perils-of-relying-on-big-tech",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-13T20:29:36.000Z"
+      },
+      {
+        "id": "ef83b8dc18b1",
+        "title": "Google Cloud launches Gemini for healthcare.",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare",
+        "source": "Google AI Blog",
+        "published_at": "2026-11-10T13:00:00.000Z"
+      },
+      {
+        "id": "2e34e84f0999",
+        "title": "Kuken Industries searches 70 years of drawings in minutes",
+        "url": "https://openai.com/index/kuken",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-09T08:00:00.000Z"
+      },
+      {
+        "id": "25fa4dd18ec7",
+        "title": "Setting a new standard for responsible AI infrastructure",
+        "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-05T02:00:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "developing_pattern",
+      "execution_consequence",
+      "policy_regulatory_move"
+    ],
+    "dominant_angle_signals": [
+      "infrastructure lag visible",
+      "enterprise adoption pressure rising",
+      "regulation moving ahead of capacity"
+    ],
+    "top_story_refs": [
+      "ef02d096cf97",
+      "f4672bead40f",
+      "06c1374fcc99"
+    ]
+  },
+  {
+    "theme_id": "cybersecurity_resilience",
+    "theme_label": "cybersecurity and resilience",
+    "theme_summary": "cybersecurity and resilience is the shared editorial thread across 4 related stories. The strongest signal is cyber risk affecting operations.",
+    "story_count": 4,
+    "cluster_ids": [],
+    "story_ids": [
+      "d51f5a3b1eaf",
+      "a63885f15ea4",
+      "a3433e936d2c",
+      "945f879ef3a4"
+    ],
+    "associated_stories": [
+      {
+        "id": "a63885f15ea4",
+        "title": "Cybersecurity in the Age of AI",
+        "url": "https://technology.inquirer.net/150393/cybersecurity-in-the-age-of-ai",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-14T09:13:28.000Z"
+      },
+      {
+        "id": "a3433e936d2c",
+        "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
+        "url": "https://openai.com/index/daybreak-red-aws-govcloud",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-04T07:00:00.000Z"
+      },
+      {
+        "id": "d51f5a3b1eaf",
+        "title": "Ransomware attacks in PHL doubled in November as hackers harness AI",
+        "url": "https://bworldonline.com/technology/2026/11/27/797269/ransomware-attacks-in-phl-doubled-in-november-as-hackers-harness-ai",
+        "source": "BusinessWorld AI/Tech",
+        "published_at": "2026-11-27T06:59:00.000Z"
+      },
+      {
+        "id": "945f879ef3a4",
+        "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+        "url": "https://openai.com/index/dan-driscoll-joins-openai",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-02T00:00:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "policy_regulatory_move"
+    ],
+    "dominant_angle_signals": [
+      "cyber risk affecting operations",
+      "safety pressure building",
+      "local operators exposed"
+    ],
+    "top_story_refs": [
+      "a63885f15ea4",
+      "a3433e936d2c",
+      "d51f5a3b1eaf"
+    ]
+  },
+  {
+    "theme_id": "telecom_connectivity",
+    "theme_label": "connectivity buildout",
+    "theme_summary": "connectivity buildout is the shared editorial thread across 3 related stories. The strongest signal is infrastructure lag visible.",
+    "story_count": 3,
+    "cluster_ids": [],
+    "story_ids": [
+      "9504dd51060d",
+      "31d4b81429da",
+      "1b5eefd26960"
+    ],
+    "associated_stories": [
+      {
+        "id": "31d4b81429da",
+        "title": "5G coverage expanded in CAMANAVA for TNT",
+        "url": "https://technology.inquirer.net/150648/5g-coverage-expanded-in-camanava-for-tnt",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-26T09:01:23.000Z"
+      },
+      {
+        "id": "9504dd51060d",
+        "title": "PH telco: 5G mobile data usage breaches 5,029 petabytes",
+        "url": "https://technology.inquirer.net/150687/ph-telco-5g-mobile-data-usage-breaches-5029-petabytes",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-28T19:21:50.000Z"
+      },
+      {
+        "id": "1b5eefd26960",
+        "title": "A local company won a global award for noise-cancelling innovation",
+        "url": "https://technology.inquirer.net/150574/a-local-company-won-a-global-award-for-noise-cancelling-innovation",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-22T19:43:41.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "local_business_relevance",
+      "developing_pattern"
+    ],
+    "dominant_angle_signals": [
+      "infrastructure lag visible",
+      "connectivity buildout changing access",
+      "local operators exposed"
+    ],
+    "top_story_refs": [
+      "31d4b81429da",
+      "9504dd51060d",
+      "1b5eefd26960"
+    ]
+  },
+  {
+    "theme_id": "digital_policy_regulation",
+    "theme_label": "digital policy and regulation",
+    "theme_summary": "digital policy and regulation is the shared editorial thread across 3 related stories. The strongest signal is enterprise adoption pressure rising.",
+    "story_count": 3,
+    "cluster_ids": [],
+    "story_ids": [
+      "79b91e6e0af5",
+      "df180fa62684",
+      "fa2749597e39"
+    ],
+    "associated_stories": [
+      {
+        "id": "79b91e6e0af5",
+        "title": "DEFA 2026: Three ways it benefits Filipinos",
+        "url": "https://technology.inquirer.net/150411/defa-2026-three-ways-it-benefits-filipinos",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-14T17:56:26.000Z"
+      },
+      {
+        "id": "df180fa62684",
+        "title": "Why Chillaccount Leads AI Accounting Software for Import and Export Business in Malaysia",
+        "url": "https://e27.co/ai-accounting-software-import-export-malaysia-chillaccount-20261126",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-11-26T08:48:45.000Z"
+      },
+      {
+        "id": "fa2749597e39",
+        "title": "Best HRMS for Rostering in Singapore: Compliance, Cost Control, and AI Leverage",
+        "url": "https://e27.co/best-hrms-for-rostering-singapore-chillhris-20261125",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-11-25T11:21:14.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "policy_regulatory_move"
+    ],
+    "dominant_angle_signals": [
+      "enterprise adoption pressure rising",
+      "policy pressure building",
+      "investment caution showing"
+    ],
+    "top_story_refs": [
+      "79b91e6e0af5",
+      "df180fa62684",
+      "fa2749597e39"
+    ]
+  }
+]
