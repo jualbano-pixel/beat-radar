@@ -1,5 +1,119 @@
 [
   {
+    "title": "What do you think of Novitec’s version of the Ferrari 12Cilindri?",
+    "source": "TopGear Philippines",
+    "date": "2026-11-29T03:18:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "It’s been 13 years, and ‘GTA V’ is still surprising us",
+    "source": "TopGear Philippines",
+    "date": "2026-11-29T03:18:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "‘Grand Theft Auto IV’ review: The evolution of an open-world classic",
+    "source": "TopGear Philippines",
+    "date": "2026-11-29T03:18:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "This Bentley Torcal by FRGMT looks straight out of Gotham",
+    "source": "TopGear Philippines",
+    "date": "2026-11-29T03:18:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "‘Grand Theft Auto: San Andreas’ had the impossible task of following ‘Vice City’",
+    "source": "TopGear Philippines",
+    "date": "2026-11-28T05:36:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Hot Wheels’ 2026 F1 grid is now complete with the addition of Audi and Cadillac",
+    "source": "TopGear Philippines",
+    "date": "2026-11-28T05:27:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "‘Grand Theft Auto: Vice City’ was where Rockstar really found its groove",
+    "source": "TopGear Philippines",
+    "date": "2026-11-28T00:12:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "A closer look at the extra-large BYD Seagull",
+    "source": "TopGear Philippines",
+    "date": "2026-11-27T07:39:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Specs, prices, features: Everything you need to know about the iCaur V27",
+    "source": "TopGear Philippines",
+    "date": "2026-11-27T07:02:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Behold, the new Honda Avancier in the metal",
+    "source": "TopGear Philippines",
+    "date": "2026-11-27T05:55:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "The all-new Nissan NX7 PHEV has officially been unveiled",
+    "source": "TopGear Philippines",
+    "date": "2026-11-27T03:19:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "F1 x Nike: The Swoosh enters the pinnacle of motorsport with exciting plans for 2027",
+    "source": "TopGear Philippines",
+    "date": "2026-11-26T04:17:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "The all-new Suzuki Ignis is the brand’s first small BEV",
+    "source": "TopGear Philippines",
+    "date": "2026-11-26T02:21:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Gordon Ramsay will be the new host of ‘Top Gear TV’ when it returns in 2028",
+    "source": "TopGear Philippines",
+    "date": "2026-11-26T01:04:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "8 Limited-edition beep cards and where to get them",
+    "source": "TopGear Philippines",
+    "date": "2026-11-25T09:47:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "The all-new, tech-loaded CFMoto 150SC-F lands in PH priced at P131.7k",
+    "source": "TopGear Philippines",
+    "date": "2026-11-25T09:25:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "BYD and ACMobility sign five-year distributorship extension",
+    "source": "TopGear Philippines",
+    "date": "2026-11-25T05:52:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Is a low-floor Toyota Hilux the pickup you’ve been waiting for?",
+    "source": "TopGear Philippines",
+    "date": "2026-11-25T03:39:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Toyota slammed this Hilux and sent it 1,000 years into the future",
+    "source": "TopGear Philippines",
+    "date": "2026-11-25T01:22:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
     "title": "Merrell Launches Limited-Edition Hiking Boot Inspired By Jeep 4x4s",
     "source": "CarGuide PH",
     "date": "2023-09-25T01:46:00.000Z",
@@ -150,525 +264,519 @@
     "reason_dropped": "dropped_time_mode"
   },
   {
-    "title": "Business leaders: PH must not miss Luzon Economic Corridor opportunity",
+    "title": "CAB lowers fuel surcharge; cheaper plane tickets ahead",
     "source": "Inquirer Business",
-    "date": "2026-11-23T00:50:52.000Z",
+    "date": "2026-11-28T02:22:00.000Z",
+    "reason_dropped": "hard_excluded_event_promo"
+  },
+  {
+    "title": "Poll: November inflation seen cooling to 7.6%",
+    "source": "Inquirer Business",
+    "date": "2026-11-30T02:18:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Metrobank stays steady through the storm",
+    "title": "BSP: PH business sentiment deteriorated sharply in Oct",
     "source": "Inquirer Business",
-    "date": "2026-11-22T02:15:00.000Z",
+    "date": "2026-11-30T02:16:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Preserving family wealth is the next-generation test, says Sun Life",
+    "title": "Megawide eyes P2-billion earnings in 2027",
     "source": "Inquirer Business",
-    "date": "2026-11-22T02:10:00.000Z",
+    "date": "2026-11-30T02:14:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "AI to reshape banking landscape, challenge customer loyalty",
+    "title": "DOE seeks challengers to Mindanao coal mine proposal",
     "source": "Inquirer Business",
-    "date": "2026-11-22T02:05:00.000Z",
+    "date": "2026-11-30T02:10:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PH, Malaysia central banks strengthen collaboration",
+    "title": "BFAR teams up with Singapore firm for crayfish hatchery",
     "source": "Inquirer Business",
-    "date": "2026-11-22T02:00:00.000Z",
+    "date": "2026-11-30T02:08:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Negros Oriental eyes Korean solar, battery tech for energy resiliency",
+    "title": "Can AI make banking more human? Security Bank thinks so",
     "source": "Inquirer Business",
-    "date": "2026-11-21T22:09:16.000Z",
+    "date": "2026-11-30T02:06:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Will your home grow old with you?",
+    "title": "IPOPHL asks Senate for tougher law vs counterfeits",
     "source": "Inquirer Business",
-    "date": "2026-11-21T11:57:52.000Z",
+    "date": "2026-11-30T02:04:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Three SM Supermalls named among the world’s 100 best; SM Mall of Asia ranked No. 1 in the Philippines",
+    "title": "Warning: Are you being played at this year’s planning session?",
     "source": "Inquirer Business",
-    "date": "2026-11-21T11:20:45.000Z",
+    "date": "2026-11-30T02:04:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "10-mo PH dollar deficit breaks past ’26 ceiling",
+    "title": "What is the relationship between entrepreneurship and management?",
     "source": "Inquirer Business",
-    "date": "2026-11-21T02:30:00.000Z",
+    "date": "2026-11-30T02:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Quality gov’t spending needed to arrest weakening growth",
+    "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
     "source": "Inquirer Business",
-    "date": "2026-11-21T02:28:00.000Z",
+    "date": "2026-11-29T08:12:19.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ICTSI selloff drags PSEi to 6-year low",
+    "title": "Mandarin Oriental: Like an old friend with a new story to tell",
     "source": "Inquirer Business",
-    "date": "2026-11-21T02:26:00.000Z",
+    "date": "2026-11-29T02:05:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Hotel101 signs up for 606-room project in Johor Bahru, Malaysia",
+    "title": "NGOs grapple with financial, operational constraints",
     "source": "Inquirer Business",
-    "date": "2026-11-21T02:22:00.000Z",
+    "date": "2026-11-29T02:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Figaro Culinary opens P1-B tender offer",
+    "title": "Dole steps in to ease AirAsia retrenchment row",
     "source": "Inquirer Business",
-    "date": "2026-11-21T02:20:00.000Z",
+    "date": "2026-11-28T05:42:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "SSI’s 9-mo earnings down 37% to P404M",
+    "title": "PH exports hit record high in Oct, but trade gap still widened",
     "source": "Inquirer Business",
-    "date": "2026-11-21T02:18:00.000Z",
+    "date": "2026-11-28T02:24:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "FedEX beefs up trans-Pacific air cargo network",
+    "title": "Hotel101 enters India with $64.4-M project",
     "source": "Inquirer Business",
-    "date": "2026-11-21T02:16:00.000Z",
+    "date": "2026-11-28T02:20:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Free trade pact with Chile covers all current PH exports",
+    "title": "ACEN to beef up power capacity amid El Niño",
     "source": "Inquirer Business",
-    "date": "2026-11-21T02:14:00.000Z",
+    "date": "2026-11-28T02:18:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Maharlika to invest up to P900M in Tubig Pilipinas",
+    "title": "Dominion Holdings expects green light for Tampakan by Q1 2027",
     "source": "Inquirer Business",
-    "date": "2026-11-21T02:12:00.000Z",
+    "date": "2026-11-28T02:16:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Manila in nuclear energy talks with US, Russia, Canada",
+    "title": "Work starts on 1st PH port for offshore wind dev’t",
     "source": "Inquirer Business",
-    "date": "2026-11-21T02:10:00.000Z",
+    "date": "2026-11-28T02:12:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Cebu property stands firm against the headwinds",
+    "title": "Mineral output value surged 46% in Jan-Sept",
     "source": "Inquirer Business",
-    "date": "2026-11-20T23:10:48.000Z",
+    "date": "2026-11-28T02:10:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "The cheapest is not always the most affordable",
+    "title": "NTC logs no overdue FOI requests in nearly 10 years",
     "source": "Inquirer Business",
-    "date": "2026-11-20T23:09:44.000Z",
+    "date": "2026-11-27T20:55:31.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "The Galleon: Designed for work, made for living",
+    "title": "ICTSI jumps 7.27%, powers PSEi above 5,600",
     "source": "Inquirer Business",
-    "date": "2026-11-20T23:05:33.000Z",
+    "date": "2026-11-27T18:00:39.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Rockwell sustains strong growth amid headwinds",
+    "title": "SSS pensioners to get 13th month pay on Dec. 1, 4",
     "source": "Inquirer Business",
-    "date": "2026-11-20T23:05:05.000Z",
+    "date": "2026-11-27T17:58:29.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "LGUs that missed targets may lose incentives — DBM",
+    "title": "PCCI seeks more container yards, lower shipping charges",
     "source": "Inquirer Business",
-    "date": "2026-11-20T20:29:24.000Z",
+    "date": "2026-11-27T17:43:40.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DOF eyes faster passage of multinational minimum tax bill",
+    "title": "DA, UPLB link systems to sharpen crop estimates",
     "source": "Inquirer Business",
-    "date": "2026-11-20T20:14:06.000Z",
+    "date": "2026-11-27T16:58:32.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ICTSI sell-off drags PSEi to 6-year low",
+    "title": "DBP to provide Manila gov’t with digital payment system",
     "source": "Inquirer Business",
-    "date": "2026-11-20T20:01:58.000Z",
+    "date": "2026-11-27T16:35:09.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "A celebration of excellence and partnership at Solaire Resort’s first Suppliers’ Night Gala",
+    "title": "No flight disruptions despite job cuts—AirAsia PH",
     "source": "Inquirer Business",
-    "date": "2026-11-20T18:48:17.000Z",
+    "date": "2026-11-27T12:39:45.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Marcos wraps Apec with Chile trade pact, pledges",
+    "title": "Meralco ordered to refund P1.99B to consumers",
     "source": "Inquirer Business",
-    "date": "2026-11-20T16:13:55.000Z",
+    "date": "2026-11-27T09:44:07.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Maharlika to invest up to P900M in Tubig Pilipinas",
+    "title": "Coin deposit machines back in January – BSP",
     "source": "Inquirer Business",
-    "date": "2026-11-20T16:12:28.000Z",
+    "date": "2026-11-27T05:52:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Marcos bags $87M investment pledge from Chinese firm",
+    "title": "AirAsia slashes PH workforce",
     "source": "Inquirer Business",
-    "date": "2026-11-20T15:58:43.000Z",
+    "date": "2026-11-27T02:28:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Metrobank helps businesses with payments and collections as their operations grow with Metrobank Business Online Solutions",
+    "title": "Penalty relief granted to first-time stock offers",
     "source": "Inquirer Business",
-    "date": "2026-11-20T14:50:54.000Z",
+    "date": "2026-11-27T02:26:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Biz groups vow to back Ligon’s tax compliance push",
+    "title": "SN Aboitiz Power to supply Jollibee with green energy",
     "source": "Inquirer Business",
-    "date": "2026-11-20T11:01:26.000Z",
+    "date": "2026-11-27T02:24:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Red alert hits Visayas power grid anew",
+    "title": "PH banks stand out in Asia as outlook ‘improving’",
     "source": "Inquirer Business",
-    "date": "2026-11-20T10:46:06.000Z",
+    "date": "2026-11-27T02:22:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Fitch warns of higher bank risks under BSP capital plan",
+    "title": "Allianz bets on diversified global investments",
     "source": "Inquirer Business",
-    "date": "2026-11-20T02:32:00.000Z",
+    "date": "2026-11-27T02:20:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Peso may slide to 66:$1 in 2027 – UBS",
+    "title": "Biz groups: Review contracts policy",
     "source": "Inquirer Business",
-    "date": "2026-11-20T02:30:00.000Z",
+    "date": "2026-11-27T02:18:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PH eyes $500M from retail dollar bond market comeback",
+    "title": "Metro Pacific water treatment plant in Iloilo goes online",
     "source": "Inquirer Business",
-    "date": "2026-11-20T02:28:00.000Z",
+    "date": "2026-11-27T02:16:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DBP lends P100M to Cagayan Valley farmers’ cooperative",
-    "source": "Inquirer Business",
-    "date": "2026-11-20T02:26:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "USDA expects PH baby food retail sales to reach $29M by 2030",
-    "source": "Inquirer Business",
-    "date": "2026-11-20T02:24:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "SM Prime expands office portfolio with Nuvali tower",
-    "source": "Inquirer Business",
-    "date": "2026-11-20T02:22:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Phinma vows to be ‘a force for good’",
+    "title": "Turning exports as major growth driver to take time – DEPDev",
     "source": "Philstar Business",
-    "date": "2026-11-22T16:00:00.000Z",
+    "date": "2026-11-29T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BSP seeks wider access to digital payment systems",
+    "title": "Economists see slower inflation in November",
     "source": "Philstar Business",
-    "date": "2026-11-22T16:00:00.000Z",
+    "date": "2026-11-29T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Thanksgiving",
+    "title": "Weak link",
     "source": "Philstar Business",
-    "date": "2026-11-22T16:00:00.000Z",
+    "date": "2026-11-29T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Stocks plunge amid biggest IPO",
+    "title": "Binance eyes Philippines license for stablecoin services",
     "source": "Philstar Business",
-    "date": "2026-11-22T16:00:00.000Z",
+    "date": "2026-11-29T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DOF exec eyed to head Maharlika",
+    "title": "Philippine mining firms dominate ASEAN Mineral Awards",
     "source": "Philstar Business",
-    "date": "2026-11-22T16:00:00.000Z",
+    "date": "2026-11-29T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Biggest Robinsons mall infused into REIT unit",
+    "title": "Our shipping industry needs help too!",
     "source": "Philstar Business",
-    "date": "2026-11-22T16:00:00.000Z",
+    "date": "2026-11-29T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "URC’s Irwin Lee: Keeping company and band in tune",
+    "title": "He’s back!",
     "source": "Philstar Business",
-    "date": "2026-11-22T16:00:00.000Z",
+    "date": "2026-11-29T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Aznar Shipping hoists sails for P737 million IPO",
+    "title": "Leading by example: SEC bags good housekeeping mark from COA anew",
     "source": "Philstar Business",
-    "date": "2026-11-22T16:00:00.000Z",
+    "date": "2026-11-29T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Stock market’s fall: ‘Don’t panic, it's organic’",
+    "title": "Stocks to move sideways ahead of inflation report",
     "source": "Philstar Business",
-    "date": "2026-11-22T16:00:00.000Z",
+    "date": "2026-11-29T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Asean solar boom puts work skills gap in focus",
+    "title": "MVP: MPIC expects P30 billion profit this year, surpassing 2025 level",
     "source": "Philstar Business",
-    "date": "2026-11-22T16:00:00.000Z",
+    "date": "2026-11-29T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Japanese bidders line up for Philippines longest railway",
+    "title": "Zobels, Lopezes still rule RE retail market",
     "source": "Philstar Business",
-    "date": "2026-11-22T16:00:00.000Z",
+    "date": "2026-11-29T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "The changing of the guard: A new era for Ayala Corp.",
+    "title": "Business confidence sinks to 5-month low",
     "source": "Philstar Business",
-    "date": "2026-11-22T16:00:00.000Z",
+    "date": "2026-11-29T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Digital fraud activity shifting to businesses",
+    "title": "The math speaks for itself",
     "source": "Philstar Business",
-    "date": "2026-11-22T16:00:00.000Z",
+    "date": "2026-11-28T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Analog TV stays on until Jan. 15 as NTC extends shutdown",
+    "title": "Meralco names new spokesperson",
     "source": "Philstar Business",
-    "date": "2026-11-22T02:55:00.000Z",
+    "date": "2026-11-28T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Solaire Resort holds 1st Suppliers’ Night Gala",
+    "title": "GSIS, CDC strike P819 million deal on retirement dues",
     "source": "Philstar Business",
-    "date": "2026-11-21T16:00:00.000Z",
+    "date": "2026-11-28T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DOF seeks passage of global minimum tax bill",
+    "title": "Last-minute and uncertain",
     "source": "Philstar Business",
-    "date": "2026-11-21T16:00:00.000Z",
+    "date": "2026-11-28T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Philippines targets P1 billion in Canadian investments",
+    "title": "Fong assumes leadership of GCIG",
     "source": "Philstar Business",
-    "date": "2026-11-21T16:00:00.000Z",
+    "date": "2026-11-28T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "The call of the times",
+    "title": "Aboitiz pushes integrated ecozone model to attract more investments",
     "source": "Philstar Business",
-    "date": "2026-11-21T16:00:00.000Z",
+    "date": "2026-11-28T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "First Phinma township gets P1.8 billion Chinabank funding",
+    "title": "SM Investments cautious on 2027 prospects",
     "source": "Philstar Business",
-    "date": "2026-11-21T16:00:00.000Z",
+    "date": "2026-11-28T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Pinoys turn to vouchers, promos for holiday shopping",
+    "title": "China Bank Savings earns P1.86 billion in nine months",
     "source": "Philstar Business",
-    "date": "2026-11-21T16:00:00.000Z",
+    "date": "2026-11-28T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "SHFC’s land title distribution on track to top 6,000 mark by yearend",
+    "title": "Businesses turn gloomy for January",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:38:58.000Z",
-    "reason_dropped": "hard_excluded_commerce"
-  },
-  {
-    "title": "Philippine gov’t urged to improve governance",
-    "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:47:35.000Z",
+    "date": "2026-11-29T12:56:39.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Technology offers lifeline as El Niño threat grows in Philippines",
+    "title": "Regional neighbors’ higher tariffs may open export window for Philippines",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:47:22.000Z",
+    "date": "2026-11-29T12:55:08.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Air passenger volume dips as of September",
+    "title": "Philippine stock market may see fewer IPOs in 2027",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:45:56.000Z",
+    "date": "2026-11-29T12:54:38.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BusinessWorld Forecast 2027 to assess economy’s next growth drivers",
+    "title": "Gaming industry counting on 2027 recovery",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:44:22.000Z",
+    "date": "2026-11-29T12:52:58.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Analysts urge budget curbs for agencies with repeated unresolved audit findings",
+    "title": "Housing approvals hit five-year high as developers gear up for 4PH projects",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:42:27.000Z",
+    "date": "2026-11-29T12:52:34.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Marcos says Philippines should shape AI decisions",
+    "title": "P577-million Zamboanga terminal project awarded",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:42:00.000Z",
+    "date": "2026-11-29T12:52:09.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Red tape delaying foreign investment in Philippines, Danish envoy says",
+    "title": "PHL hoping to finish JPEPA review this year",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:41:36.000Z",
+    "date": "2026-11-29T12:51:37.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Budget changes don’t guarantee growth",
+    "title": "PHL AI opportunities lie in health, fisheries, disaster management, Korean official says",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:40:05.000Z",
+    "date": "2026-11-29T12:48:32.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Gov’t to boost maritime ties",
+    "title": "El Niño puts agricultural workers, domestic animal herd at risk — DA",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:39:54.000Z",
+    "date": "2026-11-29T12:47:45.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Reforms, skills training pushed for Pax Silica jobs",
+    "title": "Carrying ASEAN lessons forward",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:39:23.000Z",
+    "date": "2026-11-29T12:46:14.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Probe of bank safeguards sought",
+    "title": "Drug war trial in ICC to test Duterte dynasty’s resilience, analysts say",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:38:21.000Z",
+    "date": "2026-11-29T12:41:20.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Senator seeks digital ID use in gov’t transactions",
+    "title": "PHL defense partnerships not subject to China’s approval, Defense dep’t says",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:38:01.000Z",
+    "date": "2026-11-29T12:40:33.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Philippine agricultural mechanization highlighted in APAC conference",
+    "title": "Industrial push needed to generate better-paying jobs, analysts say",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:37:38.000Z",
+    "date": "2026-11-29T12:39:32.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Solar power cuts Nueva Vizcaya’s electricity bill by P9.18 million",
+    "title": "P12.6-B disaster fund unreleased as of Oct.",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:37:03.000Z",
+    "date": "2026-11-29T12:38:03.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Isabela seeks to fully develop its dairy industry",
+    "title": "Gov’t to probe alleged military recruitment abroad",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:36:38.000Z",
+    "date": "2026-11-29T12:37:11.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "UK hog producers wary PHL could extend pork import ban",
+    "title": "More rooftop solar financing pushed",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:29:11.000Z",
+    "date": "2026-11-29T12:36:39.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "UK’s Blue Planet Fund supports PHL blue economy programs",
+    "title": "PAL tire burst shuts NAIA runway",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:28:36.000Z",
+    "date": "2026-11-29T12:36:02.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Trump pressures Congress to pass farm bill this year",
+    "title": "Sara to testify in impeachment court on Dec. 4",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:25:52.000Z",
+    "date": "2026-11-29T12:35:37.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Storms slow Western Australia wheat, barley, canola harvest — industry body",
+    "title": "Strict FMR project validation urged",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:25:27.000Z",
+    "date": "2026-11-29T12:35:17.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Farm losses expected to surge when El Niño peaks in Q4",
+    "title": "Meralco lights up Liwanag Park",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:22:21.000Z",
+    "date": "2026-11-29T12:32:41.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Bid submission for NSCR O&M delayed at bidders’ request",
+    "title": "Pushing PhilHealth to the brink",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:21:15.000Z",
+    "date": "2026-11-29T12:18:07.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BoC amends tracking rules for barge-borne containers",
+    "title": "What’s next after ASEAN’s Regional Digital Economy and AI Governance?",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:17:50.000Z",
+    "date": "2026-11-29T12:17:42.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Philippines expected to benefit from regional campaign to address solar industry skills gap",
+    "title": "Any dietary restrictions? No QR codes, please",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:16:33.000Z",
+    "date": "2026-11-29T12:16:48.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BIR: Private sector input key to simplifying processes",
+    "title": "Honoring the ‘Legends’ who transformed Philippine healthcare",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:15:24.000Z",
+    "date": "2026-11-29T12:16:46.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Transforming tax administration in the digital age",
+    "title": "Manila remains second lowest among regional peers in city lifestyle index",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T13:14:39.000Z",
+    "date": "2026-11-29T12:00:32.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "URC eyes up to P8-billion capex in 2027",
+    "title": "Manila offers lower-cost land for data centers — report",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T12:48:49.000Z",
+    "date": "2026-11-29T11:38:39.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DoE expects Semirara to meet existing coal mine obligations",
+    "title": "Scaling AI projects that deliver results is 2027 challenge for firms — experts",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T12:48:47.000Z",
+    "date": "2026-11-29T11:38:16.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Industrial estate vacancies rise as developers expand supply",
+    "title": "Maynilad to focus on water supply gaps in 2027",
     "source": "BusinessWorld Online",
-    "date": "2026-11-22T12:48:42.000Z",
+    "date": "2026-11-29T11:36:28.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "PHL ranks 12th in Microsoft’s global tally of cyber threat impact",
+    "source": "BusinessWorld Online",
+    "date": "2026-11-29T11:36:02.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "PLDT shares ease ahead of MSCI rebalancing",
+    "source": "BusinessWorld Online",
+    "date": "2026-11-29T11:34:16.000Z",
     "reason_dropped": "low_relevance"
   }
 ]

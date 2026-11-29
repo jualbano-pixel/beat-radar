@@ -1,14 +1,49 @@
 {
   "top_stories": [
     {
-      "title": "Diesel, gas rollbacks seen next week",
+      "title": "URC sees 2027 sales growth despite high cost of fuel, inputs",
       "source": "Inquirer Business",
-      "date": "2026-11-20T10:27:19.000Z",
-      "summary": "MANILA, Philippines — Motorists can expect another wave of oil price rollbacks next week, amid projections of weaker global fuel demand. Jetti Petroleum president Leo Bellas said diesel could drop by P2.35 to P2.55 per liter. READ: Gulf nations on alert after US strikes Iranian island Gasoline prices may likewise de...",
+      "date": "2026-11-30T02:12:00.000Z",
+      "summary": "MANILA, Philippines — Universal Robina Corp. (URC) expects revenue to grow by mid- to high-single digits in 2027. The food and beverage manufacturer expects this to be driven by higher volume sales across its four business segments, although elevated fuel and input costs may limit operating profit growth. Jose Migue...",
+      "tags": [
+        "ownership_cost",
+        "consumer_demand_shift",
+        "product_market_signal"
+      ],
+      "priority_score": 4.8,
+      "priority_reasons": [
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This is a strong editorial signal because it shows technology moving into real-world deployment at scale. It points to traction beyond experimentation."
+    },
+    {
+      "title": "P3/liter price cuts seen for diesel, gasoline",
+      "source": "Inquirer Business",
+      "date": "2026-11-28T05:46:00.000Z",
+      "summary": "Another round of fuel price rollbacks is scheduled for next week following signs of rising supply in the global market. Jetti Petroleum president Leo Bellas said on Friday diesel and gasoline prices could drop by P3 to P3.50 per liter, based on foreign exchange movements and on trading at the Mean of Platts Singapor...",
       "tags": [
         "pricing_pressure",
         "ownership_cost",
-        "consumer_demand_shift",
+        "supply_availability"
+      ],
+      "priority_score": 4.8,
+      "priority_reasons": [
+        "policy_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
+    },
+    {
+      "title": "Diesel, gasoline prices to drop by P3/liter next week",
+      "source": "Inquirer Business",
+      "date": "2026-11-27T10:01:27.000Z",
+      "summary": "MANILA, Philippines — Motorists will get more relief from rising costs, as oil firms are expected to implement another round of price rollbacks amid an improving fuel supply outlook. In an advisory on Friday, Jetti Petroleum president Leo Bellas said diesel prices and gasoline prices could drop by P3 to P3.50 per li...",
+      "tags": [
+        "pricing_pressure",
+        "ownership_cost",
+        "supply_availability",
         "product_market_signal"
       ],
       "priority_score": 4.6,
@@ -19,34 +54,166 @@
       "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
     },
     {
-      "title": "BoI seeking ‘complementary’ EV imports, local assembly",
-      "source": "BusinessWorld Online",
-      "date": "2026-11-22T13:20:43.000Z",
-      "summary": "THE Board of Investments (BoI) said electric vehicle (EV) imports and domestic manufacturing need to be complementary because…",
+      "title": "CFMoto’s all-new four-cylinder sportbike, the 500SR, is now in PH with a P399.9k price tag",
+      "source": "TopGear Philippines",
+      "date": "2026-11-25T09:20:00.000Z",
+      "summary": "The brand adds another competitive offering to its growing big-bike lineup",
       "tags": [
-        "ev_transition_gap"
+        "pricing_pressure"
       ],
-      "priority_score": 2.6,
+      "priority_score": 4.2,
       "priority_reasons": [
-        "material_technology_effect"
+        "policy_shift"
       ],
-      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
     },
     {
-      "title": "PH vehicle sales inched up 3% in Oct; electrified vehicles provide boost",
-      "source": "Inquirer Business",
-      "date": "2026-11-21T02:24:00.000Z",
-      "summary": "MANILA, Philippines — The local automotive sector continues to build sales momentum despite generally weak consumer demand with total unit sales climbing 3 percent in October from the previous month. Chamber of Automotive Manufacturers of the Philippines Inc. (Campi) and the Truck Manufacturers Association Inc. (TMA...",
+      "title": "Honda donates 200 helmets to grade-schoolers through its ‘Kids on Safety’ program",
+      "source": "TopGear Philippines",
+      "date": "2026-11-25T03:42:00.000Z",
+      "summary": "The program also included various road safety seminars",
       "tags": [
-        "consumer_demand_shift",
+        "motoring_infrastructure"
+      ],
+      "priority_score": 2.7,
+      "priority_reasons": [
+        "safety_or_governance"
+      ],
+      "why_it_matters": "This matters because it affects how AI systems are governed, evaluated, or deployed responsibly. Those choices can shape the broader direction of the market."
+    },
+    {
+      "title": "Lower fuel surcharges await travelers in early December",
+      "source": "Inquirer Business",
+      "date": "2026-11-27T14:45:32.000Z",
+      "summary": "MANILA, Philippines — Travelers will get another reprieve next month as the Civil Aeronautics Board (CAB) announced lower fuel surcharges for the first half of December. The aviation regulator said in an advisory that it would impose a Level 13 fuel surcharge from Dec. 1 to 15, three levels lower than the Level 16 i...",
+      "tags": [
+        "ownership_cost",
         "product_market_signal"
       ],
-      "priority_score": 0.8,
+      "priority_score": 0.6,
       "priority_reasons": [
         "editorial_source_confirmation"
       ],
       "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "The Volkswagen ID. Polo GTI Clubsport Concept brings track fun to the road",
+      "source": "TopGear Philippines",
+      "date": "2026-11-28T00:01:00.000Z",
+      "summary": "It’s got 367hp and a hatch full of fun",
+      "tags": [
+        "motoring_infrastructure"
+      ],
+      "priority_score": 0.4,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "No hybrid, no problem: This is the Ferrari 296 Challenge Stradale",
+      "source": "TopGear Philippines",
+      "date": "2026-11-27T23:49:00.000Z",
+      "summary": "Arguably the coolest 296 in existence",
+      "tags": [
+        "ev_transition_gap"
+      ],
+      "priority_score": 0.4,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
     }
   ],
-  "secondary_signals": []
+  "secondary_signals": [
+    {
+      "title": "The plug-in hybrid Geely EX5 returned 39km/L in AAP fuel-eco run",
+      "source": "TopGear Philippines",
+      "date": "2026-11-27T03:22:00.000Z",
+      "summary": "The drive covered around 112km",
+      "tags": [
+        "ownership_cost",
+        "ev_transition_gap"
+      ],
+      "priority_score": 0.4,
+      "priority_reasons": [],
+      "note": "Useful supporting editorial signal."
+    },
+    {
+      "title": "Honda teases its all-new Alpha SUV ahead of December premiere",
+      "source": "TopGear Philippines",
+      "date": "2026-11-26T07:45:00.000Z",
+      "summary": "Just a few weeks after the Avancier’s debut",
+      "tags": [
+        "consumer_demand_shift"
+      ],
+      "priority_score": 0.4,
+      "priority_reasons": [],
+      "note": "Useful supporting editorial signal."
+    },
+    {
+      "title": "Less red tape, more education: New LTO chief Noreen San Luis outlines her priorities",
+      "source": "TopGear Philippines",
+      "date": "2026-11-26T04:13:00.000Z",
+      "summary": "San Luis was sworn in yesterday, officially beginning her term",
+      "tags": [
+        "regulation_enforcement"
+      ],
+      "priority_score": 0.4,
+      "priority_reasons": [],
+      "note": "Useful supporting editorial signal."
+    },
+    {
+      "title": "The Suzuki Dzire Hybrid now gets a fresh black-colored interior",
+      "source": "TopGear Philippines",
+      "date": "2026-11-25T06:15:00.000Z",
+      "summary": "At no extra cost",
+      "tags": [
+        "ev_transition_gap"
+      ],
+      "priority_score": 0.2,
+      "priority_reasons": [],
+      "note": "Useful supporting editorial signal."
+    },
+    {
+      "title": "Hyundai has previewed the Ioniq Earth Concept, a futuristic family SUV with coach doors",
+      "source": "TopGear Philippines",
+      "date": "2026-11-27T09:17:00.000Z",
+      "summary": "The company has also showcased the Ioniq Mercury Concept SUV",
+      "tags": [
+        "consumer_demand_shift"
+      ],
+      "priority_score": -0.6,
+      "priority_reasons": [
+        "minor_or_routine"
+      ],
+      "note": "Useful supporting editorial signal."
+    },
+    {
+      "title": "The Geely EX2 is now the best-selling EV hatchback in PH",
+      "source": "TopGear Philippines",
+      "date": "2026-11-25T01:32:00.000Z",
+      "summary": "Over 2,100 units have been sold since the EX2’s launch in June",
+      "tags": [
+        "ev_transition_gap",
+        "product_market_signal"
+      ],
+      "priority_score": -2.8,
+      "priority_reasons": [
+        "routine_launch_without_broader_impact"
+      ],
+      "note": "Useful supporting editorial signal."
+    },
+    {
+      "title": "New P2P buses from SM Nuvali to BGC, Cubao are now available",
+      "source": "TopGear Philippines",
+      "date": "2026-11-27T06:30:00.000Z",
+      "summary": "Trips are limited and are only available on weekdays",
+      "tags": [
+        "product_market_signal"
+      ],
+      "priority_score": -3.6,
+      "priority_reasons": [
+        "minor_or_routine",
+        "routine_launch_without_broader_impact"
+      ],
+      "note": "Useful supporting editorial signal."
+    }
+  ]
 }

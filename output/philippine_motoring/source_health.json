@@ -1,18 +1,16 @@
 [
   {
     "source": "TopGear Philippines",
-    "success": false,
-    "health": "failing",
-    "fetchedCount": 0,
-    "normalizedCount": 0,
-    "droppedCount": 0,
-    "keptCount": 0,
-    "error": "Feed not recognized as RSS 1 or 2.",
-    "errorKind": "unknown_error",
+    "success": true,
+    "health": "healthy",
+    "fetchedCount": 30,
+    "normalizedCount": 30,
+    "droppedCount": 19,
+    "keptCount": 11,
     "beat": "philippine_motoring",
     "url": "https://www.topgear.com.ph/feed/rss1",
     "type": "rss",
-    "checkedAt": "2026-11-22T17:38:53.348Z"
+    "checkedAt": "2026-11-29T18:33:09.842Z"
   },
   {
     "source": "CarGuide PH",
@@ -25,7 +23,7 @@
     "beat": "philippine_motoring",
     "url": "https://feeds.feedburner.com/Carguideph",
     "type": "rss",
-    "checkedAt": "2026-11-22T17:38:53.348Z"
+    "checkedAt": "2026-11-29T18:33:09.842Z"
   },
   {
     "source": "BusinessMirror Motoring",
@@ -40,7 +38,7 @@
     "beat": "philippine_motoring",
     "url": "https://businessmirror.com.ph/life/motoring/feed/",
     "type": "rss",
-    "checkedAt": "2026-11-22T17:38:53.348Z"
+    "checkedAt": "2026-11-29T18:33:09.842Z"
   },
   {
     "source": "Inquirer Business",
@@ -48,12 +46,12 @@
     "health": "healthy",
     "fetchedCount": 40,
     "normalizedCount": 40,
-    "droppedCount": 38,
-    "keptCount": 2,
+    "droppedCount": 36,
+    "keptCount": 4,
     "beat": "philippine_motoring",
     "url": "https://business.inquirer.net/feed",
     "type": "rss",
-    "checkedAt": "2026-11-22T17:38:53.348Z"
+    "checkedAt": "2026-11-29T18:33:09.842Z"
   },
   {
     "source": "Philstar Business",
@@ -66,7 +64,7 @@
     "beat": "philippine_motoring",
     "url": "https://www.philstar.com/rss/business",
     "type": "rss",
-    "checkedAt": "2026-11-22T17:38:53.348Z"
+    "checkedAt": "2026-11-29T18:33:09.842Z"
   },
   {
     "source": "BusinessWorld Online",
@@ -74,12 +72,12 @@
     "health": "healthy",
     "fetchedCount": 30,
     "normalizedCount": 30,
-    "droppedCount": 29,
-    "keptCount": 1,
+    "droppedCount": 30,
+    "keptCount": 0,
     "beat": "philippine_motoring",
     "url": "https://www.bworldonline.com/feed/",
     "type": "rss",
-    "checkedAt": "2026-11-22T17:38:53.348Z"
+    "checkedAt": "2026-11-29T18:33:09.842Z"
   },
   {
     "source": "Land Transportation Office",
@@ -94,7 +92,7 @@
     "beat": "philippine_motoring",
     "url": "https://lto.gov.ph/news/feed/",
     "type": "rss",
-    "checkedAt": "2026-11-22T17:38:53.348Z"
+    "checkedAt": "2026-11-29T18:33:09.842Z"
   },
   {
     "source": "Land Transportation Franchising and Regulatory Board",
@@ -109,6 +107,6 @@
     "beat": "philippine_motoring",
     "url": "https://ltfrb.gov.ph/feed/",
     "type": "rss",
-    "checkedAt": "2026-11-22T17:38:53.348Z"
+    "checkedAt": "2026-11-29T18:33:09.842Z"
   }
 ]
