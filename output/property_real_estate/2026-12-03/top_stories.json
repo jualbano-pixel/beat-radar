@@ -1,0 +1,51 @@
+{
+  "top_stories": [
+    {
+      "title": "Groups push ‘buy local’ in infra projects",
+      "source": "Inquirer Business Property",
+      "date": "2026-12-03T20:07:01.000Z",
+      "summary": "MANILA, Philippines — Industry groups are urging government offices to consistently prioritize locally produced construction materials after issuing a joint policy that prioritizes Filipino-made goods and services in government infrastructure projects. In a statement on Thursday, the Cement Manufacturers Association...",
+      "tags": [
+        "digital_policy"
+      ],
+      "priority_score": 11.8,
+      "priority_reasons": [
+        "policy_shift",
+        "systemic_importance",
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because it changes how technology is used, secured, regulated, funded, or delivered beyond a single vendor announcement."
+    },
+    {
+      "title": "FedEx study: 85% of Philippines SMEs expect stronger holiday sales",
+      "source": "Philippine Star Property",
+      "date": "2026-12-02T16:00:00.000Z",
+      "summary": "A majority, or 85 percent, of Filipino small and medium enterprises (SMEs) expect stronger holiday business performance this year than last year. Still, supply chain disruption remains a concern, according to a new study from logistics giant Federal Express Corp.",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 6.8,
+      "priority_reasons": [
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This is a strong editorial signal because it shows technology moving into real-world deployment at scale. It points to traction beyond experimentation."
+    },
+    {
+      "title": "Shoppers trim mall trips as fuel costs surge, yet vacancy keeps falling",
+      "source": "Manila Bulletin Business Property JSON Fallback",
+      "date": "2026-12-02T14:40:00.000Z",
+      "summary": "Rising fuel and commuting costs are curbing mall visits across Metro Manila even as retail vacancies tighten and new mall completions slow, property consultancy Colliers Philippines said. In its “Q3 2026 Metro Manila Retail Report” dated Dec. 2, Colliers said 62 percent of respondents to its...",
+      "tags": [
+        "general_property_real_estate"
+      ],
+      "priority_score": 0.6,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    }
+  ],
+  "secondary_signals": []
+}

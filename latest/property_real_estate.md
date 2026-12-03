@@ -1,31 +1,29 @@
 # Weekly Editorial Packet — Property / Real Estate
 
-Week of 2026-11-23
+Week of 2026-11-30
 
 ## Editorial Read
 
 - Office remains a visible stress channel, with vacancy, rents, and tenant demand carrying more weight than developer positioning.
-- The lack of clear occupancy improvement keeps this in stabilization territory, not a clean recovery call.
-- Housing finance and rental-housing policy are present, but support signals have not yet outweighed the pressure signs.
+- The softer market reads add direction around the hard signals, but they do not by themselves prove a turn.
 
 ## What matters most
 
-### property credit conditions
-- Why it matters: REIT scale and possible index inclusion are capital-market positioning signals; they still need to be read separately from the underlying leasing demand.
-- Pattern: REIT growth is strengthening the capital-market story without settling the space absorption reality.
-- Tension: market-cap growth vs property utilization
+### supply pipeline shift
+- Why it matters: Supply additions matter because they can either validate demand or add to the overhang; the difference depends on pricing stabilization.
+- Pattern: The week is mostly framing and persistence, not a new market turn.
+- Tension: standing research vs fresh demand signal
 - Supporting stories:
-- [PH raises $1.26 B from retail T-bond offer](https://business.inquirer.net/622855/ph-raises-1-26-b-from-retail-t-bond-offer) | Inquirer Business Property | Adds a concrete read on Philippine property demand, supply, financing, or stress.
-- [NOTICE OF ANNUAL STOCKHOLDERS’ MEETING: DDMP REIT, INC.](https://malaya.com.ph/notices/notice-of-annual-stockholders-meeting-ddmp-reit-inc) | Malaya Business Property | Adds a concrete read on Philippine property demand, supply, financing, or stress.
-- [C&U Group invests P5.2B in Batangas industrial park](https://business.inquirer.net/622848/cu-group-invests-p5-2b-in-batangas-industrial-park) | Inquirer Business Property | Adds a concrete read on Philippine property demand, supply, financing, or stress.
-- [Government pockets $1.26 billion from dollar bond issue](https://www.philstar.com/business/2026/11/26/2572605/government-pockets-126-billion-dollar-bond-issue) | Philippine Star Property | Adds a concrete read on Philippine property demand, supply, financing, or stress.
+- [FedEx study: 85% of Philippines SMEs expect stronger holiday sales](https://www.philstar.com/business/2026/12/03/2574186/fedex-study-85-philippines-smes-expect-stronger-holiday-sales) | Philippine Star Property | Adds a concrete read on Philippine property demand, supply, financing, or stress.
+- [Groups push ‘buy local’ in infra projects](https://business.inquirer.net/623929/groups-push-buy-local-in-infra-projects) | Inquirer Business Property | Adds a concrete read on Philippine property demand, supply, financing, or stress.
 
-### housing finance support
-- Why it matters: Housing finance support matters only if it improves access enough to offset affordability pressure.
-- Pattern: Policy support is moving through housing finance, but it has not erased affordability pressure.
-- Tension: credit support vs household capacity
+### property stress
+- Why it matters: Property stress matters here because promotional language can stay upbeat while vacancy, oversupply, and weak absorption keep doing the real diagnostic work.
+- Pattern: Stress signals are showing up in vacancy, oversupply, or weaker absorption rather than in launch volume.
+- Tension: inventory vs demand
 - Supporting stories:
-- [Personal loan defaults rise as costs mount](https://bworldonline.com/top-stories/2026/11/25/796765/personal-loan-defaults-rise-as-costs-mount) | BusinessWorld Property | Shows how policy or credit support is trying to reach housing demand.
+- [Shoppers trim mall trips as fuel costs surge, yet vacancy keeps falling](https://mb.com.ph/2026/12/02/shoppers-trim-mall-trips-as-fuel-costs-surge-yet-vacancy-keeps-falling) | Manila Bulletin Business Property JSON Fallback | Shows real property utilization through vacancy, rents, or leasing demand.
 
 ## What seems to be happening
 
+- No clear pricing stabilization broke through strongly enough to validate a turn.
