@@ -1,44 +1,43 @@
 [
   {
-    "theme_id": "risk_surface",
-    "theme_label": "Risk is starting to surface",
-    "theme_summary": "The useful signal is balance-sheet caution: bad loans, provisions, exposure, or stress are becoming harder to treat as background noise.",
+    "theme_id": "funding_margin_pressure",
+    "theme_label": "Funding costs are pressing margins",
+    "theme_summary": "Funding pressure matters because higher cost of funds can squeeze margins and force banks to reprice risk.",
     "story_count": 2,
     "cluster_ids": [
-      "banking_004"
+      "banking_002"
     ],
     "story_ids": [
-      "a57be9adaf30",
-      "a4c824f3ac85"
+      "05132109cd2f",
+      "dcae55ff2b61"
     ],
     "associated_stories": [
       {
-        "id": "a57be9adaf30",
-        "title": "PH banks stand out in Asia as outlook ‘improving’",
-        "url": "https://business.inquirer.net/623008/ph-banks-stand-out-in-asia-as-outlook-improving",
-        "source": "Inquirer Business",
-        "published_at": "2026-11-27T02:22:00.000Z"
+        "id": "05132109cd2f",
+        "title": "DOF works to bring climate funding",
+        "url": "https://www.dof.gov.ph/dof-works-to-bring-climate-funding",
+        "source": "Department of Finance",
+        "published_at": "2026-11-25T01:26:54.000Z"
       },
       {
-        "id": "a4c824f3ac85",
-        "title": "BSP tightens watch on banks’ agri loans amid El Niño losses",
-        "url": "https://business.inquirer.net/622865/bsp-tightens-watch-on-banks-agri-loans-amid-el-nino-losses",
+        "id": "dcae55ff2b61",
+        "title": "Security Bank backs green energy with P400-B loans",
+        "url": "https://business.inquirer.net/624161/security-bank-backs-green-energy-with-p400-b-loans",
         "source": "Inquirer Business",
-        "published_at": "2026-11-26T02:30:00.000Z"
+        "published_at": "2026-12-05T02:04:00.000Z"
       }
     ],
     "dominant_reason_codes": [
-      "developing_pattern",
-      "policy_regulatory_move"
+      "policy_regulatory_move",
+      "market_signal"
     ],
     "dominant_angle_signals": [
-      "regional signal adds banking-system context",
-      "credit behavior tightening",
-      "risk repricing visible"
+      "regulatory pressure shaping bank behavior",
+      "market confidence still forming"
     ],
     "top_story_refs": [
-      "a57be9adaf30",
-      "a4c824f3ac85"
+      "05132109cd2f",
+      "dcae55ff2b61"
     ],
     "theme_type": "secondary"
   }

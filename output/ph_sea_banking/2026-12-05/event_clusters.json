@@ -1,0 +1,78 @@
+[
+  {
+    "cluster_id": "banking_001",
+    "cluster_kind": "same_event",
+    "lead_story_id": "b09e7fe40dc5",
+    "story_count": 1,
+    "story_ids": [
+      "b09e7fe40dc5"
+    ],
+    "story_titles": [
+      "Gold prices decline"
+    ],
+    "associated_stories": [
+      {
+        "id": "b09e7fe40dc5",
+        "title": "Gold prices decline",
+        "url": "https://e.vnexpress.net/news/business/markets/gold-prices-decline-5150930.html",
+        "source": "VNExpress Business",
+        "published_at": "2026-12-01T07:30:12.000Z"
+      }
+    ],
+    "entities": [
+      "regulator"
+    ],
+    "event_label": "Credit rules are moving onto the watchlist",
+    "compression_line": "Loan rules and regulatory signals are putting credit discipline back on the banking desk's watchlist.",
+    "priority_score": 52,
+    "editorial_bucket": "structural_trend",
+    "cluster_type": "event",
+    "cluster_classification": "secondary",
+    "supporting_story_ids": []
+  },
+  {
+    "cluster_id": "banking_002",
+    "cluster_kind": "same_event",
+    "lead_story_id": "05132109cd2f",
+    "story_count": 2,
+    "story_ids": [
+      "05132109cd2f",
+      "dcae55ff2b61"
+    ],
+    "story_titles": [
+      "DOF works to bring climate funding",
+      "Security Bank backs green energy with P400-B loans"
+    ],
+    "associated_stories": [
+      {
+        "id": "05132109cd2f",
+        "title": "DOF works to bring climate funding",
+        "url": "https://www.dof.gov.ph/dof-works-to-bring-climate-funding",
+        "source": "Department of Finance",
+        "published_at": "2026-11-25T01:26:54.000Z"
+      },
+      {
+        "id": "dcae55ff2b61",
+        "title": "Security Bank backs green energy with P400-B loans",
+        "url": "https://business.inquirer.net/624161/security-bank-backs-green-energy-with-p400-b-loans",
+        "source": "Inquirer Business",
+        "published_at": "2026-12-05T02:04:00.000Z"
+      }
+    ],
+    "entities": [
+      "regulator",
+      "private_bank"
+    ],
+    "event_label": "Funding costs are pressing margins",
+    "compression_line": "Loan rules and regulatory signals are putting credit discipline back on the banking desk's watchlist.",
+    "priority_score": 48,
+    "editorial_bucket": "structural_trend",
+    "cluster_type": "pattern",
+    "cluster_classification": "secondary",
+    "primary_theme_id": "funding_margin_pressure",
+    "primary_theme_label": "Funding costs are pressing margins",
+    "supporting_story_ids": [
+      "dcae55ff2b61"
+    ]
+  }
+]

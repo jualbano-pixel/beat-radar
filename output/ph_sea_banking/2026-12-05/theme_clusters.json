@@ -1,0 +1,44 @@
+[
+  {
+    "theme_id": "funding_margin_pressure",
+    "theme_label": "Funding costs are pressing margins",
+    "theme_summary": "Funding pressure matters because higher cost of funds can squeeze margins and force banks to reprice risk.",
+    "story_count": 2,
+    "cluster_ids": [
+      "banking_002"
+    ],
+    "story_ids": [
+      "05132109cd2f",
+      "dcae55ff2b61"
+    ],
+    "associated_stories": [
+      {
+        "id": "05132109cd2f",
+        "title": "DOF works to bring climate funding",
+        "url": "https://www.dof.gov.ph/dof-works-to-bring-climate-funding",
+        "source": "Department of Finance",
+        "published_at": "2026-11-25T01:26:54.000Z"
+      },
+      {
+        "id": "dcae55ff2b61",
+        "title": "Security Bank backs green energy with P400-B loans",
+        "url": "https://business.inquirer.net/624161/security-bank-backs-green-energy-with-p400-b-loans",
+        "source": "Inquirer Business",
+        "published_at": "2026-12-05T02:04:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "policy_regulatory_move",
+      "market_signal"
+    ],
+    "dominant_angle_signals": [
+      "regulatory pressure shaping bank behavior",
+      "market confidence still forming"
+    ],
+    "top_story_refs": [
+      "05132109cd2f",
+      "dcae55ff2b61"
+    ],
+    "theme_type": "secondary"
+  }
+]

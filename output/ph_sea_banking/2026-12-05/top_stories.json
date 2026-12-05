@@ -1,0 +1,72 @@
+{
+  "top_stories": [
+    {
+      "title": "Gold prices decline",
+      "source": "VNExpress Business",
+      "date": "2026-12-01T07:30:12.000Z",
+      "summary": "Vietnam gold prices fell Tuesday morning while global rates inched up, driven by central banks’ purchase.",
+      "tags": [
+        "banking_regulation",
+        "banking_falling",
+        "banking_system",
+        "banking_driver_policy",
+        "banking_driver_market",
+        "banking_driver_institution",
+        "banking_driver_regional",
+        "banking_regulator"
+      ],
+      "priority_score": 12.85,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "DOF works to bring climate funding",
+      "source": "Department of Finance",
+      "date": "2026-11-25T01:26:54.000Z",
+      "summary": "The Department of Finance (DOF) is beginning the implementation of the Third Readiness and Preparatory Support Programme for the Philippines (RPSP3), in partnership with the Global Green Growth Institute (GGGI), to bring in more global climate funding to the Philippines. Backed by a grant of approximately USD 6.78 m...",
+      "tags": [
+        "banking_funding",
+        "banking_regulation",
+        "banking_rising",
+        "banking_single_bank",
+        "banking_driver_policy",
+        "banking_regulator"
+      ],
+      "priority_score": 11.7,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_deposit_funding_signal",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "Security Bank backs green energy with P400-B loans",
+      "source": "Inquirer Business",
+      "date": "2026-12-05T02:04:00.000Z",
+      "summary": "MANILA, Philippines — Philippine financial institutions are expanding funding for local renewable energy projects, with Security Bank Corp. financing more than 6,000 megawatts (MW) of clean power capacity valued at about P400 billion. Citing data from the Department of Energy (DOE), Security Bank said the Philippine...",
+      "tags": [
+        "banking_lending",
+        "banking_funding",
+        "banking_single_bank",
+        "banking_driver_institution",
+        "banking_private_bank"
+      ],
+      "priority_score": 9.05,
+      "priority_reasons": [
+        "banking_weak_cluster_signal",
+        "banking_deposit_funding_signal",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because deposit and funding movement shows whether money is staying put, seeking yield, or becoming more expensive for banks."
+    }
+  ],
+  "secondary_signals": []
+}
