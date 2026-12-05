@@ -1,80 +1,45 @@
 [
   {
-    "theme_id": "energy_power_costs_moving_through_recovery",
-    "theme_label": "Electricity costs are moving through rates and recovery",
-    "theme_summary": "Regulated rate, tariff, and recovery signals are changing how generation and electricity costs pass through the system.",
+    "theme_id": "energy_fuel_prices_easing",
+    "theme_label": "Fuel prices are easing through rollbacks",
+    "theme_summary": "Pump-price movement is pointing downward, with diesel, gasoline, and fuel-monitor stories reinforcing the same cost direction.",
     "story_count": 3,
     "cluster_ids": [
       "energy_001"
     ],
     "story_ids": [
-      "af6d1da0fdea",
-      "a3d2813858a5",
-      "976aa7365e8a"
+      "1304f09fa17a",
+      "7b7375fa0caa",
+      "52d9bbf16a60"
     ],
     "associated_stories": [
       {
-        "id": "af6d1da0fdea",
-        "title": "November inflation may breach 8% – BSP",
-        "url": "https://www.philstar.com/business/2026/11/29/2573307/november-inflation-may-breach-8-bsp",
-        "source": "Philippine Star Business Energy",
-        "published_at": "2026-11-28T16:00:00.000Z"
-      },
-      {
-        "id": "a3d2813858a5",
-        "title": "BSP sees November inflation reaching 7.2%-8.2%",
-        "url": "https://www.philstar.com/business/2026/11/28/2573263/bsp-sees-november-inflation-reaching-72-82",
-        "source": "Philippine Star Business Energy",
-        "published_at": "2026-11-28T09:16:00.000Z"
-      },
-      {
-        "id": "976aa7365e8a",
-        "title": "BOC speeds up cargo release, removes prior IAS clearance",
-        "url": "https://business.inquirer.net/622990/boc-speeds-up-cargo-release-removes-prior-ias-clearance",
-        "source": "Inquirer Business Energy",
-        "published_at": "2026-11-26T19:02:16.000Z"
-      }
-    ],
-    "dominant_reason_codes": [],
-    "dominant_angle_signals": [],
-    "top_story_refs": [
-      "af6d1da0fdea"
-    ],
-    "theme_type": "secondary"
-  },
-  {
-    "theme_id": "energy_fuel_prices_easing",
-    "theme_label": "Fuel prices are easing through rollbacks",
-    "theme_summary": "Pump-price movement is pointing downward, with diesel, gasoline, and fuel-monitor stories reinforcing the same cost direction.",
-    "story_count": 2,
-    "cluster_ids": [
-      "energy_002"
-    ],
-    "story_ids": [
-      "6ba108801af6",
-      "c214356782be"
-    ],
-    "associated_stories": [
-      {
-        "id": "6ba108801af6",
-        "title": "Rising fuel costs, currency woes force AirAsia layoffs",
-        "url": "https://business.inquirer.net/622951/rising-fuel-costs-currency-woes-force-airasia-layoffs",
-        "source": "Inquirer Business Energy",
-        "published_at": "2026-11-26T13:56:20.000Z"
-      },
-      {
-        "id": "c214356782be",
-        "title": "Pump prices seen down for 4th straight week",
-        "url": "https://malaya.com.ph/business/business-news/pump-prices-seen-down-for-4th-straight-week",
+        "id": "1304f09fa17a",
+        "title": "Pump prices seen climbing next week, snapping four-week rollback",
+        "url": "https://malaya.com.ph/business/business-news/pump-prices-seen-climbing-next-week-snapping-four-week-rollback",
         "source": "Malaya Business",
-        "published_at": "2026-11-28T08:22:00.000Z"
+        "published_at": "2026-12-05T06:49:00.000Z"
+      },
+      {
+        "id": "7b7375fa0caa",
+        "title": "Motorists face up to P3.50/L price hike next week",
+        "url": "https://business.inquirer.net/624065/motorists-face-up-to-p3-50-l-price-hike-next-week",
+        "source": "Inquirer Business Energy",
+        "published_at": "2026-12-04T11:01:19.000Z"
+      },
+      {
+        "id": "52d9bbf16a60",
+        "title": "Philippine inflation eases to 7.4 pct. in Nov. as fuel prices drop",
+        "url": "https://business.inquirer.net/624055/philippine-inflation-eases-to-7-4-pct-in-nov-as-fuel-prices-drop",
+        "source": "Inquirer Business Energy",
+        "published_at": "2026-12-04T10:20:51.000Z"
       }
     ],
     "dominant_reason_codes": [],
     "dominant_angle_signals": [],
     "top_story_refs": [
-      "6ba108801af6"
+      "1304f09fa17a"
     ],
-    "theme_type": "secondary"
+    "theme_type": "primary"
   }
 ]

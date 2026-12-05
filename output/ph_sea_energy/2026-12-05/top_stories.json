@@ -1,0 +1,60 @@
+{
+  "top_stories": [
+    {
+      "title": "Motorists face up to P3.50/L price hike next week",
+      "source": "Inquirer Business Energy",
+      "date": "2026-12-04T11:01:19.000Z",
+      "summary": "MANILA, Philippines — Motorists face another round of fuel price hikes of up to P3.50 per liter next week as Middle East supply risks drive up world oil prices. In an advisory on Friday, Jetti Petroleum president Leo Bellas said gasoline prices may jump by P2.50 to P3.50 per liter. READ: Bahrain says Iran struck ind...",
+      "tags": [
+        "general_ph_sea_energy"
+      ],
+      "priority_score": 7.1,
+      "priority_reasons": [
+        "policy_shift",
+        "safety_or_governance"
+      ],
+      "why_it_matters": "This matters because it affects how AI systems are governed, evaluated, or deployed responsibly. Those choices can shape the broader direction of the market."
+    },
+    {
+      "title": "PetroEnergy unit gets ERC nod for Capiz battery grid link",
+      "source": "Inquirer Business Energy",
+      "date": "2026-12-04T02:14:00.000Z",
+      "summary": "MANILA, Philippines — EcoSolar Energy Corp. of the Yuchengco group has secured regulatory approval from the Energy Regulatory Commission (ERC) to build and own dedicated point-to-point transmission facilities for its battery energy storage project in Capiz. In a disclosure Thursday, parent firm PetroEnergy Resources...",
+      "tags": [
+        "digital_policy"
+      ],
+      "priority_score": 3.1,
+      "priority_reasons": [
+        "multi_group_impact"
+      ],
+      "why_it_matters": "This matters because it changes how more than one important group can build, buy, deploy, secure, or govern technology."
+    },
+    {
+      "title": "Pump prices seen climbing next week, snapping four-week rollback",
+      "source": "Malaya Business",
+      "date": "2026-12-05T06:49:00.000Z",
+      "summary": "Motorists face a sharper bite at the pump in the week of Dec. 7, with gasoline expected to rise by P2.50 to P3.50 per liter and diesel by P1.50 to P2.50 per liter as global crude prices climb. The projected hikes would end four straight weeks of rollbacks. Oil companies last cut prices on Dec. […] The post Pump pric...",
+      "tags": [
+        "general_ph_sea_energy"
+      ],
+      "priority_score": 1.6,
+      "priority_reasons": [
+        "practical_usability_impact"
+      ],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "Philippine inflation eases to 7.4 pct. in Nov. as fuel prices drop",
+      "source": "Inquirer Business Energy",
+      "date": "2026-12-04T10:20:51.000Z",
+      "summary": "MANILA, Philippines — Philippine inflation eased in November as slower increases in transport and food prices tempered cost pressures, offering some relief to consumers, the Philippine Statistics Authority (PSA) reported Friday. The consumer price index rose 7.4 percent year-on-year, down from 7.8 percent in October...",
+      "tags": [
+        "general_ph_sea_energy"
+      ],
+      "priority_score": 0.6,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    }
+  ],
+  "secondary_signals": []
+}

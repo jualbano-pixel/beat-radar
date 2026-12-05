@@ -1,0 +1,367 @@
+[
+  {
+    "theme_id": "enterprise_technology",
+    "theme_label": "enterprise technology adoption",
+    "theme_summary": "enterprise technology adoption is the shared editorial thread across 12 related stories. The strongest signal is enterprise adoption pressure rising.",
+    "story_count": 12,
+    "cluster_ids": [],
+    "story_ids": [
+      "ec2251ce13b3",
+      "500f4960a4d2",
+      "b7285f0a530f",
+      "0bdc3aa6cfa7",
+      "6092207413fe",
+      "7dd96501f27b",
+      "53d809d7420a",
+      "99be0c0a7e07",
+      "b43ef08ac3ed",
+      "9092d5eb66f2",
+      "37e4452e64c8",
+      "caa9073cefb4"
+    ],
+    "associated_stories": [
+      {
+        "id": "b7285f0a530f",
+        "title": "The littlest companies could have the biggest AI profits",
+        "url": "https://e27.co/the-littlest-companies-could-have-the-biggest-ai-profits-20261129",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-01T03:30:35.000Z"
+      },
+      {
+        "id": "0bdc3aa6cfa7",
+        "title": "Vibe revenue: Rocket.new’s collapse is a warning Southeast Asia’s AI investors cannot ignore",
+        "url": "https://e27.co/vibe-revenue-rocket-news-collapse-is-a-warning-southeast-asias-ai-investors-cannot-ignore-20261130",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-11-30T06:05:53.000Z"
+      },
+      {
+        "id": "6092207413fe",
+        "title": "The rise of the AI-enabled SME: Rethinking growth, people and the economics of scale",
+        "url": "https://e27.co/the-rise-of-the-ai-enabled-sme-rethinking-growth-people-and-the-economics-of-scale-20261129",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-11-30T03:00:13.000Z"
+      },
+      {
+        "id": "500f4960a4d2",
+        "title": "Plastering House Bill 11014 against real world AI workflows",
+        "url": "https://technology.inquirer.net/150617/plastering-house-bill-11014-against-real-world-ai-workflows",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-24T21:18:10.000Z"
+      },
+      {
+        "id": "b43ef08ac3ed",
+        "title": "Astra for Law leads in legal intelligence",
+        "url": "https://openai.com/index/astra-law-6-2",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-17T00:00:00.000Z"
+      },
+      {
+        "id": "caa9073cefb4",
+        "title": "ChatGPT Enterprise now available in AWS Marketplace",
+        "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-09T19:00:00.000Z"
+      },
+      {
+        "id": "7dd96501f27b",
+        "title": "Expanding AI access for California’s public servants",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "source": "OpenAI Blog",
+        "published_at": "2026-12-04T16:00:00.000Z"
+      },
+      {
+        "id": "53d809d7420a",
+        "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+        "url": "https://openai.com/business/customer-stories/sumitomo-life",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-18T08:00:00.000Z"
+      },
+      {
+        "id": "99be0c0a7e07",
+        "title": "Managing frontier AI risk: From training to deployment",
+        "url": "https://openai.com/index/managing-frontier-ai-risk",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-18T06:00:00.000Z"
+      },
+      {
+        "id": "9092d5eb66f2",
+        "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+        "url": "https://openai.com/index/singapore-airlines-travel-work",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-10T08:00:00.000Z"
+      },
+      {
+        "id": "37e4452e64c8",
+        "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+        "url": "https://openai.com/index/cogent-security",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-10T00:00:00.000Z"
+      },
+      {
+        "id": "ec2251ce13b3",
+        "title": "Telco reintroduces zero lock-in postpaid plans",
+        "url": "https://technology.inquirer.net/150620/telco-reintroduces-zero-lock-in-postpaid-plans",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-25T08:23:11.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "developing_pattern",
+      "policy_regulatory_move",
+      "market_signal"
+    ],
+    "dominant_angle_signals": [
+      "enterprise adoption pressure rising",
+      "investment caution showing",
+      "narrative outrunning reality"
+    ],
+    "top_story_refs": [
+      "b7285f0a530f",
+      "0bdc3aa6cfa7",
+      "6092207413fe"
+    ]
+  },
+  {
+    "theme_id": "data_centers_infrastructure",
+    "theme_label": "data centers and digital infrastructure",
+    "theme_summary": "data centers and digital infrastructure is the shared editorial thread across 7 related stories. The strongest signal is infrastructure lag visible.",
+    "story_count": 7,
+    "cluster_ids": [],
+    "story_ids": [
+      "93f46fcf9907",
+      "9de5bf2e2ce4",
+      "5be1d72e7c0e",
+      "d2473b0fef1d",
+      "a874373c8422",
+      "ef83b8dc18b1",
+      "2e34e84f0999"
+    ],
+    "associated_stories": [
+      {
+        "id": "a874373c8422",
+        "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+        "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+        "source": "TechCrunch AI",
+        "published_at": "2026-12-03T16:40:08.000Z"
+      },
+      {
+        "id": "9de5bf2e2ce4",
+        "title": "ADB Approves $246 Million Loan to Strengthen Georgian Railway and Enhance Regional Connectivity",
+        "url": "https://www.adb.org/news/adb-approves-246-million-loan-strengthen-georgian-railway-and-enhance-regional-connectivity",
+        "source": "Asian Development Bank Digital Economy",
+        "published_at": "2026-12-03T00:00:00.000Z"
+      },
+      {
+        "id": "93f46fcf9907",
+        "title": "Tech firm sees opening for Filipino talent in AI race",
+        "url": "https://business.inquirer.net/623954/tech-firm-sees-opening-for-filipino-talent-in-ai-race",
+        "source": "Inquirer Business AI/Tech",
+        "published_at": "2026-12-04T02:10:00.000Z"
+      },
+      {
+        "id": "ef83b8dc18b1",
+        "title": "Google Cloud launches Gemini for healthcare.",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare",
+        "source": "Google AI Blog",
+        "published_at": "2026-11-10T13:00:00.000Z"
+      },
+      {
+        "id": "5be1d72e7c0e",
+        "title": "The biggest obstacle to runaway AI is paying for compute",
+        "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+        "source": "TechCrunch AI",
+        "published_at": "2026-12-04T13:00:00.000Z"
+      },
+      {
+        "id": "d2473b0fef1d",
+        "title": "The most important indicator in AI hasn’t turned red yet",
+        "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+        "source": "TechCrunch AI",
+        "published_at": "2026-12-03T19:59:55.000Z"
+      },
+      {
+        "id": "2e34e84f0999",
+        "title": "Kuken Industries searches 70 years of drawings in minutes",
+        "url": "https://openai.com/index/kuken",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-09T08:00:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "developing_pattern",
+      "local_business_relevance",
+      "execution_consequence"
+    ],
+    "dominant_angle_signals": [
+      "infrastructure lag visible",
+      "regulation moving ahead of capacity",
+      "supply risk rising"
+    ],
+    "top_story_refs": [
+      "a874373c8422",
+      "9de5bf2e2ce4",
+      "93f46fcf9907"
+    ]
+  },
+  {
+    "theme_id": "telecom_connectivity",
+    "theme_label": "connectivity buildout",
+    "theme_summary": "connectivity buildout is the shared editorial thread across 6 related stories. The strongest signal is connectivity buildout changing access.",
+    "story_count": 6,
+    "cluster_ids": [],
+    "story_ids": [
+      "dbae7c133af2",
+      "1a7301fb65d8",
+      "382c05bb9ad4",
+      "9504dd51060d",
+      "31d4b81429da",
+      "1b5eefd26960"
+    ],
+    "associated_stories": [
+      {
+        "id": "382c05bb9ad4",
+        "title": "Globe Business steps up to power McDonald’s Philippines’ nationwide cloud and network infrastructure",
+        "url": "https://bworldonline.com/spotlight/2026/12/04/798192/globe-business-steps-up-to-power-mcdonalds-philippines-nationwide-cloud-and-network-infrastructure",
+        "source": "BusinessWorld AI/Tech",
+        "published_at": "2026-12-03T16:02:21.000Z"
+      },
+      {
+        "id": "31d4b81429da",
+        "title": "5G coverage expanded in CAMANAVA for TNT",
+        "url": "https://technology.inquirer.net/150648/5g-coverage-expanded-in-camanava-for-tnt",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-26T09:01:23.000Z"
+      },
+      {
+        "id": "9504dd51060d",
+        "title": "PH telco: 5G mobile data usage breaches 5,029 petabytes",
+        "url": "https://technology.inquirer.net/150687/ph-telco-5g-mobile-data-usage-breaches-5029-petabytes",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-28T19:21:50.000Z"
+      },
+      {
+        "id": "1b5eefd26960",
+        "title": "A local company won a global award for noise-cancelling innovation",
+        "url": "https://technology.inquirer.net/150574/a-local-company-won-a-global-award-for-noise-cancelling-innovation",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-22T19:43:41.000Z"
+      },
+      {
+        "id": "1a7301fb65d8",
+        "title": "Globe, Khan Academy Philippines help Filipino students bridge learning gaps with AI+ digital tools",
+        "url": "https://bworldonline.com/spotlight/2026/12/04/798518/globe-khan-academy-philippines-help-filipino-students-bridge-learning-gaps-with-ai-digital-tools",
+        "source": "BusinessWorld AI/Tech",
+        "published_at": "2026-12-03T16:02:41.000Z"
+      },
+      {
+        "id": "dbae7c133af2",
+        "title": "Globe, Kickstart Ventures tap global startup innovation to expand digital ecosystem",
+        "url": "https://bworldonline.com/spotlight/2026/12/04/798530/globe-kickstart-ventures-tap-global-startup-innovation-to-expand-digital-ecosystem",
+        "source": "BusinessWorld AI/Tech",
+        "published_at": "2026-12-04T05:00:41.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "local_business_relevance",
+      "developing_pattern"
+    ],
+    "dominant_angle_signals": [
+      "connectivity buildout changing access",
+      "infrastructure lag visible",
+      "local operators exposed"
+    ],
+    "top_story_refs": [
+      "382c05bb9ad4",
+      "31d4b81429da",
+      "9504dd51060d"
+    ]
+  },
+  {
+    "theme_id": "consumer_technology_shift",
+    "theme_label": "consumer technology shift",
+    "theme_summary": "consumer technology shift is the shared editorial thread across 3 related stories. The strongest signal is consumer technology behavior shifting.",
+    "story_count": 3,
+    "cluster_ids": [],
+    "story_ids": [
+      "8feef1a3bdc7",
+      "61c572682c63",
+      "f5743101823b"
+    ],
+    "associated_stories": [
+      {
+        "id": "f5743101823b",
+        "title": "The most impressive AI number this month is also the least checked",
+        "url": "https://e27.co/the-most-impressive-ai-number-this-month-is-also-the-least-checked-20261201",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-02T02:00:15.000Z"
+      },
+      {
+        "id": "61c572682c63",
+        "title": "TCL’s NXTPAPER smartphones are now officially available in the Philippines",
+        "url": "https://technology.inquirer.net/150698/tcls-nxtpaper-smartphones-are-now-officially-available-in-the-philippines",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-30T12:33:09.000Z"
+      },
+      {
+        "id": "8feef1a3bdc7",
+        "title": "Filipino siblings’ disaster tech for hearing impaired wins int’l award",
+        "url": "https://technology.inquirer.net/150779/filipino-siblings-disaster-tech-for-hearing-impaired-wins-intl-award",
+        "source": "Inquirer Tech",
+        "published_at": "2026-12-02T11:07:48.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "watchlist_signal",
+      "local_business_relevance",
+      "market_signal"
+    ],
+    "dominant_angle_signals": [
+      "consumer technology behavior shifting",
+      "local operators exposed",
+      "infrastructure lag visible"
+    ],
+    "top_story_refs": [
+      "f5743101823b",
+      "61c572682c63",
+      "8feef1a3bdc7"
+    ]
+  },
+  {
+    "theme_id": "technology_investment",
+    "theme_label": "technology investment and startups",
+    "theme_summary": "technology investment and startups is the shared editorial thread across 2 related stories. The strongest signal is investment caution showing.",
+    "story_count": 2,
+    "cluster_ids": [],
+    "story_ids": [
+      "22793a5365cf",
+      "7c5529c9c045"
+    ],
+    "associated_stories": [
+      {
+        "id": "22793a5365cf",
+        "title": "Qualcomm showcases edge AI innovations at Qualcomm AI Program for Innovators 2026 – APAC Demo Day",
+        "url": "https://e27.co/qualcomm-showcases-edge-ai-innovations-at-qualcomm-ai-program-for-innovators-2026-apac-demo-day-20261203",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-03T03:36:34.000Z"
+      },
+      {
+        "id": "7c5529c9c045",
+        "title": "APAC’s top retail AI list leans on India. Southeast Asia sent three",
+        "url": "https://e27.co/apacs-top-retail-ai-list-leans-on-india-southeast-asia-sent-three-20261202",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-02T04:34:49.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "watchlist_signal"
+    ],
+    "dominant_angle_signals": [
+      "investment caution showing",
+      "narrative outrunning reality"
+    ],
+    "top_story_refs": [
+      "22793a5365cf",
+      "7c5529c9c045"
+    ]
+  }
+]

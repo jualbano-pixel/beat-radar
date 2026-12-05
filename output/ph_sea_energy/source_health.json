@@ -10,7 +10,7 @@
     "beat": "ph_sea_energy",
     "url": "https://www.bworldonline.com/feed/",
     "type": "rss",
-    "checkedAt": "2026-11-28T22:20:40.127Z"
+    "checkedAt": "2026-12-05T22:34:11.717Z"
   },
   {
     "source": "Inquirer Business Energy",
@@ -18,12 +18,12 @@
     "health": "healthy",
     "fetchedCount": 40,
     "normalizedCount": 40,
-    "droppedCount": 36,
-    "keptCount": 4,
+    "droppedCount": 37,
+    "keptCount": 3,
     "beat": "ph_sea_energy",
     "url": "https://business.inquirer.net/feed",
     "type": "rss",
-    "checkedAt": "2026-11-28T22:20:40.127Z"
+    "checkedAt": "2026-12-05T22:34:11.717Z"
   },
   {
     "source": "BusinessMirror Energy",
@@ -38,7 +38,7 @@
     "beat": "ph_sea_energy",
     "url": "https://businessmirror.com.ph/business/feed/",
     "type": "rss",
-    "checkedAt": "2026-11-28T22:20:40.127Z"
+    "checkedAt": "2026-12-05T22:34:11.717Z"
   },
   {
     "source": "Philippine Star Business Energy",
@@ -46,12 +46,12 @@
     "health": "healthy",
     "fetchedCount": 20,
     "normalizedCount": 20,
-    "droppedCount": 18,
-    "keptCount": 2,
+    "droppedCount": 20,
+    "keptCount": 0,
     "beat": "ph_sea_energy",
     "url": "https://www.philstar.com/rss/business",
     "type": "rss",
-    "checkedAt": "2026-11-28T22:20:40.127Z"
+    "checkedAt": "2026-12-05T22:34:11.717Z"
   },
   {
     "source": "Malaya Business",
@@ -64,7 +64,7 @@
     "beat": "ph_sea_energy",
     "url": "https://malaya.com.ph/feed/",
     "type": "rss",
-    "checkedAt": "2026-11-28T22:20:40.127Z"
+    "checkedAt": "2026-12-05T22:34:11.717Z"
   },
   {
     "source": "BusinessWorld Energy",
@@ -77,6 +77,6 @@
     "beat": "ph_sea_energy",
     "url": "https://www.bworldonline.com/feed/",
     "type": "rss",
-    "checkedAt": "2026-11-28T22:20:40.127Z"
+    "checkedAt": "2026-12-05T22:34:11.717Z"
   }
 ]

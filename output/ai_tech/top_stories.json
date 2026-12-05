@@ -1,109 +1,46 @@
 {
   "top_stories": [
     {
-      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-      "source": "OpenAI Blog",
-      "date": "2026-11-04T07:00:00.000Z",
-      "summary": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.",
+      "title": "Globe Business steps up to power McDonald’s Philippines’ nationwide cloud and network infrastructure",
+      "source": "BusinessWorld AI/Tech",
+      "date": "2026-12-03T16:02:21.000Z",
+      "summary": "McDonald’s Philippines taps Globe Business to accelerate intelligent transformation Behind every McDonald’s order, whether placed at the counter,…",
       "tags": [
-        "ai_automation",
-        "cybersecurity"
+        "enterprise_tech",
+        "telecom_connectivity"
       ],
-      "priority_score": 20.2,
-      "priority_reasons": [
-        "vendor_announcement_supporting_signal",
-        "model_or_platform_change",
-        "infrastructure_move",
-        "policy_shift",
-        "material_technology_effect",
-        "cybersecurity_or_resilience_signal",
-        "safety_or_governance",
-        "broad_ecosystem_impact",
-        "editorial_source_confirmation",
-        "minor_or_routine",
-        "vendor_announcement_demoted"
-      ],
-      "why_it_matters": "This belongs in the top group because its effects reach across multiple parts of the technology ecosystem, such as businesses, governments, infrastructure operators, consumers, or regulators."
-    },
-    {
-      "title": "Cybersecurity in the Age of AI",
-      "source": "Inquirer Tech",
-      "date": "2026-11-14T09:13:28.000Z",
-      "summary": "The patch-and-pray era is ending. October 2026 has delivered an extraordinary cluster of critical security disclosures, including flaws in foundational internet infrastructure. Some are calling it “Black October.” Others call it the start of the “Vulnpocalypse.” Regardless of the label, AI-accelerated discovery is s...",
-      "tags": [
-        "cybersecurity"
-      ],
-      "priority_score": 17.7,
-      "priority_reasons": [
-        "reported_or_regulatory_development",
-        "policy_shift",
-        "material_technology_effect",
-        "cybersecurity_or_resilience_signal",
-        "safety_or_governance",
-        "practical_usability_impact",
-        "editorial_source_confirmation"
-      ],
-      "why_it_matters": "This belongs in the top group because it is a reported or official development with consequences beyond vendor positioning."
-    },
-    {
-      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-      "source": "TechCrunch AI",
-      "date": "2026-11-25T15:41:43.000Z",
-      "summary": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck. ⁠Anita Verma-Lallian⁠ has been sel...",
-      "tags": [
-        "tech_infrastructure",
-        "enterprise_tech"
-      ],
-      "priority_score": 17.6,
-      "priority_reasons": [
-        "reported_or_regulatory_development",
-        "model_or_platform_change",
-        "infrastructure_move",
-        "material_technology_effect",
-        "enterprise_scale_signal",
-        "multi_group_impact",
-        "editorial_source_confirmation"
-      ],
-      "why_it_matters": "This belongs in the top group because it is a reported or official development with consequences beyond vendor positioning."
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "source": "TechCrunch AI",
-      "date": "2026-11-26T20:03:54.000Z",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "tags": [
-        "tech_infrastructure",
-        "consumer_tech_shift"
-      ],
-      "priority_score": 15.3,
+      "priority_score": 18.3,
       "priority_reasons": [
         "reported_material_development",
         "infrastructure_move",
         "material_technology_effect",
-        "consumer_behavior_or_market_shift",
-        "strategic_partnership",
+        "connectivity_expansion_signal",
+        "enterprise_scale_signal",
+        "multi_group_impact",
         "editorial_source_confirmation"
       ],
       "why_it_matters": "This matters because it is a concrete development in infrastructure, deployment, market behavior, or investment rather than vendor commentary."
     },
     {
-      "title": "Microsoft Outlook outage: perils of relying on big tech",
-      "source": "Inquirer Tech",
-      "date": "2026-11-13T20:29:36.000Z",
-      "summary": "“I hope this email finds you well.” It apparently has not. Filipinos woke up today to an outage of Microsoft cloud services including Microsoft Outlook, MS Teams, and Office 365, the premiere suite for the backbone of most global enterprises across different industries. It has been more than 12 hours since the outag...",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "source": "TechCrunch AI",
+      "date": "2026-12-03T16:40:08.000Z",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
       "tags": [
-        "general_ai_tech"
+        "ai_automation",
+        "tech_infrastructure"
       ],
-      "priority_score": 15.2,
+      "priority_score": 17.3,
       "priority_reasons": [
-        "reported_material_development",
+        "reported_or_regulatory_development",
+        "model_or_platform_change",
         "infrastructure_move",
+        "policy_shift",
         "material_technology_effect",
-        "enterprise_scale_signal",
-        "broad_ecosystem_impact",
+        "practical_usability_impact",
         "editorial_source_confirmation"
       ],
-      "why_it_matters": "This belongs in the top group because its effects reach across multiple parts of the technology ecosystem, such as businesses, governments, infrastructure operators, consumers, or regulators."
+      "why_it_matters": "This belongs in the top group because it is a reported or official development with consequences beyond vendor positioning."
     },
     {
       "title": "Managing frontier AI risk: From training to deployment",
@@ -150,47 +87,61 @@
       "why_it_matters": "This belongs in the top group because its effects reach across multiple parts of the technology ecosystem, such as businesses, governments, infrastructure operators, consumers, or regulators."
     },
     {
-      "title": "DEFA 2026: Three ways it benefits Filipinos",
-      "source": "Inquirer Tech",
-      "date": "2026-11-14T17:56:26.000Z",
-      "summary": "MANILA, Philippines – At the ASEAN Business & Investment Summit held today at the Solaire Resort Grand Ballroom, H.E. DTI Secretary Cristina Roque announced that the ASEAN Digital Economy Framework Agreement (DEFA) had just been signed and will be presented to the President tomorrow. What is DEFA? This agreement has...",
+      "title": "Top contributors of 2026: 32 voices on why judgement still matters in the age of AI",
+      "source": "e27 SEA Tech",
+      "date": "2026-11-30T05:31:23.000Z",
+      "summary": "Every year, the e27 Contributor Programme brings together the people building, funding and shaping Southeast Asia’s tech ecosystem to share what they’re seeing on the ground. In 2026, more than 500 contributors from over 35 countries published more than 1,650 articles with us, on everything from AI and cybersecurity...",
       "tags": [
-        "enterprise_tech",
-        "digital_policy"
+        "cybersecurity",
+        "startups_vc"
       ],
-      "priority_score": 14.2,
+      "priority_score": 13.9,
       "priority_reasons": [
-        "reported_or_regulatory_development",
         "policy_shift",
         "material_technology_effect",
-        "enterprise_scale_signal",
+        "cybersecurity_or_resilience_signal",
+        "safety_or_governance",
         "practical_usability_impact",
         "editorial_source_confirmation"
       ],
-      "why_it_matters": "This belongs in the top group because it is a reported or official development with consequences beyond vendor positioning."
-    }
-  ],
-  "secondary_signals": [
+      "why_it_matters": "This matters because cybersecurity pressure can quickly change operating risk, compliance expectations, and public trust."
+    },
     {
-      "title": "Heimstaden is changing residential real estate management with AI",
-      "source": "OpenAI Blog",
-      "date": "2026-11-03T08:00:00.000Z",
-      "summary": "Discover how Heimstaden uses OpenAI’s ChatGPT Enterprise and Codex to transform property management, cut costs, and empower employees across Europe.",
+      "title": "ADB Approves $246 Million Loan to Strengthen Georgian Railway and Enhance Regional Connectivity",
+      "source": "Asian Development Bank Digital Economy",
+      "date": "2026-12-03T00:00:00.000Z",
+      "summary": "ADB has approved a €219 million ($246 million equivalent) loan to strengthen JSC Georgian Railway’s operational and institutional capacity to respond to freight and passenger traffic demand, improve service reliability and sustainable operations, and reinforce Georgia’s competitive position along the Middle Corridor...",
       "tags": [
-        "ai_automation",
-        "enterprise_tech"
+        "general_ai_tech"
       ],
-      "priority_score": 13.7,
+      "priority_score": 13.3,
       "priority_reasons": [
-        "vendor_announcement_supporting_signal",
-        "model_or_platform_change",
-        "policy_shift",
-        "material_technology_effect",
+        "reported_or_regulatory_development",
+        "connectivity_expansion_signal",
         "enterprise_scale_signal",
         "multi_group_impact",
         "editorial_source_confirmation"
       ],
-      "note": "Useful because it affects more than one important audience or buyer group."
+      "why_it_matters": "This belongs in the top group because it is a reported or official development with consequences beyond vendor positioning."
+    },
+    {
+      "title": "The most impressive AI number this month is also the least checked",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-02T02:00:15.000Z",
+      "summary": "On 17 September, Singapore’s trade data produced a number that travelled fast: non-oil domestic exports (NODX) rose 46.2 per cent year-on-year in August, driven by a 131.8 per cent surge in electronics shipments. Personal computers were up 237.9 per cent. Integrated circuits rose 90.9 per cent. Total merchandise tra...",
+      "tags": [
+        "consumer_tech_shift"
+      ],
+      "priority_score": 13.1,
+      "priority_reasons": [
+        "reported_material_development",
+        "infrastructure_move",
+        "material_technology_effect",
+        "consumer_behavior_or_market_shift",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because it is a concrete development in infrastructure, deployment, market behavior, or investment rather than vendor commentary."
     },
     {
       "title": "PH telco: 5G mobile data usage breaches 5,029 petabytes",
@@ -201,7 +152,7 @@
         "tech_infrastructure",
         "telecom_connectivity"
       ],
-      "priority_score": 12.8,
+      "priority_score": 12.4,
       "priority_reasons": [
         "reported_material_development",
         "infrastructure_move",
@@ -209,8 +160,10 @@
         "connectivity_expansion_signal",
         "editorial_source_confirmation"
       ],
-      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
-    },
+      "why_it_matters": "This matters because it is a concrete development in infrastructure, deployment, market behavior, or investment rather than vendor commentary."
+    }
+  ],
+  "secondary_signals": [
     {
       "title": "5G coverage expanded in CAMANAVA for TNT",
       "source": "Inquirer Tech",
@@ -220,52 +173,13 @@
         "tech_infrastructure",
         "telecom_connectivity"
       ],
-      "priority_score": 12.6,
+      "priority_score": 12.2,
       "priority_reasons": [
         "reported_material_development",
         "infrastructure_move",
         "material_technology_effect",
         "connectivity_expansion_signal",
         "editorial_source_confirmation"
-      ],
-      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
-    },
-    {
-      "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-      "source": "OpenAI Blog",
-      "date": "2026-11-04T00:00:00.000Z",
-      "summary": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service.",
-      "tags": [
-        "ai_automation",
-        "enterprise_tech"
-      ],
-      "priority_score": 12.2,
-      "priority_reasons": [
-        "vendor_announcement_supporting_signal",
-        "infrastructure_move",
-        "material_technology_effect",
-        "enterprise_scale_signal",
-        "multi_group_impact",
-        "editorial_source_confirmation"
-      ],
-      "note": "Useful because it affects more than one important audience or buyer group."
-    },
-    {
-      "title": "AI-powered customer service platform bags fourth international award",
-      "source": "Philippine Star Business AI/Tech",
-      "date": "2026-11-28T08:37:00.000Z",
-      "summary": "An artificial intelligence-powered customer service platform has received its fourth international award this year, earning a Silver Stevie at the 2026 International Business Awards.",
-      "tags": [
-        "enterprise_tech"
-      ],
-      "priority_score": 11.8,
-      "priority_reasons": [
-        "reported_material_development",
-        "enterprise_scale_signal",
-        "ph_ai_economic_transformation",
-        "multi_group_impact",
-        "editorial_source_confirmation",
-        "minor_or_routine"
       ],
       "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
     },
@@ -278,7 +192,7 @@
         "tech_infrastructure",
         "telecom_connectivity"
       ],
-      "priority_score": 11.4,
+      "priority_score": 11.2,
       "priority_reasons": [
         "reported_material_development",
         "infrastructure_move",
@@ -308,24 +222,22 @@
       "note": "Useful because it points to material technology impact beyond a single announcement."
     },
     {
-      "title": "How Cisco defends at machine speed with OpenAI",
-      "source": "OpenAI Blog",
-      "date": "2026-11-03T08:00:00.000Z",
-      "summary": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses.",
+      "title": "Tech firm sees opening for Filipino talent in AI race",
+      "source": "Inquirer Business AI/Tech",
+      "date": "2026-12-04T02:10:00.000Z",
+      "summary": "MANILA, Philippines — The race to dominate the artificial intelligence (AI) industry is well under way. But while not every country can build the chips and infrastructure behind the technology, each can compete for a role in putting it to work. Makati-based technology firm Amihan Global Strategies is betting that Fi...",
       "tags": [
-        "enterprise_tech"
+        "tech_infrastructure"
       ],
-      "priority_score": 10.7,
+      "priority_score": 10.3,
       "priority_reasons": [
-        "vendor_announcement_supporting_signal",
-        "model_or_platform_change",
+        "reported_material_development",
+        "infrastructure_move",
         "material_technology_effect",
-        "safety_or_governance",
-        "enterprise_scale_signal",
         "practical_usability_impact",
         "editorial_source_confirmation"
       ],
-      "note": "Shows practical adoption or rollout worth tracking."
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
     },
     {
       "title": "Plastering House Bill 11014 against real world AI workflows",
@@ -335,7 +247,7 @@
       "tags": [
         "general_ai_tech"
       ],
-      "priority_score": 10.6,
+      "priority_score": 10.2,
       "priority_reasons": [
         "reported_material_development",
         "policy_shift",
@@ -367,40 +279,40 @@
       "note": "Useful because it affects more than one important audience or buyer group."
     },
     {
-      "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+      "title": "Expanding AI access for California’s public servants",
       "source": "OpenAI Blog",
-      "date": "2026-11-02T00:00:00.000Z",
-      "summary": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies.",
+      "date": "2026-12-04T16:00:00.000Z",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "tags": [
-        "cybersecurity"
+        "enterprise_tech"
       ],
-      "priority_score": 9.7,
+      "priority_score": 9.3,
       "priority_reasons": [
-        "vendor_authored_context",
-        "cybersecurity_or_resilience_signal",
-        "strategic_partnership",
-        "safety_or_governance",
-        "practical_usability_impact",
-        "editorial_source_confirmation"
+        "vendor_announcement_supporting_signal",
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "broad_ecosystem_impact",
+        "editorial_source_confirmation",
+        "minor_or_routine"
       ],
-      "note": "Worth tracking for operating risk, compliance, or resilience implications."
+      "note": "Useful because it has broad practical impact across the technology ecosystem."
     },
     {
-      "title": "US chip curbs split China’s AI field into owners and renters",
-      "source": "e27 SEA Tech",
-      "date": "2026-11-25T09:17:01.000Z",
-      "summary": "For two years, China’s leanest AI labs ran on a simple bet: you don’t need to own the chips if you can rent them somewhere else. Washington has just called that bet. New US export rules could split China’s AI industry in two, favouring tech giants that own their chips, clouds and prepaid computing capacity […] The p...",
+      "title": "Globe, Khan Academy Philippines help Filipino students bridge learning gaps with AI+ digital tools",
+      "source": "BusinessWorld AI/Tech",
+      "date": "2026-12-03T16:02:41.000Z",
+      "summary": "Globe customers can access Unli Khan Academy for as low as 2 Globe Rewards points through GlobeOne Filipino…",
       "tags": [
-        "tech_infrastructure"
+        "telecom_connectivity"
       ],
-      "priority_score": 9.6,
+      "priority_score": 9.3,
       "priority_reasons": [
-        "reported_or_regulatory_development",
-        "infrastructure_move",
-        "practical_usability_impact",
+        "reported_material_development",
+        "connectivity_expansion_signal",
+        "multi_group_impact",
         "editorial_source_confirmation"
       ],
-      "note": "Useful as a reported or official development rather than vendor-authored positioning."
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
     },
     {
       "title": "Singapore Airlines elevates travel & work with OpenAI technology",
@@ -422,41 +334,108 @@
       "note": "Useful because it has broad practical impact across the technology ecosystem."
     },
     {
-      "title": "Why Chillaccount Leads AI Accounting Software for Import and Export Business in Malaysia",
+      "title": "The littlest companies could have the biggest AI profits",
       "source": "e27 SEA Tech",
-      "date": "2026-11-26T08:48:45.000Z",
-      "summary": "Meeting Malaysia e-Invoicing Mandates Across Cross-Border Trade Malaysian importers and exporters face strict compliance demands under the Inland Revenue Board of Malaysia (LHDN) MyInvois framework, where both domestic and cross-border transactions require real-time digital validation in structured UBL 2.1 format. E...",
+      "date": "2026-12-01T03:30:35.000Z",
+      "summary": "A 133-year-old Singaporean soy sauce company is proof that the lowest-tech and smallest businesses might have the biggest opportunities to use AI to generate profits, relative to their enterprise size. Both Singapore and Malaysia are renowned as high-tech manufacturing economies, but small and low-tech businesses ac...",
       "tags": [
         "enterprise_tech"
       ],
-      "priority_score": 8.6,
-      "priority_reasons": [
-        "reported_material_development",
-        "enterprise_scale_signal",
-        "multi_group_impact",
-        "editorial_source_confirmation"
-      ],
-      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
-    },
-    {
-      "title": "Choosing the Best ERP Software for Enterprise AI Deployment in Singapore’s Engineering Industry",
-      "source": "e27 SEA Tech",
-      "date": "2026-11-27T00:00:12.000Z",
-      "summary": "Why Do Engineering Enterprises in Singapore Demand Proven AI Architecture Over Startup Experiments? Engineering contractors, precision equipment builders, and mechanical and electrical specialists in Singapore operate under tight tender margins, strict statutory milestones, and complex multi-site coordination. Selec...",
-      "tags": [
-        "enterprise_tech",
-        "startups_vc"
-      ],
-      "priority_score": 8.3,
+      "priority_score": 9.1,
       "priority_reasons": [
         "reported_material_development",
         "material_technology_effect",
         "enterprise_scale_signal",
         "practical_usability_impact",
-        "editorial_source_confirmation",
-        "minor_or_routine"
+        "editorial_source_confirmation"
       ],
       "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
+    },
+    {
+      "title": "One in six Southeast Asian shoppers now finds products via AI. The rest are waiting for a sale",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-03T04:56:15.000Z",
+      "summary": "The chatbot has made it into the Southeast Asian shopping basket, but it is not yet at the front of the queue. Some 16 per cent of consumers in the region discovered a new product through an AI assistant in the past three months, according to Milieu Insight’s Consumer Outlook Report 2027. The Singapore-based researc...",
+      "tags": [
+        "general_ai_tech"
+      ],
+      "priority_score": 8.3,
+      "priority_reasons": [
+        "reported_or_regulatory_development",
+        "policy_shift",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful as a reported or official development rather than vendor-authored positioning."
+    },
+    {
+      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+      "source": "OpenAI Blog",
+      "date": "2026-11-10T00:00:00.000Z",
+      "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 8.2,
+      "priority_reasons": [
+        "vendor_announcement_supporting_signal",
+        "model_or_platform_change",
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Shows practical adoption or rollout worth tracking."
+    },
+    {
+      "title": "Vibe revenue: Rocket.new’s collapse is a warning Southeast Asia’s AI investors cannot ignore",
+      "source": "e27 SEA Tech",
+      "date": "2026-11-30T06:05:53.000Z",
+      "summary": "Two numbers landed in the same week, and they tell the same story from opposite ends. The first is US$30 billion. That is what Sierra, the AI customer service company co-founded by former Salesforce co-CEO Bret Taylor, says it is now worth after announcing a US$1.75 billion Series F led by Greenoaks and Lightspeed....",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 7.9,
+      "priority_reasons": [
+        "reported_material_development",
+        "policy_shift",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
+    },
+    {
+      "title": "The rise of the AI-enabled SME: Rethinking growth, people and the economics of scale",
+      "source": "e27 SEA Tech",
+      "date": "2026-11-30T03:00:13.000Z",
+      "summary": "Singapore, Hong Kong and London may sit in different parts of the world, but businesses in these cities face a familiar equation: business moves fast, talent is expensive, and growth can get heavy very quickly. Sometimes the top line grows while the bottom line groans More customers can lift the top line, but growth...",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 6.9,
+      "priority_reasons": [
+        "reported_material_development",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
+    },
+    {
+      "title": "Globe, Kickstart Ventures tap global startup innovation to expand digital ecosystem",
+      "source": "BusinessWorld AI/Tech",
+      "date": "2026-12-04T05:00:41.000Z",
+      "summary": "Globe is leveraging its network capabilities, strategic investments, and access to global startup innovation to unlock new opportunities…",
+      "tags": [
+        "telecom_connectivity",
+        "startups_vc"
+      ],
+      "priority_score": 6.3,
+      "priority_reasons": [
+        "material_technology_effect",
+        "connectivity_expansion_signal",
+        "editorial_source_confirmation"
+      ],
+      "note": "Worth tracking for access, coverage, or digital-service reach."
     }
   ]
 }

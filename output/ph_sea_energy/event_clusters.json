@@ -2,124 +2,53 @@
   {
     "cluster_id": "energy_001",
     "cluster_kind": "same_event",
-    "lead_story_id": "af6d1da0fdea",
+    "lead_story_id": "1304f09fa17a",
     "story_count": 3,
     "story_ids": [
-      "af6d1da0fdea",
-      "a3d2813858a5",
-      "976aa7365e8a"
+      "1304f09fa17a",
+      "7b7375fa0caa",
+      "52d9bbf16a60"
     ],
     "story_titles": [
-      "November inflation may breach 8% – BSP",
-      "BSP sees November inflation reaching 7.2%-8.2%",
-      "BOC speeds up cargo release, removes prior IAS clearance"
+      "Pump prices seen climbing next week, snapping four-week rollback",
+      "Motorists face up to P3.50/L price hike next week",
+      "Philippine inflation eases to 7.4 pct. in Nov. as fuel prices drop"
     ],
     "associated_stories": [
       {
-        "id": "af6d1da0fdea",
-        "title": "November inflation may breach 8% – BSP",
-        "url": "https://www.philstar.com/business/2026/11/29/2573307/november-inflation-may-breach-8-bsp",
-        "source": "Philippine Star Business Energy",
-        "published_at": "2026-11-28T16:00:00.000Z"
-      },
-      {
-        "id": "a3d2813858a5",
-        "title": "BSP sees November inflation reaching 7.2%-8.2%",
-        "url": "https://www.philstar.com/business/2026/11/28/2573263/bsp-sees-november-inflation-reaching-72-82",
-        "source": "Philippine Star Business Energy",
-        "published_at": "2026-11-28T09:16:00.000Z"
-      },
-      {
-        "id": "976aa7365e8a",
-        "title": "BOC speeds up cargo release, removes prior IAS clearance",
-        "url": "https://business.inquirer.net/622990/boc-speeds-up-cargo-release-removes-prior-ias-clearance",
-        "source": "Inquirer Business Energy",
-        "published_at": "2026-11-26T19:02:16.000Z"
-      }
-    ],
-    "entities": [],
-    "event_label": "Electricity rate, tariff, or recovery movement",
-    "compression_line": "Electricity cost recovery or tariff signals are moving through the regulated price chain rather than appearing as isolated company news.",
-    "priority_score": 36,
-    "editorial_bucket": "context_watch",
-    "cluster_type": "pattern",
-    "cluster_classification": "secondary",
-    "supporting_story_ids": [
-      "a3d2813858a5",
-      "976aa7365e8a"
-    ],
-    "primary_theme_id": "energy_power_costs_moving_through_recovery",
-    "primary_theme_label": "Electricity costs are moving through rates and recovery"
-  },
-  {
-    "cluster_id": "energy_002",
-    "cluster_kind": "same_event",
-    "lead_story_id": "6ba108801af6",
-    "story_count": 2,
-    "story_ids": [
-      "6ba108801af6",
-      "c214356782be"
-    ],
-    "story_titles": [
-      "Rising fuel costs, currency woes force AirAsia layoffs",
-      "Pump prices seen down for 4th straight week"
-    ],
-    "associated_stories": [
-      {
-        "id": "6ba108801af6",
-        "title": "Rising fuel costs, currency woes force AirAsia layoffs",
-        "url": "https://business.inquirer.net/622951/rising-fuel-costs-currency-woes-force-airasia-layoffs",
-        "source": "Inquirer Business Energy",
-        "published_at": "2026-11-26T13:56:20.000Z"
-      },
-      {
-        "id": "c214356782be",
-        "title": "Pump prices seen down for 4th straight week",
-        "url": "https://malaya.com.ph/business/business-news/pump-prices-seen-down-for-4th-straight-week",
+        "id": "1304f09fa17a",
+        "title": "Pump prices seen climbing next week, snapping four-week rollback",
+        "url": "https://malaya.com.ph/business/business-news/pump-prices-seen-climbing-next-week-snapping-four-week-rollback",
         "source": "Malaya Business",
-        "published_at": "2026-11-28T08:22:00.000Z"
+        "published_at": "2026-12-05T06:49:00.000Z"
+      },
+      {
+        "id": "7b7375fa0caa",
+        "title": "Motorists face up to P3.50/L price hike next week",
+        "url": "https://business.inquirer.net/624065/motorists-face-up-to-p3-50-l-price-hike-next-week",
+        "source": "Inquirer Business Energy",
+        "published_at": "2026-12-04T11:01:19.000Z"
+      },
+      {
+        "id": "52d9bbf16a60",
+        "title": "Philippine inflation eases to 7.4 pct. in Nov. as fuel prices drop",
+        "url": "https://business.inquirer.net/624055/philippine-inflation-eases-to-7-4-pct-in-nov-as-fuel-prices-drop",
+        "source": "Inquirer Business Energy",
+        "published_at": "2026-12-04T10:20:51.000Z"
       }
     ],
     "entities": [],
     "event_label": "Fuel price movement",
     "compression_line": "Fuel prices are moving through pump-price signals, changing the near-term cost read for consumers and fuel-sensitive sectors.",
-    "priority_score": 28,
+    "priority_score": 20,
     "editorial_bucket": "background",
     "cluster_type": "pattern",
-    "cluster_classification": "secondary",
+    "cluster_classification": "primary",
     "supporting_story_ids": [
-      "c214356782be"
+      "7b7375fa0caa",
+      "52d9bbf16a60"
     ],
     "primary_theme_id": "energy_fuel_prices_easing",
     "primary_theme_label": "Fuel prices are easing through rollbacks"
-  },
-  {
-    "cluster_id": "energy_003",
-    "cluster_kind": "same_event",
-    "lead_story_id": "2eff5b0defec",
-    "story_count": 1,
-    "story_ids": [
-      "2eff5b0defec"
-    ],
-    "story_titles": [
-      "ACEN to beef up power capacity amid El Niño"
-    ],
-    "associated_stories": [
-      {
-        "id": "2eff5b0defec",
-        "title": "ACEN to beef up power capacity amid El Niño",
-        "url": "https://business.inquirer.net/623185/acen-to-beef-up-power-capacity-amid-el-nino",
-        "source": "Inquirer Business Energy",
-        "published_at": "2026-11-28T02:18:00.000Z"
-      }
-    ],
-    "entities": [],
-    "event_label": "Project execution and infrastructure progress",
-    "compression_line": "Infrastructure execution is moving through rehabilitation, EPC, commissioning, or delivery steps that affect system capability.",
-    "priority_score": 20,
-    "editorial_bucket": "background",
-    "cluster_type": "event",
-    "cluster_classification": "watch",
-    "supporting_story_ids": []
   }
 ]

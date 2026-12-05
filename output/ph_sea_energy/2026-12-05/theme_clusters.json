@@ -1,0 +1,45 @@
+[
+  {
+    "theme_id": "energy_fuel_prices_easing",
+    "theme_label": "Fuel prices are easing through rollbacks",
+    "theme_summary": "Pump-price movement is pointing downward, with diesel, gasoline, and fuel-monitor stories reinforcing the same cost direction.",
+    "story_count": 3,
+    "cluster_ids": [
+      "energy_001"
+    ],
+    "story_ids": [
+      "1304f09fa17a",
+      "7b7375fa0caa",
+      "52d9bbf16a60"
+    ],
+    "associated_stories": [
+      {
+        "id": "1304f09fa17a",
+        "title": "Pump prices seen climbing next week, snapping four-week rollback",
+        "url": "https://malaya.com.ph/business/business-news/pump-prices-seen-climbing-next-week-snapping-four-week-rollback",
+        "source": "Malaya Business",
+        "published_at": "2026-12-05T06:49:00.000Z"
+      },
+      {
+        "id": "7b7375fa0caa",
+        "title": "Motorists face up to P3.50/L price hike next week",
+        "url": "https://business.inquirer.net/624065/motorists-face-up-to-p3-50-l-price-hike-next-week",
+        "source": "Inquirer Business Energy",
+        "published_at": "2026-12-04T11:01:19.000Z"
+      },
+      {
+        "id": "52d9bbf16a60",
+        "title": "Philippine inflation eases to 7.4 pct. in Nov. as fuel prices drop",
+        "url": "https://business.inquirer.net/624055/philippine-inflation-eases-to-7-4-pct-in-nov-as-fuel-prices-drop",
+        "source": "Inquirer Business Energy",
+        "published_at": "2026-12-04T10:20:51.000Z"
+      }
+    ],
+    "dominant_reason_codes": [],
+    "dominant_angle_signals": [],
+    "top_story_refs": [
+      "1304f09fa17a"
+    ],
+    "theme_type": "primary"
+  }
+]
