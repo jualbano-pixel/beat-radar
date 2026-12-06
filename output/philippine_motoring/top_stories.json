@@ -1,120 +1,106 @@
 {
   "top_stories": [
     {
-      "title": "URC sees 2027 sales growth despite high cost of fuel, inputs",
-      "source": "Inquirer Business",
-      "date": "2026-11-30T02:12:00.000Z",
-      "summary": "MANILA, Philippines — Universal Robina Corp. (URC) expects revenue to grow by mid- to high-single digits in 2027. The food and beverage manufacturer expects this to be driven by higher volume sales across its four business segments, although elevated fuel and input costs may limit operating profit growth. Jose Migue...",
+      "title": "Ford PH looking to bump up EV market share in 2027 with new models",
+      "source": "TopGear Philippines",
+      "date": "2026-12-04T10:33:00.000Z",
+      "summary": "Sounds like it’s going to be a very busy 30th anniversary for Ford PH",
       "tags": [
-        "ownership_cost",
-        "consumer_demand_shift",
-        "product_market_signal"
+        "ev_transition_gap",
+        "consumer_demand_shift"
       ],
-      "priority_score": 4.8,
+      "priority_score": 5.4,
       "priority_reasons": [
-        "enterprise_scale_signal",
-        "practical_usability_impact",
-        "editorial_source_confirmation"
+        "material_technology_effect",
+        "consumer_behavior_or_market_shift"
+      ],
+      "why_it_matters": "This matters because it points to a change in consumer adoption, market share, or ecosystem direction rather than a routine device launch."
+    },
+    {
+      "title": "2026 Kia Technician Bootcamp enhances brand’s EV service readiness",
+      "source": "TopGear Philippines",
+      "date": "2026-12-04T08:09:00.000Z",
+      "summary": "Participants’ fundamental skills were developed further for work with EVs",
+      "tags": [
+        "ev_transition_gap"
+      ],
+      "priority_score": 3.4,
+      "priority_reasons": [
+        "enterprise_scale_signal"
       ],
       "why_it_matters": "This is a strong editorial signal because it shows technology moving into real-world deployment at scale. It points to traction beyond experimentation."
     },
     {
-      "title": "P3/liter price cuts seen for diesel, gasoline",
-      "source": "Inquirer Business",
-      "date": "2026-11-28T05:46:00.000Z",
-      "summary": "Another round of fuel price rollbacks is scheduled for next week following signs of rising supply in the global market. Jetti Petroleum president Leo Bellas said on Friday diesel and gasoline prices could drop by P3 to P3.50 per liter, based on foreign exchange movements and on trading at the Mean of Platts Singapor...",
+      "title": "Gallery: The fully electric BYD Sealion 08 in the metal",
+      "source": "TopGear Philippines",
+      "date": "2026-12-02T02:26:00.000Z",
+      "summary": "Should BYD Cars Philippines bring over this flagship model?",
       "tags": [
-        "pricing_pressure",
-        "ownership_cost",
-        "supply_availability"
-      ],
-      "priority_score": 4.8,
-      "priority_reasons": [
-        "policy_shift",
-        "editorial_source_confirmation"
-      ],
-      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
-    },
-    {
-      "title": "Diesel, gasoline prices to drop by P3/liter next week",
-      "source": "Inquirer Business",
-      "date": "2026-11-27T10:01:27.000Z",
-      "summary": "MANILA, Philippines — Motorists will get more relief from rising costs, as oil firms are expected to implement another round of price rollbacks amid an improving fuel supply outlook. In an advisory on Friday, Jetti Petroleum president Leo Bellas said diesel prices and gasoline prices could drop by P3 to P3.50 per li...",
-      "tags": [
-        "pricing_pressure",
-        "ownership_cost",
-        "supply_availability",
         "product_market_signal"
       ],
-      "priority_score": 4.6,
+      "priority_score": 1.7,
       "priority_reasons": [
-        "policy_shift",
-        "editorial_source_confirmation"
+        "model_or_platform_change"
       ],
-      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
+      "why_it_matters": "This belongs in the top group because it changes what developers, businesses, or users can do with an important AI platform. It has clear downstream ecosystem impact."
     },
     {
-      "title": "CFMoto’s all-new four-cylinder sportbike, the 500SR, is now in PH with a P399.9k price tag",
-      "source": "TopGear Philippines",
-      "date": "2026-11-25T09:20:00.000Z",
-      "summary": "The brand adds another competitive offering to its growing big-bike lineup",
+      "title": "Oil price swings, El Niño may stall disinflation",
+      "source": "BusinessWorld Online",
+      "date": "2026-12-06T12:44:05.000Z",
+      "summary": "PHILIPPINE INFLATION may have already peaked for the year as the headline print slowed in November, oil price volatility, weather disruptions, and holiday-driven demand pressures stand in the way of a sustained deceleration, analysts said.",
       "tags": [
-        "pricing_pressure"
-      ],
-      "priority_score": 4.2,
-      "priority_reasons": [
-        "policy_shift"
-      ],
-      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
-    },
-    {
-      "title": "Honda donates 200 helmets to grade-schoolers through its ‘Kids on Safety’ program",
-      "source": "TopGear Philippines",
-      "date": "2026-11-25T03:42:00.000Z",
-      "summary": "The program also included various road safety seminars",
-      "tags": [
-        "motoring_infrastructure"
-      ],
-      "priority_score": 2.7,
-      "priority_reasons": [
-        "safety_or_governance"
-      ],
-      "why_it_matters": "This matters because it affects how AI systems are governed, evaluated, or deployed responsibly. Those choices can shape the broader direction of the market."
-    },
-    {
-      "title": "Lower fuel surcharges await travelers in early December",
-      "source": "Inquirer Business",
-      "date": "2026-11-27T14:45:32.000Z",
-      "summary": "MANILA, Philippines — Travelers will get another reprieve next month as the Civil Aeronautics Board (CAB) announced lower fuel surcharges for the first half of December. The aviation regulator said in an advisory that it would impose a Level 13 fuel surcharge from Dec. 1 to 15, three levels lower than the Level 16 i...",
-      "tags": [
-        "ownership_cost",
-        "product_market_signal"
+        "pricing_pressure",
+        "consumer_demand_shift"
       ],
       "priority_score": 0.6,
-      "priority_reasons": [
-        "editorial_source_confirmation"
-      ],
+      "priority_reasons": [],
       "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
     },
     {
-      "title": "The Volkswagen ID. Polo GTI Clubsport Concept brings track fun to the road",
+      "title": "Could the 2027 NX be Lexus PH’s next plug-in hybrid offering?",
       "source": "TopGear Philippines",
-      "date": "2026-11-28T00:01:00.000Z",
-      "summary": "It’s got 367hp and a hatch full of fun",
+      "date": "2026-12-04T02:10:00.000Z",
+      "summary": "It would follow the RX’s lead with a PHEV option supported by HEV variants",
       "tags": [
-        "motoring_infrastructure"
+        "ev_transition_gap",
+        "product_market_signal"
       ],
       "priority_score": 0.4,
       "priority_reasons": [],
       "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
     },
     {
-      "title": "No hybrid, no problem: This is the Ferrari 296 Challenge Stradale",
+      "title": "DOTr aims to open Cavitex–CALAX Link before Christmas",
       "source": "TopGear Philippines",
-      "date": "2026-11-27T23:49:00.000Z",
-      "summary": "Arguably the coolest 296 in existence",
+      "date": "2026-12-04T01:07:00.000Z",
+      "summary": "The link will also complete the CALAX system",
       "tags": [
-        "ev_transition_gap"
+        "regulation_enforcement"
+      ],
+      "priority_score": 0.4,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "The Nissan Elgrand has been crowned the 2026–2027 Japan Car of the Year",
+      "source": "TopGear Philippines",
+      "date": "2026-12-03T10:04:00.000Z",
+      "summary": "The panel agreed that Nissan’s premium MPV raised the bar for the segment",
+      "tags": [
+        "consumer_demand_shift"
+      ],
+      "priority_score": 0.4,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "Hyundai just gave the Custin a Palisade-inspired facelift in China",
+      "source": "TopGear Philippines",
+      "date": "2026-12-03T06:21:00.000Z",
+      "summary": "No electrified powertrain in sight, but at least it looks a bit more macho",
+      "tags": [
+        "general_philippine_motoring"
       ],
       "priority_score": 0.4,
       "priority_reasons": [],
@@ -123,94 +109,64 @@
   ],
   "secondary_signals": [
     {
-      "title": "The plug-in hybrid Geely EX5 returned 39km/L in AAP fuel-eco run",
+      "title": "This could be how the all-new Nissan Skyline’s engine sounds",
       "source": "TopGear Philippines",
-      "date": "2026-11-27T03:22:00.000Z",
-      "summary": "The drive covered around 112km",
+      "date": "2026-12-03T04:03:00.000Z",
+      "summary": "In case you missed it, the JDM sports sedan is due to arrive this December",
       "tags": [
-        "ownership_cost",
-        "ev_transition_gap"
+        "general_philippine_motoring"
       ],
       "priority_score": 0.4,
       "priority_reasons": [],
       "note": "Useful supporting editorial signal."
     },
     {
-      "title": "Honda teases its all-new Alpha SUV ahead of December premiere",
+      "title": "GWM opens preorders for the fully electric Ora 5; prices start under P1.4-M",
       "source": "TopGear Philippines",
-      "date": "2026-11-26T07:45:00.000Z",
-      "summary": "Just a few weeks after the Avancier’s debut",
+      "date": "2026-12-03T03:42:00.000Z",
+      "summary": "Deliveries are expected by January 2027",
       "tags": [
-        "consumer_demand_shift"
+        "pricing_pressure",
+        "supply_availability"
       ],
       "priority_score": 0.4,
       "priority_reasons": [],
       "note": "Useful supporting editorial signal."
     },
     {
-      "title": "Less red tape, more education: New LTO chief Noreen San Luis outlines her priorities",
+      "title": "Yikes! The Honda Avancier will cost P3.55-M in Thailand",
       "source": "TopGear Philippines",
-      "date": "2026-11-26T04:13:00.000Z",
-      "summary": "San Luis was sworn in yesterday, officially beginning her term",
+      "date": "2026-12-03T01:15:00.000Z",
+      "summary": "It doesn’t look good for those hoping for more affordable Hondas",
       "tags": [
-        "regulation_enforcement"
+        "pricing_pressure"
       ],
       "priority_score": 0.4,
       "priority_reasons": [],
       "note": "Useful supporting editorial signal."
     },
     {
-      "title": "The Suzuki Dzire Hybrid now gets a fresh black-colored interior",
+      "title": "Should Xpeng bring its sharp-looking electric sports sedan to PH?",
       "source": "TopGear Philippines",
-      "date": "2026-11-25T06:15:00.000Z",
-      "summary": "At no extra cost",
+      "date": "2026-12-02T08:38:00.000Z",
+      "summary": "Also, check out these new color options revealed at Auto Guangzhou",
       "tags": [
-        "ev_transition_gap"
+        "general_philippine_motoring"
       ],
       "priority_score": 0.2,
       "priority_reasons": [],
       "note": "Useful supporting editorial signal."
     },
     {
-      "title": "Hyundai has previewed the Ioniq Earth Concept, a futuristic family SUV with coach doors",
+      "title": "Yamaha launches new Sniper 155 and Sniper 155 SP; prices start at P133.9k",
       "source": "TopGear Philippines",
-      "date": "2026-11-27T09:17:00.000Z",
-      "summary": "The company has also showcased the Ioniq Mercury Concept SUV",
+      "date": "2026-12-04T11:59:00.000Z",
+      "summary": "Along with a new Philippine-exclusive Premier Purple colorway",
       "tags": [
-        "consumer_demand_shift"
+        "pricing_pressure"
       ],
-      "priority_score": -0.6,
+      "priority_score": -2.6,
       "priority_reasons": [
-        "minor_or_routine"
-      ],
-      "note": "Useful supporting editorial signal."
-    },
-    {
-      "title": "The Geely EX2 is now the best-selling EV hatchback in PH",
-      "source": "TopGear Philippines",
-      "date": "2026-11-25T01:32:00.000Z",
-      "summary": "Over 2,100 units have been sold since the EX2’s launch in June",
-      "tags": [
-        "ev_transition_gap",
-        "product_market_signal"
-      ],
-      "priority_score": -2.8,
-      "priority_reasons": [
-        "routine_launch_without_broader_impact"
-      ],
-      "note": "Useful supporting editorial signal."
-    },
-    {
-      "title": "New P2P buses from SM Nuvali to BGC, Cubao are now available",
-      "source": "TopGear Philippines",
-      "date": "2026-11-27T06:30:00.000Z",
-      "summary": "Trips are limited and are only available on weekdays",
-      "tags": [
-        "product_market_signal"
-      ],
-      "priority_score": -3.6,
-      "priority_reasons": [
-        "minor_or_routine",
         "routine_launch_without_broader_impact"
       ],
       "note": "Useful supporting editorial signal."

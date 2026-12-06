@@ -1,0 +1,110 @@
+[
+  {
+    "theme_id": "ev_transition_gap",
+    "theme_label": "EV transition gap",
+    "theme_summary": "EV transition gap is the shared editorial thread across 4 related stories. The strongest signal is EV transition gap visible.",
+    "story_count": 4,
+    "cluster_ids": [],
+    "story_ids": [
+      "05d909a78bb0",
+      "b159ce7cfd30",
+      "506e4ee54303",
+      "aa4b3b523026"
+    ],
+    "associated_stories": [
+      {
+        "id": "05d909a78bb0",
+        "title": "Ford PH looking to bump up EV market share in 2027 with new models",
+        "url": "https://www.topgear.com.ph/news/industry-news/ford-philippines-2027-plans-a6941-20261204",
+        "source": "TopGear Philippines",
+        "published_at": "2026-12-04T10:33:00.000Z"
+      },
+      {
+        "id": "aa4b3b523026",
+        "title": "Should Xpeng bring its sharp-looking electric sports sedan to PH?",
+        "url": "https://www.topgear.com.ph/news/car-news/xpeng-p7-2027-new-colors-a6941-20261202",
+        "source": "TopGear Philippines",
+        "published_at": "2026-12-02T08:38:00.000Z"
+      },
+      {
+        "id": "b159ce7cfd30",
+        "title": "2026 Kia Technician Bootcamp enhances brand’s EV service readiness",
+        "url": "https://www.topgear.com.ph/news/industry-news/kia-ev-technician-bootcamp-2026-a6941-20261204",
+        "source": "TopGear Philippines",
+        "published_at": "2026-12-04T08:09:00.000Z"
+      },
+      {
+        "id": "506e4ee54303",
+        "title": "Could the 2027 NX be Lexus PH’s next plug-in hybrid offering?",
+        "url": "https://www.topgear.com.ph/news/car-news/lexus-nx-phev-2027-doe-a6941-20261204",
+        "source": "TopGear Philippines",
+        "published_at": "2026-12-04T02:10:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "market_signal",
+      "ongoing_story_advance",
+      "product_signal"
+    ],
+    "dominant_angle_signals": [
+      "EV transition gap visible",
+      "consumer demand shifting by segment",
+      "product launch reveals market bet"
+    ],
+    "top_story_refs": [
+      "05d909a78bb0",
+      "aa4b3b523026",
+      "b159ce7cfd30"
+    ]
+  },
+  {
+    "theme_id": "pricing_pressure",
+    "theme_label": "pricing pressure",
+    "theme_summary": "pricing pressure is the shared editorial thread across 3 related stories. The strongest signal is pricing pressure building.",
+    "story_count": 3,
+    "cluster_ids": [],
+    "story_ids": [
+      "d344ced6e625",
+      "2919c6ab92e5",
+      "b116e180e174"
+    ],
+    "associated_stories": [
+      {
+        "id": "2919c6ab92e5",
+        "title": "Yamaha launches new Sniper 155 and Sniper 155 SP; prices start at P133.9k",
+        "url": "https://www.topgear.com.ph/moto-sapiens/motorcycle-news/yamaha-sniper-155-sp-2027-launch-a4354-20261204",
+        "source": "TopGear Philippines",
+        "published_at": "2026-12-04T11:59:00.000Z"
+      },
+      {
+        "id": "d344ced6e625",
+        "title": "Oil price swings, El Niño may stall disinflation",
+        "url": "https://bworldonline.com/top-stories/2026/12/06/798993/oil-price-swings-el-nino-may-stall-disinflation",
+        "source": "BusinessWorld Online",
+        "published_at": "2026-12-06T12:44:05.000Z"
+      },
+      {
+        "id": "b116e180e174",
+        "title": "GWM opens preorders for the fully electric Ora 5; prices start under P1.4-M",
+        "url": "https://www.topgear.com.ph/news/car-news/gwm-ora-5-2027-ph-reservations-a6888-20261203",
+        "source": "TopGear Philippines",
+        "published_at": "2026-12-03T03:42:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "local_business_relevance",
+      "product_signal",
+      "market_signal"
+    ],
+    "dominant_angle_signals": [
+      "pricing pressure building",
+      "consumer demand shifting by segment",
+      "product launch reveals market bet"
+    ],
+    "top_story_refs": [
+      "2919c6ab92e5",
+      "d344ced6e625",
+      "b116e180e174"
+    ]
+  }
+]
