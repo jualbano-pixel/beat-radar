@@ -1,0 +1,67 @@
+{
+  "top_stories": [
+    {
+      "title": "Pagcor reforms land-based casino licensing",
+      "source": "Inquirer Business Property",
+      "date": "2026-12-10T02:24:00.000Z",
+      "summary": "MANILA, Philippines — The Philippine Amusement and Gaming Corp. (Pagcor) is setting minimum investments ranging from $50 million to $1 billion for land-based casinos under a new licensing framework that classifies developments according to their scale, location and type of operations. In a statement, Pagcor said it...",
+      "tags": [
+        "general_property_real_estate"
+      ],
+      "priority_score": 14.8,
+      "priority_reasons": [
+        "policy_shift",
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "ph_ai_economic_transformation",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because it shows AI changing Philippine industry structure, workforce demand, or operating models rather than only adding another product feature."
+    },
+    {
+      "title": "P500-M mega food hub to rise in Camarines Sur",
+      "source": "Inquirer Business Property",
+      "date": "2026-12-10T02:10:00.000Z",
+      "summary": "MANILA, Philippines — The Department of Agriculture (DA) has allocated P500 million for the construction of the Pili Mega Food Hub in Camarines Sur to improve farmers’ access to cold storage and commercial markets while reducing agricultural logistics costs. In a statement on Wednesday, the DA said the funding forms...",
+      "tags": [
+        "startups_vc"
+      ],
+      "priority_score": 2.8,
+      "priority_reasons": [
+        "material_technology_effect",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "High costs, vacancies keep Philippine banks wary on real estate lending",
+      "source": "Manila Bulletin Business Property JSON Fallback",
+      "date": "2026-12-08T14:29:00.000Z",
+      "summary": "Philippine banks’ exposure to real estate lending stood at its lowest level in nearly eight years as of end-September 2026, as domestic lenders maintained a cautious approach to the sector amid rising property acquisition costs. According to the latest data from the Bangko Sentral ng Pilipinas...",
+      "tags": [
+        "startups_vc"
+      ],
+      "priority_score": 1.6,
+      "priority_reasons": [
+        "practical_usability_impact"
+      ],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "Banks’ exposure to property sector stays at over 7-yr low",
+      "source": "Inquirer Business Property",
+      "date": "2026-12-09T02:30:00.000Z",
+      "summary": "MANILA, Philippines — Philippine banks kept their exposure to the volatile property sector at its lowest level in more than seven years, as higher borrowing costs and economic uncertainty continued to sap demand for real estate. Real estate loans accounted for 18.72 percent of banks’ total lending portfolio as of Se...",
+      "tags": [
+        "general_property_real_estate"
+      ],
+      "priority_score": 0.8,
+      "priority_reasons": [
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    }
+  ],
+  "secondary_signals": []
+}

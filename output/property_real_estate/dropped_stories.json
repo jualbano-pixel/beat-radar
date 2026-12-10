@@ -1,9 +1,75 @@
 [
   {
+    "title": "Bangko Sentral ng Pilipinas Discount Window Facility interest rates effective 09 December 2026",
+    "source": "BSP Property Media Releases SharePoint",
+    "date": "2026-12-06T16:00:00.000Z",
+    "reason_dropped": "hard_excluded_commerce"
+  },
+  {
     "title": "Bangko Sentral ng Pilipinas Discount Window Facility interest rates effective 10 November 2026",
     "source": "BSP Property Media Releases SharePoint",
     "date": "2026-11-08T16:00:00.000Z",
     "reason_dropped": "hard_excluded_commerce"
+  },
+  {
+    "title": "Bank lending grows by 11.8% in October",
+    "source": "BSP Property Media Releases SharePoint",
+    "date": "2026-12-08T16:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Domestic liquidity grows by 8.4% in October",
+    "source": "BSP Property Media Releases SharePoint",
+    "date": "2026-12-08T16:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "BSP highlights regional financial resilience and cooperation at ASEAN+3 meetings in Japan",
+    "source": "BSP Property Media Releases SharePoint",
+    "date": "2026-12-08T16:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "BSP backs greater access to renewable energy, energy-efficiency financing for MSMEs in PH",
+    "source": "BSP Property Media Releases SharePoint",
+    "date": "2026-12-07T16:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "GIR remains adequate as of end-Nov 2026",
+    "source": "BSP Property Media Releases SharePoint",
+    "date": "2026-12-06T16:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "BSP governor welcomes Nobel laureate, NYU professor",
+    "source": "BSP Property Media Releases SharePoint",
+    "date": "2026-12-06T16:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "BSP forum explores climate, systemic risks to financial stability",
+    "source": "BSP Property Media Releases SharePoint",
+    "date": "2026-12-06T16:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Central Banking Symposium examines global risks, policy challenges",
+    "source": "BSP Property Media Releases SharePoint",
+    "date": "2026-12-05T16:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Inflation, bumagal sa 7.4 porsyento noong Nobyembre",
+    "source": "BSP Property Media Releases SharePoint",
+    "date": "2026-12-03T16:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "November inflation drops to 7.4 percent",
+    "source": "BSP Property Media Releases SharePoint",
+    "date": "2026-12-03T16:00:00.000Z",
+    "reason_dropped": "low_relevance"
   },
   {
     "title": "BSP assures sufficient banknote, coin supply for holidays",
@@ -171,72 +237,6 @@
     "title": "FDI net inflows total US$4.8B in January-August 2026",
     "source": "BSP Property Media Releases SharePoint",
     "date": "2026-11-09T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "GIR settle at US$97.4B as of end-Oct 2026",
-    "source": "BSP Property Media Releases SharePoint",
-    "date": "2026-11-05T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "BSP: Economic stability vital to growth of emerging industries",
-    "source": "BSP Property Media Releases SharePoint",
-    "date": "2026-11-05T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "PH banks remain sound and supportive of economic activity",
-    "source": "BSP Property Media Releases SharePoint",
-    "date": "2026-11-05T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Inflation, tumaas sa 7.8 porsiyento noong Oktubre",
-    "source": "BSP Property Media Releases SharePoint",
-    "date": "2026-11-04T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "October inflation rises to 7.8 percent",
-    "source": "BSP Property Media Releases SharePoint",
-    "date": "2026-11-04T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Bank lending expands by 11.4% in September",
-    "source": "BSP Property Media Releases SharePoint",
-    "date": "2026-11-04T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Domestic liquidity grows by 9.3% in September",
-    "source": "BSP Property Media Releases SharePoint",
-    "date": "2026-11-04T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "BSP: Central banks should consider AI's impact in promoting price stability",
-    "source": "BSP Property Media Releases SharePoint",
-    "date": "2026-11-03T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "BSPEAI brings Project Shoebox Plus to Bacolod",
-    "source": "BSP Property Media Releases SharePoint",
-    "date": "2026-11-02T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Firms remain pessimistic in September, but optimistic 12 months ahead",
-    "source": "BSP Property Media Releases SharePoint",
-    "date": "2026-10-29T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Inflation forecast para sa October 2026",
-    "source": "BSP Property Media Releases SharePoint",
-    "date": "2026-10-29T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
@@ -510,177 +510,183 @@
     "reason_dropped": "dropped_time_mode"
   },
   {
-    "title": "Domestic airfares climb nearly 15% while overseas tickets rise roughly 7%",
+    "title": "GSIS pensioners will do 'proof of life' twice a year starting in 2027",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-02T15:00:00.000Z",
-    "reason_dropped": "hard_excluded_event_promo"
-  },
-  {
-    "title": "Philippines needs up to $14.8 billion to bridge digital divide—ADB study",
-    "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T19:42:00.000Z",
+    "date": "2026-12-10T07:30:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "IMF backs tighter infrastructure screening, urges Philippines to restore confidence",
+    "title": "Pag-IBIG Fund, SSS, PhilHealth pursue integrated services to simplify government transactions for Filipino workers",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T17:30:00.000Z",
+    "date": "2026-12-10T06:21:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "MAP calls on employers to settle PhilHealth dues for 20% TAPAT benefit",
+    "title": "Ease of doing business doubts grow as European firms face more Philippines hurdles",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T16:14:00.000Z",
+    "date": "2026-12-10T05:56:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Gov't debt pile approaches ₱20 trillion at end-October, exceeds end-2026 target",
+    "title": "Asia-Pacific airlines could earn just $0.20 per passenger in 2027",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T16:03:00.000Z",
+    "date": "2026-12-10T05:52:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Two Stocks could enter the PSEi in February while DigiPlus, Chinabank risk exit",
+    "title": "Business strategies in times of crisis",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T15:45:00.000Z",
+    "date": "2026-12-10T00:01:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Foreign investors pull $4.6 billion from Philippine assets despite October rebound",
+    "title": "ADB approves $80 million for funds targeting Philippine businesses, Southeast Asian startups",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T14:37:00.000Z",
+    "date": "2026-12-09T19:45:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "EcoSolar gets ERC nod to connect Capiz battery storage project to Visayas grid",
+    "title": "Cooling inflation, fuel rollbacks pull government borrowing rates lower",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T13:59:00.000Z",
+    "date": "2026-12-09T18:15:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Globe's 917Ventures develops AI tools, targets 10 startup partnerships in 2027",
+    "title": "PSEi climbs to near-month high ahead of US Fed rate decision",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T12:47:00.000Z",
+    "date": "2026-12-09T16:39:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Ayala eyes at least ₱7 billion from floating-rate securities issuance",
+    "title": "SEC orders TLREX to stop its unauthorized investment schemes",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T12:38:00.000Z",
+    "date": "2026-12-09T16:06:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "US pledges ₱8.08 billion for Philippine infrastructure under landmark agreement",
+    "title": "Non-life insurers outpace life peers with 32.5% profit jump",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T11:05:00.000Z",
+    "date": "2026-12-09T16:03:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ECOMEX 2026 Draws Over 6,000, Signals Growing Strength of Philippine E-Commerce Community",
+    "title": "DigiPlus targets 100 new titles in 2027 as casino rivals crowd online gaming",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T11:03:00.000Z",
+    "date": "2026-12-09T15:59:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Toy maker Tanika to invest ₱4.47 billion in Clark, create 10,000 jobs",
+    "title": "Big banks' lending growth hits highest since May as money supply slows",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T09:28:00.000Z",
+    "date": "2026-12-09T15:13:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Over 3,000 Tagum women entrepreneurs gear up for growth through GCash and accessible digital finance at TindaNow 2026",
+    "title": "ADB slashes Philippine growth forecast to post-pandemic low of 2.6% for 2026, raises inflation outlook",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T09:11:00.000Z",
+    "date": "2026-12-09T15:11:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Oil shock fears, GDP cuts drag Philippine stocks lower again",
+    "title": "SEC clears Tubig Pilipinas' ₱1.82-billion share sale, paving way for Maharlika investment",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T06:27:00.000Z",
+    "date": "2026-12-09T13:25:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "SteelAsia lands Taiwan lender's largest local loan for green steel project",
+    "title": "AMRO slashes Philippine growth forecasts anew, warns of stagflation risks",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T01:06:00.000Z",
+    "date": "2026-12-09T13:21:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "New CALAX sections opening soon after project cost surges over 37%",
+    "title": "DOE eyes 33,673 MW in new power, storage capacity by 2032",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-03T00:06:00.000Z",
+    "date": "2026-12-09T12:50:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "US businesses warn ASEAN trade ambitions at risk from logistics bottlenecks",
+    "title": "Unemployment rises to 3.02 million in October as more Filipinos seek work",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-02T19:00:00.000Z",
+    "date": "2026-12-09T09:13:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DOTr seeks $18-million Malolos-Clark railway consultant amid NSCR delays",
+    "title": "Salmon Bank picks new CEO after crossing ₱10 billion in assets",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-02T17:14:00.000Z",
+    "date": "2026-12-09T07:21:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BIR grants ₱509-million tax relief under one-time abatement program",
+    "title": "Gov't debt climbs to 61% of GDP in Q3 2026, but remains 'manageable' despite 'slowflation'",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-02T16:39:00.000Z",
+    "date": "2026-12-09T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "From online selling to sari-sari stores: GLoan Negosyo helps Albay entrepreneurs sustain and grow their businesses",
+    "title": "Climate damage could cost Philippines 13.6% of GDP by 2040—ADB",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-02T16:10:00.000Z",
+    "date": "2026-12-08T19:51:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "EY notes DMPL going-concern risk ahead of 2027 loan deadlines",
+    "title": "SM Supermalls playing it safe in China, doubling down on Fujian",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-02T16:05:00.000Z",
+    "date": "2026-12-08T19:07:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Maya rolls out mobile check deposits, removing need for bank visits",
+    "title": "Visa tests agentic AI in Philippines to speed up payment dispute resolution",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-02T16:01:00.000Z",
+    "date": "2026-12-08T17:23:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DigiPlus not giving up Brazil, open to M&A in New Zealand and South Africa",
+    "title": "NAIA runway closure led to ₱2-million fine against PAL at Clark",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-02T15:44:00.000Z",
+    "date": "2026-12-08T17:23:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Bank loans to MSMEs climb to ₱591 billion at end-September, but micro, small firms remain underserved",
+    "title": "Cooling inflation opens window for bond investors to lock in high yields—Manulife",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-02T15:27:00.000Z",
+    "date": "2026-12-08T15:43:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Fewer college class days hit STI Holdings' Q1 revenue",
+    "title": "Rice imports may hit 5.5 million MT as El Niño threatens harvests",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-02T14:36:00.000Z",
+    "date": "2026-12-08T15:27:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "6 in 10 local firms flag supply risks despite holiday optimism",
+    "title": "Inflation, supply projects could push water rates higher from 2028",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-02T14:31:00.000Z",
+    "date": "2026-12-08T15:17:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "7 PPP projects worth ₱406 billion eyed for award in 2027; 13 more by end of Marcos admin",
+    "title": "Philippines' forex buffer rebounds above $100 billion in November despite declining gold holdings",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-02T14:30:00.000Z",
+    "date": "2026-12-08T13:21:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Electricity bills to ease as ERC slashes FIT-All rate by 26.5% starting January 2027",
+    "title": "BOI hits ₱1-trillion investment approval target ahead of year-end",
     "source": "Manila Bulletin Business Property JSON Fallback",
-    "date": "2026-12-02T10:58:00.000Z",
+    "date": "2026-12-08T13:14:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "OFW, local buyers keep Cebu Landmasters moving amid rate headwinds",
+    "source": "Manila Bulletin Business Property JSON Fallback",
+    "date": "2026-12-08T12:30:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "FSCC cites resilience of PH financial system",
+    "source": "Department of Finance Property",
+    "date": "2026-12-04T01:48:42.000Z",
     "reason_dropped": "low_relevance"
   },
   {
@@ -738,597 +744,885 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BCDA disposition proceeds hit record ₱11.5 billion in 2026, up by 267% from last year",
-    "source": "Department of Finance Property",
-    "date": "2026-11-12T08:51:42.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "SC orders Senate to answer VP Sara’s suit on impeachment vote threshold",
+    "title": "Philippine jobless rate rises to 3-month high in October",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:55:36.000Z",
+    "date": "2026-12-09T13:24:30.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "SWS: Most Filipinos expect Pax Silica to bring more harm",
+    "title": "ADB sees Philippines among growth laggards in Southeast Asia",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:54:59.000Z",
+    "date": "2026-12-09T13:23:56.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Marcos warns of veto as Congress reconciles 2027 budget measure",
+    "title": "Bank loan growth hits 5-month high in October",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:53:35.000Z",
+    "date": "2026-12-09T13:22:07.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "El Niño threatens 756M jobs in Asia-Pacific",
+    "title": "AMRO: High inflation, muted investment to drag Philippine economy until 2027",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:52:58.000Z",
+    "date": "2026-12-09T13:21:58.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "MAP: Remit PhilHealth on time",
+    "title": "Tribunal upholds 14-vote threshold in VP Duterte’s impeachment trial",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:51:06.000Z",
+    "date": "2026-12-09T13:08:54.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PhilHealth, 11 NCR hospitals team up for no balance billing",
+    "title": "Sandiganbayan orders arrest of Legarda, Leviste and Cusi",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:50:49.000Z",
+    "date": "2026-12-09T13:08:50.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "MPIC renews partnership with ASEAN Centre for Biodiversity",
+    "title": "Marcos opens final CALAX stretch; highway to cut travel across region",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:50:39.000Z",
+    "date": "2026-12-09T13:05:10.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Senate panel clears PHL-JPN agreement to eliminate double taxation",
+    "title": "Tokyo Milk Cheese Factory expands to 17 stores in PHL",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:49:58.000Z",
+    "date": "2026-12-09T13:04:59.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "CTA voids tax charges vs Cebu water district",
+    "title": "Marcos dissatisfaction rises to 65%",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:49:07.000Z",
+    "date": "2026-12-09T13:04:07.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Multimillion Maguindanao hospital expansion launched",
+    "title": "NMC condemns China Coast Guard’s actions in Philippine waters China blasts water cannon at PCG vessel off Ilocos Norte",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:48:54.000Z",
+    "date": "2026-12-09T13:03:26.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PPA invites bidders for P242-million Tabaco port upgrade",
+    "title": "Marcos certifies budget as urgent",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:48:34.000Z",
+    "date": "2026-12-09T13:02:18.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Billease completes P1-billion capital infusion into rural bank",
+    "title": "No immediate La Niña expected after El Niño, PAGASA tells House",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:41:50.000Z",
+    "date": "2026-12-09T13:02:11.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Peso sinks near all-time low on Fed hike view",
+    "title": "House OKs property valuation bill on 2nd reading",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:40:52.000Z",
+    "date": "2026-12-09T13:02:03.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Philippine financial industry leaders look to prioritize core banking modernization",
+    "title": "Philippines, Vietnam sign mutual logistics support agreement",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:40:21.000Z",
+    "date": "2026-12-09T13:00:17.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Metrobank expands payroll service offerings",
+    "title": "PHL, Russia coordinating to aid Filipinos recruited into military service",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:39:16.000Z",
+    "date": "2026-12-09T12:59:20.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ASEAN opens dashboard on cross-border payments regulations",
+    "title": "Ethics complaint filed vs Padilla over bribery claims",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:35:04.000Z",
+    "date": "2026-12-09T12:59:13.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Why asking for help is OK",
+    "title": "DoJ awaiting PNP findings on alleged hazing death",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:34:04.000Z",
+    "date": "2026-12-09T12:59:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ECB’s Lane backs December hike as inflation peak is yet to come",
+    "title": "CamSur farmers get P521M in infra, cash aid",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:33:03.000Z",
+    "date": "2026-12-09T12:58:48.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Filipinos find connection in gaming, but raise concerns over harassment",
+    "title": "House panel conditionally approves proposed TESDA department",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:26:11.000Z",
+    "date": "2026-12-09T12:58:34.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "TikTok’s economic footprint reaches P237 billion in PHL",
+    "title": "BARMM now extending El Niño relief support to farmers, fisherfolks",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:22:53.000Z",
+    "date": "2026-12-09T12:58:28.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "APEX leadership program to promote social cohesion and development across ASEAN region",
+    "title": "DoE planning for additional 33.67 GW of power by 2032",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T11:02:30.000Z",
+    "date": "2026-12-09T12:10:30.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Bargain hunting lifts PSEi to three-week high",
+    "title": "2027 GEA rounds to offer 6.6 GW of RE capacity",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T10:36:08.000Z",
+    "date": "2026-12-09T12:10:23.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "The P170,000 question: Who really pays the debt?",
+    "title": "Casinos classified into five levels with top tier of $1B in investment",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T10:30:31.000Z",
+    "date": "2026-12-09T12:10:14.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "When governance becomes an economic risk",
+    "title": "Japan provides ¥100 billion to fund crisis measures, support universal health",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T10:29:57.000Z",
+    "date": "2026-12-09T12:10:10.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Imagination as stimulus",
+    "title": "Financial executives call for gov’t agencies to initiate their own corruption investigations",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T10:29:41.000Z",
+    "date": "2026-12-09T12:09:52.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Warren Buffett’s lessons are too powerful to fade away",
+    "title": "Regulatory barriers hindering medium-sized firms from joining electronics supply chain, PCCI says",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T10:29:27.000Z",
+    "date": "2026-12-09T12:09:13.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PBA S50 Governors’ Cup semis kicks off with TNT vs Gin Kings",
+    "title": "Only a third of European firms view PHL business environment as stable",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T10:21:15.000Z",
+    "date": "2026-12-09T12:07:57.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Bowling legend Paeng Nepomuceno meets Alex Eala at her practice session",
+    "title": "From creative talent to creative value: ASEAN’s next growth story",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T10:20:55.000Z",
+    "date": "2026-12-09T12:07:35.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "East Asia Cup baseball games open to public for free as Philippines defends crown",
+    "title": "Philippine unemployment rises in October",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T10:20:25.000Z",
+    "date": "2026-12-09T12:00:01.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Galeries Tower players set for dispersal draft, PVL chief Palou says",
+    "title": "IATA sees airline profits falling 90% in 2027",
     "source": "BusinessWorld Property",
-    "date": "2026-12-03T10:20:04.000Z",
+    "date": "2026-12-09T11:58:31.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BOC revenues near P1T mark in end-November",
+    "title": "Jobless Filipinos breach 3M anew in October",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T17:29:54.000Z",
+    "date": "2026-12-10T05:40:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Peso falls to weakest close in over a month as dollar rallies",
+    "title": "ADB, Amro slash growth forecasts for Philippines",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T17:14:46.000Z",
+    "date": "2026-12-10T02:26:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Bargain hunting lifts PSEi by 1.87%",
+    "title": "GCash seen moving closer to possible inclusion in PSEi",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T17:05:18.000Z",
+    "date": "2026-12-10T02:22:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BSP says banknotes, coins enough to meet holiday demand",
+    "title": "Global Electric Transport eyes IPO in first half 2027",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T15:55:03.000Z",
+    "date": "2026-12-10T02:20:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Gov’t debt hits P19.95T in end-Oct",
+    "title": "Bank loans growth hit 5-month high in October",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T15:41:36.000Z",
+    "date": "2026-12-10T02:18:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "WB slashes 2026 PH growth forecast to 2.5%",
+    "title": "Tubig Pilipinas gets SEC nod for P1.82-B follow-on offer",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T02:34:00.000Z",
+    "date": "2026-12-10T02:16:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Razon group consolidates oil and gas holdings",
+    "title": "Insurance firms saw 17% growth in premiums",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T02:32:00.000Z",
+    "date": "2026-12-10T02:14:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "NGCP’s massive energy storage system plan backed by regulator",
+    "title": "American investor keen on P4-B Aurora airport makeover",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T02:30:00.000Z",
+    "date": "2026-12-10T02:12:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DICT probes ‘anomalous’ gov’t tech projects",
+    "title": "DOE eyes addt’l 33GW power capacity by 2032",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T02:28:00.000Z",
+    "date": "2026-12-10T02:08:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Banks’ MSME lending still sluggish in Q3",
+    "title": "Bargain-hunting Pinoys hooked on double-digit sales",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T02:28:00.000Z",
+    "date": "2026-12-10T02:06:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PPP Center studies how to build P80-billion worth of farm roads",
+    "title": "SEC halts Vantage Markets’ unauthorized sales",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T02:26:00.000Z",
+    "date": "2026-12-10T02:04:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Philippine dairy imports up 4%",
+    "title": "Aboitiz Power activates 13-MW storage asset in Cebu",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T02:22:00.000Z",
+    "date": "2026-12-10T02:02:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PPP project pipeline hits P6.8T",
+    "title": "DA-BFAR upgrades facilities, export system",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T02:20:00.000Z",
+    "date": "2026-12-09T17:05:42.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Canada commits more funds for LEC, says DOF",
+    "title": "PSEi rises on late bargain hunting",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T02:18:00.000Z",
+    "date": "2026-12-09T16:46:41.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Caring for 2 generations puts retirement plans at risk–study",
+    "title": "Jobless Filipinos hit 3.02M in October",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T02:16:00.000Z",
+    "date": "2026-12-09T10:59:09.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Holiday sales outlook remains bright for most PH SMEs",
+    "title": "PH economy poised for gradual recovery in 2027, says UA&P",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T02:14:00.000Z",
+    "date": "2026-12-09T02:34:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "New BCDA chief eyes grand master plan for industrialization",
+    "title": "BOI investments breach P1-T target for 2026",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T02:12:00.000Z",
+    "date": "2026-12-09T02:32:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Subic airport contract expected out this month",
+    "title": "PH gets $650-M ADB loan to boost climate resilience",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T02:10:00.000Z",
+    "date": "2026-12-09T02:26:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BIZ BUZZ: A not-so-sweet spot for Del Monte",
+    "title": "PH bond yields seen falling further as inflation peaks",
     "source": "Inquirer Business Property",
-    "date": "2026-12-03T02:08:00.000Z",
+    "date": "2026-12-09T02:24:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "STI Q1 profit slips 17% to P514M",
+    "title": "Headwinds are already here",
     "source": "Inquirer Business Property",
-    "date": "2026-12-02T19:44:20.000Z",
+    "date": "2026-12-09T02:22:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PSEi extends decline on profit-taking, inflation worries",
+    "title": "Better power sources eyed for ecozones",
     "source": "Inquirer Business Property",
-    "date": "2026-12-02T17:00:50.000Z",
+    "date": "2026-12-09T02:20:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "WB trims PH growth outlook anew",
+    "title": "ERC caps contract auction prices at P7.293/kWh",
     "source": "Inquirer Business Property",
-    "date": "2026-12-02T11:38:01.000Z",
+    "date": "2026-12-09T02:18:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Weak demand deepens PH manufacturing slump in November",
+    "title": "Aurora seaport project bags P178-M study funding",
     "source": "Inquirer Business Property",
-    "date": "2026-12-02T02:08:00.000Z",
+    "date": "2026-12-09T02:16:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PH economy seen facing slow recovery in 2027",
+    "title": "SEC shuts down alleged advance-fee lending scam",
     "source": "Inquirer Business Property",
-    "date": "2026-12-02T02:07:00.000Z",
+    "date": "2026-12-09T02:14:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PH lists ‘critical minerals’ for priority dev’t",
+    "title": "CBS sees resilient SMEs chasing growth in 2027",
     "source": "Inquirer Business Property",
-    "date": "2026-12-02T02:06:00.000Z",
+    "date": "2026-12-09T02:12:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Stress tests affirm resilience of local financial system",
+    "title": "The need to start investing globally",
     "source": "Inquirer Business Property",
-    "date": "2026-12-02T02:05:00.000Z",
+    "date": "2026-12-09T02:10:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DOE ‘never insisted’ on coal mine asset turnover rule",
+    "title": "SM rolls out network upgrades in 91 malls",
     "source": "Inquirer Business Property",
-    "date": "2026-12-02T02:04:00.000Z",
+    "date": "2026-12-08T14:27:16.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Agus-Pulangi hydropower rehab offered to challengers",
+    "title": "New fuel price hikes of nearly P3/L set Dec. 8",
     "source": "Inquirer Business Property",
-    "date": "2026-12-02T02:03:00.000Z",
+    "date": "2026-12-08T05:35:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Government gets 3-year disaster insurance policy",
+    "title": "Peso closes at new record low on US Fed hike bets",
     "source": "Inquirer Business Property",
-    "date": "2026-12-02T02:02:00.000Z",
+    "date": "2026-12-08T02:12:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Going beyond the balance sheet",
+    "title": "Chinabank chair emeritus Gilbert Dee dies at 91",
     "source": "Inquirer Business Property",
-    "date": "2026-12-02T02:01:00.000Z",
+    "date": "2026-12-08T02:11:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "‘What Keeps the Lights On?’: AboitizPower, DOE, Inquirer bring PH energy story closer to young readers",
+    "title": "PH foreign reserves back to $100-B level",
     "source": "Inquirer Business Property",
-    "date": "2026-12-01T17:25:03.000Z",
+    "date": "2026-12-08T02:10:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ICTSI rout sends PSEi into the red",
+    "title": "Consunjis may drop out of Semirara coal mine bid",
     "source": "Inquirer Business Property",
-    "date": "2026-12-01T17:11:11.000Z",
+    "date": "2026-12-08T02:09:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "MGEN invests P90M in MTerra solar host communities",
+    "title": "Samsung supplier sets P100-B expansion of Clark factory",
     "source": "Inquirer Business Property",
-    "date": "2026-12-01T12:19:23.000Z",
+    "date": "2026-12-08T02:08:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Chemrez eyes bigger biodiesel role with plant at Shell site",
+    "title": "Maharlika pitches investment opportunities to Bain Capital",
     "source": "Inquirer Business Property",
-    "date": "2026-12-01T09:18:02.000Z",
+    "date": "2026-12-08T02:07:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Peso seen stabilizing in ’27 after tough ’26",
+    "title": "EastWest raises P9B from stock rights offering",
     "source": "Inquirer Business Property",
-    "date": "2026-12-01T02:11:00.000Z",
+    "date": "2026-12-08T02:06:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Uneven infrastructure spending flagged",
+    "title": "No deal on Pax Silica yet, says BCDA chief",
     "source": "Inquirer Business Property",
-    "date": "2026-12-01T02:10:00.000Z",
+    "date": "2026-12-08T02:05:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Gokongwei sees 2027 better year for JG Summit",
+    "title": "PSEi buoyed by bargain hunting",
     "source": "Inquirer Business Property",
-    "date": "2026-12-01T02:09:00.000Z",
+    "date": "2026-12-08T02:04:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Manila Water preps P5.44-B water treatment plant",
-    "source": "Inquirer Business Property",
-    "date": "2026-12-01T02:08:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "SEC chief proposes additional incentives for companies debuting on stock market",
-    "source": "Inquirer Business Property",
-    "date": "2026-12-01T02:07:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "From everyday needs to bigger dreams: SB Finance brings more financing options to Filipinos",
+    "title": "Harm reduction, public health and public finance",
     "source": "Philippine Star Property",
-    "date": "2026-12-03T08:26:00.000Z",
+    "date": "2026-12-09T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Foreign tourists can now access GCash to pay like a local via GTourist",
+    "title": "SEC approves P1.8 billion FOO of Tubig Pilipinas",
     "source": "Philippine Star Property",
-    "date": "2026-12-03T07:45:00.000Z",
+    "date": "2026-12-09T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Haier reinforces Southeast Asia leadership with next-gen innovations, partnerships at dealer conference",
+    "title": "Insurers book higher earnings in 9 months",
     "source": "Philippine Star Property",
-    "date": "2026-12-03T02:30:00.000Z",
+    "date": "2026-12-09T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DigiPlus not giving up on Brazil market",
+    "title": "GCash develops free AI training for freelancers",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-09T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Apex Mining unit sells West Philippine Sea gas stake for P400 million",
+    "title": "AboitizPower unit energizes 13-MW battery storage in Cebu",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-09T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Carabao Center renamed PCC-NIAS as role expands",
+    "title": "Visa upgrades Pasay hub into global solutions center",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-09T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Contract for Subic airport upgrade awarded by yearend – PPP Center",
+    "title": "DOTr taps P1.2 billion ADB loan for training of rail managers",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-09T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PSA seeks competing bids for P2.48 billion national ID project",
+    "title": "ADB, AMRO slash Philippines growth outlook",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-09T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Collective defense",
+    "title": "Optimism on Philippines tourism",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-09T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Over P800 billion PPP projects eyed for award within Marcos’ term",
+    "title": "Last-minute bargain hunting lifts stocks",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-09T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BIR grants P508 million tax relief under abatement program",
+    "title": "PAGCOR issues new licensing system for land-based casinos",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-09T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "NGCP now allowed to deploy batteries, but only as ‘reserve of last resort’",
+    "title": "Bank lending grows at fastest pace in 5 months",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-09T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "GCash remittance fee waived until December 31",
+    "title": "Unemployment rate rises to 5.7% in October",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-09T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Del Monte Pacific independent auditor flags firm’s ability to continue operating",
+    "title": "Unemployment climbs to 5.7%, nearing 4-year high",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-09T13:16:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ASEAN banks push common AI governance",
+    "title": "MaroonStudios achieves 6 Google Cloud competencies, strengthens its position in Philippine tech market",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-09T02:37:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Stories of light",
+    "title": "Firm turns to AI, 2 million Filipinos to reshape market research",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-09T01:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Stocks slip anew on economic growth concerns",
+    "title": "Gas auction price cap set at over P7/kWh",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-08T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ADB joins US, Japan in funding talks for LEC",
+    "title": "Government to generate P20 billion in Malampaya revenues",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-08T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "World Bank cuts growth outlook for Philippines until 2028",
+    "title": "‘Elevated core inflation to warrant another BSP rate hike’",
     "source": "Philippine Star Property",
-    "date": "2026-12-02T16:00:00.000Z",
+    "date": "2026-12-08T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "RESSA TELLS ICC CHAMBER: ‘NANLABAN A SCRIPT FOR KILLING’",
+    "title": "GSIS sells Pampanga lot for municipal transport hub",
+    "source": "Philippine Star Property",
+    "date": "2026-12-08T16:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Teodoro calls out Esperon over ‘ambiguous’ remarks on military",
     "source": "Malaya Business Property",
-    "date": "2026-12-03T08:57:49.000Z",
+    "date": "2026-12-09T22:27:42.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Sara asks SC to void Senate ruling on lower conviction threshold",
+    "title": "Witness breaks down at ICC, recalls ‘bestial’ killings during Duterte drug war",
     "source": "Malaya Business Property",
-    "date": "2026-12-03T08:57:17.000Z",
+    "date": "2026-12-09T22:04:18.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BOC exec: No proof Cale88 actually exported banana chips",
+    "title": "DND rejects claims of military intervention in politics",
     "source": "Malaya Business Property",
-    "date": "2026-12-03T08:56:42.000Z",
+    "date": "2026-12-09T21:56:48.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Passport ‘brouhaha’ dogs Defense chief",
+    "title": "SO WE’RE SWITCHING OFF 3G",
     "source": "Malaya Business Property",
-    "date": "2026-12-03T08:55:40.000Z",
+    "date": "2026-12-09T16:33:47.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "HIV testing eyed as part of routine medical tests",
+    "title": "Japanese refinishing technology comes to Pampanga",
     "source": "Malaya Business Property",
-    "date": "2026-12-03T08:55:16.000Z",
+    "date": "2026-12-09T16:29:49.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Maguindanao student nabbed after firing gun in school",
+    "title": "Putting AI agents on a budget and a leash",
     "source": "Malaya Business Property",
-    "date": "2026-12-03T08:53:50.000Z",
+    "date": "2026-12-09T16:26:58.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DMW goes after illegal recruiters to Russia",
+    "title": "NPC streamlines privacy assessments, tightens accountability",
     "source": "Malaya Business Property",
-    "date": "2026-12-03T08:53:16.000Z",
+    "date": "2026-12-09T16:25:31.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "‘Don’t call PBBM a tax evader’",
+    "title": "Global debt hits record $372T as AI, sovereigns compete for cash",
     "source": "Malaya Business Property",
-    "date": "2026-12-03T08:51:20.000Z",
+    "date": "2026-12-09T16:18:14.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Bohol mayor wins dismissal of flood control case",
+    "title": "Yen’s quiet unraveling set to test Tokyo’s nerve",
     "source": "Malaya Business Property",
-    "date": "2026-12-03T08:50:56.000Z",
+    "date": "2026-12-09T16:17:09.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "57 families gifted with land titles 3 weeks before Christmas",
+    "title": "Wall Street sees the Fed walking a tight rope on rates after hikes",
     "source": "Malaya Business Property",
-    "date": "2026-12-03T08:50:28.000Z",
+    "date": "2026-12-09T16:16:16.000Z",
     "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "GSIS pensioners will do ‘proof of life’ twice a year starting in 2027",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T23:30:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Pag-IBIG Fund, SSS, PhilHealth pursue integrated services to simplify government transactions for Filipino workers",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T22:21:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Ease of doing business doubts grow as European firms face more Philippines hurdles",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T21:56:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Asia-Pacific airlines could earn just $0.20 per passenger in 2027",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T21:52:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Business strategies in times of crisis",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T16:01:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB approves $80 million for funds targeting Philippine businesses, Southeast Asian startups",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T11:45:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Cooling inflation, fuel rollbacks pull government borrowing rates lower",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T10:15:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "PSEi climbs to near-month high ahead of US Fed rate decision",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T08:39:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "SEC orders TLREX to stop its unauthorized investment schemes",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T08:06:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Non-life insurers outpace life peers with 32.5% profit jump",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T08:03:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "DigiPlus targets 100 new titles in 2027 as casino rivals crowd online gaming",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T07:59:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Big banks’ lending growth hits highest since May as money supply slows",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T07:13:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB slashes Philippine growth forecast to post-pandemic low of 2.6% for 2026, raises inflation outlook",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T07:11:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "SEC clears Tubig Pilipinas’ ₱1.82-billion share sale, paving way for Maharlika investment",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T05:25:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "AMRO slashes Philippine growth forecasts anew, warns of stagflation risks",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T05:21:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "DOE eyes 33,673 MW in new power, storage capacity by 2032",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T04:50:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Unemployment rises to 3.02 million in October as more Filipinos seek work",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-09T01:13:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Salmon Bank picks new CEO after crossing ₱10 billion in assets",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T23:21:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Gov’t debt climbs to 61% of GDP in Q3 2026, but remains ‘manageable’ despite ‘slowflation’",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T16:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Climate damage could cost Philippines 13.6% of GDP by 2040—ADB",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T11:51:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "SM Supermalls playing it safe in China, doubling down on Fujian",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T11:07:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Visa tests agentic AI in Philippines to speed up payment dispute resolution",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T09:23:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "NAIA runway closure led to ₱2-million fine against PAL at Clark",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T09:23:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Cooling inflation opens window for bond investors to lock in high yields—Manulife",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T07:43:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Rice imports may hit 5.5 million MT as El Niño threatens harvests",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T07:27:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Inflation, supply projects could push water rates higher from 2028",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T07:17:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Philippines’ forex buffer rebounds above $100 billion in November despite declining gold holdings",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T05:21:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "BOI hits ₱1-trillion investment approval target ahead of year-end",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T05:14:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "OFW, local buyers keep Cebu Landmasters moving amid rate headwinds",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T04:30:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Vivant extends Cebu water deal to 30 years, boosts desalination supply ahead of El Niño",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T03:07:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Battery storage could halve Visayas grid alerts, slash reserve costs—PSSEA",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T02:54:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "British Chamber sees Philippine macroeconomic standing key concern, pushes reforms to reinforce growth in 2027",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T23:04:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "IEST-backed APEX targets overseas costs for top Filipino cueists",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T22:29:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "SM for MSMEs and DTI strengthen support for start-up businesses",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T21:42:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "SM Supermalls logs highest savings among mall operators in DOE ONE Campaign",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T21:37:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "What is really ailing the Philippine economy?",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T16:01:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "MPTC weighs adding lanes to ease peak bottlenecks on CAVITEX",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T10:50:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "OECD urges ASEAN-wide strategy to shield small businesses from future shocks",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T10:30:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "PSEi reclaims 5,600 as inflation cools, yet thin trading signals caution",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T10:04:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB lends Philippines $650 million to boost climate resilience, food and energy security",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T09:43:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "DOE, MWSS-RO sign five-year pact on water utility energy efficiency",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T08:48:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Peso sinks to fresh record low of ₱64.195 vs. US dollar",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T08:18:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "SM Markets opens SM Supermarket Nuvali",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T07:42:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "BCDA’s new chief breaks silence on Pax Silica: ‘No movement’ yet",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T07:28:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Garin urges SMPC to join coal auction ahead of contract expiry",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T07:06:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "New PEZA chief Bingcang sees investment approvals hitting unprecedented ₱500 billion in 2027",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T06:26:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "VinFast eyes Q1 2027 groundbreaking for 500-hectare Philippine EV hub",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T05:17:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "EastWest taps ₱9 billion in new capital as lending, wealth banking scale up",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T04:50:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Gilbert Dee, longtime Chinabank board member, dies at 91",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-07T04:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "High costs, vacancies keep Philippine banks wary on real estate lending",
+    "source": "Manila Bulletin Business Property",
+    "date": "2026-12-08T06:29:00.000Z",
+    "reason_dropped": "deduped"
   }
 ]

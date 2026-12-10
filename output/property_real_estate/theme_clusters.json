@@ -1,1 +1,81 @@
-[]
+[
+  {
+    "theme_id": "cybersecurity_resilience",
+    "theme_label": "cybersecurity and resilience",
+    "theme_summary": "cybersecurity and resilience is the shared editorial thread across 2 related stories. The strongest signal is local operators exposed.",
+    "story_count": 2,
+    "cluster_ids": [],
+    "story_ids": [
+      "ef6268fd7295",
+      "0ef9f4feccfe"
+    ],
+    "associated_stories": [
+      {
+        "id": "ef6268fd7295",
+        "title": "Pagcor reforms land-based casino licensing",
+        "url": "https://business.inquirer.net/625592/pagcor-reforms-land-based-casino-licensing",
+        "source": "Inquirer Business Property",
+        "published_at": "2026-12-10T02:24:00.000Z"
+      },
+      {
+        "id": "0ef9f4feccfe",
+        "title": "Banks’ exposure to property sector stays at over 7-yr low",
+        "url": "https://business.inquirer.net/625440/banks-exposure-to-property-sector-stays-at-over-7-yr-low",
+        "source": "Inquirer Business Property",
+        "published_at": "2026-12-09T02:30:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "policy_regulatory_move"
+    ],
+    "dominant_angle_signals": [
+      "local operators exposed",
+      "investment caution showing",
+      "ongoing platform expansion"
+    ],
+    "top_story_refs": [
+      "ef6268fd7295",
+      "0ef9f4feccfe"
+    ]
+  },
+  {
+    "theme_id": "technology_investment",
+    "theme_label": "technology investment and startups",
+    "theme_summary": "technology investment and startups is the shared editorial thread across 2 related stories. The strongest signal is cost pressure building.",
+    "story_count": 2,
+    "cluster_ids": [],
+    "story_ids": [
+      "a46dc4ddf093",
+      "72b9ed74f6c6"
+    ],
+    "associated_stories": [
+      {
+        "id": "a46dc4ddf093",
+        "title": "P500-M mega food hub to rise in Camarines Sur",
+        "url": "https://business.inquirer.net/625586/p500-m-mega-food-hub-to-rise-in-camarines-sur",
+        "source": "Inquirer Business Property",
+        "published_at": "2026-12-10T02:10:00.000Z"
+      },
+      {
+        "id": "72b9ed74f6c6",
+        "title": "High costs, vacancies keep Philippine banks wary on real estate lending",
+        "url": "https://mb.com.ph/2026/12/08/high-costs-vacancies-keep-philippine-banks-wary-on-real-estate-lending",
+        "source": "Manila Bulletin Business Property JSON Fallback",
+        "published_at": "2026-12-08T14:29:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "local_business_relevance",
+      "policy_regulatory_move"
+    ],
+    "dominant_angle_signals": [
+      "cost pressure building",
+      "investment caution showing",
+      "local operators exposed"
+    ],
+    "top_story_refs": [
+      "a46dc4ddf093",
+      "72b9ed74f6c6"
+    ]
+  }
+]
