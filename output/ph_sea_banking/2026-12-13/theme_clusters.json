@@ -1,0 +1,33 @@
+[
+  {
+    "theme_id": "liquidity_easing",
+    "theme_label": "System liquidity is easing",
+    "theme_summary": "Liquidity is the core read: banks appear more focused on buffers and optionality than on stretching for growth.",
+    "story_count": 1,
+    "cluster_ids": [
+      "banking_002"
+    ],
+    "story_ids": [
+      "d890298769dc"
+    ],
+    "associated_stories": [
+      {
+        "id": "d890298769dc",
+        "title": "PSEi slips as investors weigh Fed rate hike, BSP outlook",
+        "url": "https://mb.com.ph/article/10948105/business/the-stock-market/psei-slips-as-investors-weigh-fed-rate-hike-bsp-outlook",
+        "source": "Manila Bulletin Business",
+        "published_at": "2026-12-10T09:09:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "policy_regulatory_move"
+    ],
+    "dominant_angle_signals": [
+      "regulatory pressure shaping bank behavior"
+    ],
+    "top_story_refs": [
+      "d890298769dc"
+    ],
+    "theme_type": "primary"
+  }
+]

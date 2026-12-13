@@ -1,0 +1,264 @@
+{
+  "top_stories": [
+    {
+      "title": "PSEi slips as investors weigh Fed rate hike, BSP outlook",
+      "source": "Manila Bulletin Business",
+      "date": "2026-12-10T09:09:00.000Z",
+      "summary": "Local stocks retreated on Thursday, Dec. 10, as investors locked in gains and weighed the prospect of higher domestic borrowing costs after the United States (US) Federal Reserve raised interest rates, The Philippine Stock Exchange index (PSEi) fell 15.80 points, or 0.28 percent, to close at 5,646.63, giving back pa...",
+      "tags": [
+        "banking_liquidity",
+        "banking_regulation",
+        "banking_rising",
+        "banking_system",
+        "banking_driver_policy",
+        "banking_driver_market",
+        "banking_regulator"
+      ],
+      "priority_score": 16.85,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "Singapore banks face rising funding costs as they raise rates in battle for deposits",
+      "source": "The Business Times Banking",
+      "date": "2026-12-06T23:00:00.000Z",
+      "summary": "Lenders are looking to shore up their deposit base in anticipation of continued strong loan demand",
+      "tags": [
+        "banking_lending",
+        "banking_deposits",
+        "banking_funding",
+        "banking_rising",
+        "banking_repricing",
+        "banking_system",
+        "banking_driver_market",
+        "banking_driver_institution",
+        "banking_driver_regional",
+        "banking_private_bank"
+      ],
+      "priority_score": 15.4,
+      "priority_reasons": [
+        "banking_top_movement",
+        "banking_deposit_funding_signal",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This belongs in the top group because it points to a live shift in banking-system behavior, not just a company headline."
+    },
+    {
+      "title": "BSP orders banks to adopt global bond pricing rules",
+      "source": "Philstar Business",
+      "date": "2026-12-12T16:00:00.000Z",
+      "summary": "The Bangko Sentral ng Pilipinas has directed banks and other financial institutions to ensure their readiness for the country’s shift to international bond pricing standards on Jan. 4, paving the way for greater foreign participation in the domestic debt market.",
+      "tags": [
+        "banking_regulation",
+        "banking_shifting",
+        "banking_system",
+        "banking_driver_policy",
+        "banking_driver_market",
+        "banking_driver_institution",
+        "banking_regulator"
+      ],
+      "priority_score": 13.8,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "All set for PH shift to global bond pricing practice",
+      "source": "Inquirer Business",
+      "date": "2026-12-12T02:30:00.000Z",
+      "summary": "MANILA, Philippines — The Bangko Sentral ng Pilipinas (BSP) has directed local banks to prepare for the adoption of global bond pricing practices on Jan. 4, bringing the Philippines a step closer to inclusion in JP Morgan’s government bond index. In a memorandum dated Dec. 10, the central bank instructed banks to en...",
+      "tags": [
+        "banking_regulation",
+        "banking_shifting",
+        "banking_system",
+        "banking_driver_policy",
+        "banking_driver_institution",
+        "banking_regulator"
+      ],
+      "priority_score": 13.8,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "Foreign direct investments fall to post-pandemic low in first 9 months of 2026",
+      "source": "Manila Bulletin Business",
+      "date": "2026-12-10T06:19:00.000Z",
+      "summary": "Net inflows of foreign direct investment (FDI), a key source of funding for brick-and-mortar projects and job creation, into the Philippines fell 10.3 percent in the first nine months of 2026, hitting their lowest year-to-date level since the Covid-19 pandemic, largely on the back of lower foreign net investments in...",
+      "tags": [
+        "banking_funding",
+        "banking_rising",
+        "banking_falling",
+        "banking_single_bank",
+        "banking_driver_institution",
+        "banking_private_bank"
+      ],
+      "priority_score": 13.6,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_deposit_funding_signal",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because deposit and funding movement shows whether money is staying put, seeking yield, or becoming more expensive for banks."
+    },
+    {
+      "title": "Pag-IBIG MPL releases hit record P89.68B",
+      "source": "Inquirer Business",
+      "date": "2026-12-11T16:30:00.000Z",
+      "summary": "MANILA, Philippines — State-run Pag-IBIG Fund released a record P89.68 billion in Multi-Purpose Loans (MPL) from January to November, a 14-percent increase compared with the same period last year. In a statement, Pag-IBIG said the total was the highest ever recorded for any January-to-November period. It rose from P...",
+      "tags": [
+        "banking_lending",
+        "banking_rising",
+        "banking_single_bank",
+        "banking_driver_institution",
+        "banking_private_bank"
+      ],
+      "priority_score": 12.55,
+      "priority_reasons": [
+        "banking_weak_cluster_signal",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because it shows banks changing behavior through lending, liquidity, risk appetite, or pricing."
+    },
+    {
+      "title": "Gotianun’s EastWest clears BSP hurdle for retirement time deposits",
+      "source": "Manila Bulletin Business",
+      "date": "2026-12-11T06:36:00.000Z",
+      "summary": "Gotianun-led East West Banking Corp. (EastWest) has secured Bangko Sentral ng Pilipinas (BSP) approval to offer a Personal Equity and Retirement Account (PERA) time deposit (TD) product. This was reported in a circular issued by the Bureau of Internal Revenue (BIR), citing an Oct. 1 letter from the BSP, which notifi...",
+      "tags": [
+        "banking_deposits",
+        "banking_regulation",
+        "banking_system",
+        "banking_driver_policy",
+        "banking_regulator",
+        "banking_private_bank"
+      ],
+      "priority_score": 12.55,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_deposit_funding_signal",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "Globe taps P5-B loan from Bank of China",
+      "source": "Inquirer Business",
+      "date": "2026-12-11T01:48:00.000Z",
+      "summary": "MANILA, Philippines — Ayala-backed Globe Telecom Inc. has obtained a 13-billion-yen (about P5 billion) term loan facility from the Bank of China to help bankroll its capital spending program, which is expected to fall below $1 billion this year. The bulk of Globe’s capital expenditures through the first three quarte...",
+      "tags": [
+        "banking_lending",
+        "banking_falling",
+        "banking_single_bank",
+        "banking_driver_institution",
+        "banking_private_bank"
+      ],
+      "priority_score": 11.8,
+      "priority_reasons": [
+        "banking_weak_cluster_signal",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because it shows banks changing behavior through lending, liquidity, risk appetite, or pricing."
+    }
+  ],
+  "secondary_signals": [
+    {
+      "title": "Globe takes on ¥13-billion loan even as revenue hits record",
+      "source": "Manila Bulletin Business",
+      "date": "2026-12-10T03:18:00.000Z",
+      "summary": "Globe Telecom Inc. signed a ¥13-billion term loan facility with Bank of China (Hong Kong) Ltd. as elevated capital outlays and higher borrowing costs outpaced top-line expansion in the carrier’s core connectivity operations. In a Philippine Stock Exchange filing on Thursday, Dec. 10, the Ayala-backed telecom operato...",
+      "tags": [
+        "banking_lending",
+        "banking_rising",
+        "banking_single_bank",
+        "banking_driver_institution",
+        "banking_private_bank"
+      ],
+      "priority_score": 10.85,
+      "priority_reasons": [
+        "banking_weak_cluster_signal",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "note": "Weak but relevant banking signal retained because it may cluster into a larger pattern."
+    },
+    {
+      "title": "DOF, JICA sign P40 billion loan deals",
+      "source": "Philstar Business",
+      "date": "2026-12-12T16:00:00.000Z",
+      "summary": "The Department of Finance and the Japan International Cooperation Agency have signed agreements for loans totaling nearly P39 billion (¥100 billion) to strengthen the Philippine economy’s resilience and universal health care program.",
+      "tags": [
+        "banking_lending",
+        "banking_regulation",
+        "banking_single_bank",
+        "banking_driver_policy",
+        "banking_regulator"
+      ],
+      "priority_score": 10.8,
+      "priority_reasons": [
+        "banking_weak_cluster_signal",
+        "banking_policy_pressure",
+        "editorial_source_confirmation"
+      ],
+      "note": "Weak but relevant banking signal retained because it may cluster into a larger pattern."
+    },
+    {
+      "title": "Philippine banks gear up for global bond pricing before JPMorgan entry",
+      "source": "Manila Bulletin Business",
+      "date": "2026-12-11T04:16:00.000Z",
+      "summary": "Philippine banks and other financial institutions (FIs) have been instructed by the Bangko Sentral ng Pilipinas (BSP) to prepare their systems for the adoption of international bond pricing practices starting Jan. 4, 2027. BSP Governor Eli M. Remolona Jr. issued Memorandum M-2026-052, directing supervised FIs (BSFIs...",
+      "tags": [
+        "banking_regulation",
+        "banking_system",
+        "banking_driver_policy",
+        "banking_driver_institution",
+        "banking_regulator"
+      ],
+      "priority_score": 10.8,
+      "priority_reasons": [
+        "banking_weak_cluster_signal",
+        "banking_policy_pressure",
+        "editorial_source_confirmation"
+      ],
+      "note": "Weak but relevant banking signal retained because it may cluster into a larger pattern."
+    },
+    {
+      "title": "DOF gets P 38.95-B Jica loans for health, antipoverty programs",
+      "source": "Inquirer Business",
+      "date": "2026-12-11T02:28:00.000Z",
+      "summary": "MANILA, Philippines — The Department of Finance (DOF) has secured P38.95 billion in loans from the Japan International Cooperation Agency (Jica) to fund projects supporting universal health care and poverty alleviation. The loan agreements were signed on Wednesday, with both loans carrying a 15-year repayment period...",
+      "tags": [
+        "banking_lending",
+        "banking_regulation",
+        "banking_single_bank",
+        "banking_driver_policy",
+        "banking_regulator"
+      ],
+      "priority_score": 10.8,
+      "priority_reasons": [
+        "banking_weak_cluster_signal",
+        "banking_policy_pressure",
+        "editorial_source_confirmation"
+      ],
+      "note": "Weak but relevant banking signal retained because it may cluster into a larger pattern."
+    }
+  ]
+}

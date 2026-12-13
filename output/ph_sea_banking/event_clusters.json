@@ -2,77 +2,234 @@
   {
     "cluster_id": "banking_001",
     "cluster_kind": "same_event",
-    "lead_story_id": "b09e7fe40dc5",
+    "lead_story_id": "1f988509b957",
     "story_count": 1,
     "story_ids": [
-      "b09e7fe40dc5"
+      "1f988509b957"
     ],
     "story_titles": [
-      "Gold prices decline"
+      "Singapore banks face rising funding costs as they raise rates in battle for deposits"
     ],
     "associated_stories": [
       {
-        "id": "b09e7fe40dc5",
-        "title": "Gold prices decline",
-        "url": "https://e.vnexpress.net/news/business/markets/gold-prices-decline-5150930.html",
-        "source": "VNExpress Business",
-        "published_at": "2026-12-01T07:30:12.000Z"
+        "id": "1f988509b957",
+        "title": "Singapore banks face rising funding costs as they raise rates in battle for deposits",
+        "url": "https://www.businesstimes.com.sg/companies-markets/singapore-banks-face-rising-funding-costs-they-raise-rates-battle-deposits",
+        "source": "The Business Times Banking",
+        "published_at": "2026-12-06T23:00:00.000Z"
       }
     ],
     "entities": [
-      "regulator"
+      "private_bank"
     ],
-    "event_label": "Credit rules are moving onto the watchlist",
-    "compression_line": "Loan rules and regulatory signals are putting credit discipline back on the banking desk's watchlist.",
-    "priority_score": 52,
-    "editorial_bucket": "structural_trend",
+    "event_label": "Deposits are still growing",
+    "compression_line": "The grouped stories point to deposit movement that could change funding cost, liquidity, or competitive behavior.",
+    "priority_score": 64,
+    "editorial_bucket": "urgent_important",
     "cluster_type": "event",
-    "cluster_classification": "secondary",
+    "cluster_classification": "primary",
     "supporting_story_ids": []
   },
   {
     "cluster_id": "banking_002",
     "cluster_kind": "same_event",
-    "lead_story_id": "05132109cd2f",
-    "story_count": 2,
+    "lead_story_id": "d890298769dc",
+    "story_count": 1,
     "story_ids": [
-      "05132109cd2f",
-      "dcae55ff2b61"
+      "d890298769dc"
     ],
     "story_titles": [
-      "DOF works to bring climate funding",
-      "Security Bank backs green energy with P400-B loans"
+      "PSEi slips as investors weigh Fed rate hike, BSP outlook"
     ],
     "associated_stories": [
       {
-        "id": "05132109cd2f",
-        "title": "DOF works to bring climate funding",
-        "url": "https://www.dof.gov.ph/dof-works-to-bring-climate-funding",
-        "source": "Department of Finance",
-        "published_at": "2026-11-25T01:26:54.000Z"
+        "id": "d890298769dc",
+        "title": "PSEi slips as investors weigh Fed rate hike, BSP outlook",
+        "url": "https://mb.com.ph/article/10948105/business/the-stock-market/psei-slips-as-investors-weigh-fed-rate-hike-bsp-outlook",
+        "source": "Manila Bulletin Business",
+        "published_at": "2026-12-10T09:09:00.000Z"
+      }
+    ],
+    "entities": [
+      "regulator"
+    ],
+    "event_label": "System liquidity is easing",
+    "compression_line": "The grouped stories point to banks preserving buffers rather than stretching balance sheets for growth.",
+    "priority_score": 72,
+    "editorial_bucket": "urgent_important",
+    "cluster_type": "event",
+    "cluster_classification": "primary",
+    "primary_theme_id": "liquidity_easing",
+    "primary_theme_label": "System liquidity is easing",
+    "supporting_story_ids": []
+  },
+  {
+    "cluster_id": "banking_003",
+    "cluster_kind": "same_event",
+    "lead_story_id": "3354406be05b",
+    "story_count": 2,
+    "story_ids": [
+      "3354406be05b",
+      "bd9f49e6687c"
+    ],
+    "story_titles": [
+      "BSP orders banks to adopt global bond pricing rules",
+      "Gotianun’s EastWest clears BSP hurdle for retirement time deposits"
+    ],
+    "associated_stories": [
+      {
+        "id": "3354406be05b",
+        "title": "BSP orders banks to adopt global bond pricing rules",
+        "url": "https://www.philstar.com/business/2026/12/13/2576416/bsp-orders-banks-adopt-global-bond-pricing-rules",
+        "source": "Philstar Business",
+        "published_at": "2026-12-12T16:00:00.000Z"
       },
       {
-        "id": "dcae55ff2b61",
-        "title": "Security Bank backs green energy with P400-B loans",
-        "url": "https://business.inquirer.net/624161/security-bank-backs-green-energy-with-p400-b-loans",
-        "source": "Inquirer Business",
-        "published_at": "2026-12-05T02:04:00.000Z"
+        "id": "bd9f49e6687c",
+        "title": "Gotianun’s EastWest clears BSP hurdle for retirement time deposits",
+        "url": "https://mb.com.ph/article/10948194/business/banking-finance/gotianuns-eastwest-clears-bsp-hurdle-for-retirement-time-deposits",
+        "source": "Manila Bulletin Business",
+        "published_at": "2026-12-11T06:36:00.000Z"
       }
     ],
     "entities": [
       "regulator",
       "private_bank"
     ],
+    "event_label": "Credit rules are moving onto the watchlist",
+    "compression_line": "Loan rules and regulatory signals are putting credit discipline back on the banking desk's watchlist.",
+    "priority_score": 56,
+    "editorial_bucket": "structural_trend",
+    "cluster_type": "pattern",
+    "cluster_classification": "secondary",
+    "supporting_story_ids": [
+      "bd9f49e6687c"
+    ]
+  },
+  {
+    "cluster_id": "banking_004",
+    "cluster_kind": "same_event",
+    "lead_story_id": "d3a87c0afb20",
+    "story_count": 1,
+    "story_ids": [
+      "d3a87c0afb20"
+    ],
+    "story_titles": [
+      "Foreign direct investments fall to post-pandemic low in first 9 months of 2026"
+    ],
+    "associated_stories": [
+      {
+        "id": "d3a87c0afb20",
+        "title": "Foreign direct investments fall to post-pandemic low in first 9 months of 2026",
+        "url": "https://mb.com.ph/article/10948060/business/banking-finance/foreign-direct-investments-fall-to-post-pandemic-low-in-first-9-months-of-2026",
+        "source": "Manila Bulletin Business",
+        "published_at": "2026-12-10T06:19:00.000Z"
+      }
+    ],
+    "entities": [
+      "private_bank"
+    ],
     "event_label": "Funding costs are pressing margins",
+    "compression_line": "The stories belong together as early banking-system signals, but the direction still needs confirmation.",
+    "priority_score": 56,
+    "editorial_bucket": "structural_trend",
+    "cluster_type": "event",
+    "cluster_classification": "secondary",
+    "supporting_story_ids": []
+  },
+  {
+    "cluster_id": "banking_005",
+    "cluster_kind": "same_event",
+    "lead_story_id": "301862d2813a",
+    "story_count": 3,
+    "story_ids": [
+      "301862d2813a",
+      "2bfc432c2ff6",
+      "85c814d0f954"
+    ],
+    "story_titles": [
+      "Globe taps P5-B loan from Bank of China",
+      "DOF, JICA sign P40 billion loan deals",
+      "DOF gets P 38.95-B Jica loans for health, antipoverty programs"
+    ],
+    "associated_stories": [
+      {
+        "id": "301862d2813a",
+        "title": "Globe taps P5-B loan from Bank of China",
+        "url": "https://business.inquirer.net/625778/globe-taps-p5-b-loan-from-bank-of-china",
+        "source": "Inquirer Business",
+        "published_at": "2026-12-11T01:48:00.000Z"
+      },
+      {
+        "id": "2bfc432c2ff6",
+        "title": "DOF, JICA sign P40 billion loan deals",
+        "url": "https://www.philstar.com/business/2026/12/13/2576417/dof-jica-sign-p40-billion-loan-deals",
+        "source": "Philstar Business",
+        "published_at": "2026-12-12T16:00:00.000Z"
+      },
+      {
+        "id": "85c814d0f954",
+        "title": "DOF gets P 38.95-B Jica loans for health, antipoverty programs",
+        "url": "https://business.inquirer.net/625798/dof-gets-p-38-95-b-jica-loans-for-health-anitipoverty-programs",
+        "source": "Inquirer Business",
+        "published_at": "2026-12-11T02:28:00.000Z"
+      }
+    ],
+    "entities": [
+      "private_bank",
+      "regulator"
+    ],
+    "event_label": "Credit rules are moving onto the watchlist",
     "compression_line": "Loan rules and regulatory signals are putting credit discipline back on the banking desk's watchlist.",
     "priority_score": 48,
     "editorial_bucket": "structural_trend",
     "cluster_type": "pattern",
     "cluster_classification": "secondary",
-    "primary_theme_id": "funding_margin_pressure",
-    "primary_theme_label": "Funding costs are pressing margins",
     "supporting_story_ids": [
-      "dcae55ff2b61"
+      "2bfc432c2ff6",
+      "85c814d0f954"
+    ]
+  },
+  {
+    "cluster_id": "banking_006",
+    "cluster_kind": "same_event",
+    "lead_story_id": "2ceeaf08472c",
+    "story_count": 2,
+    "story_ids": [
+      "2ceeaf08472c",
+      "89a0473bd3c2"
+    ],
+    "story_titles": [
+      "Pag-IBIG MPL releases hit record P89.68B",
+      "Globe takes on ¥13-billion loan even as revenue hits record"
+    ],
+    "associated_stories": [
+      {
+        "id": "2ceeaf08472c",
+        "title": "Pag-IBIG MPL releases hit record P89.68B",
+        "url": "https://business.inquirer.net/625980/pag-ibig-mpl-releases-hit-record-p89-68b",
+        "source": "Inquirer Business",
+        "published_at": "2026-12-11T16:30:00.000Z"
+      },
+      {
+        "id": "89a0473bd3c2",
+        "title": "Globe takes on ¥13-billion loan even as revenue hits record",
+        "url": "https://mb.com.ph/article/10948013/business/the-stock-market/globe-takes-on-13-billion-loan-even-as-revenue-hits-record",
+        "source": "Manila Bulletin Business",
+        "published_at": "2026-12-10T03:18:00.000Z"
+      }
+    ],
+    "entities": [
+      "private_bank"
+    ],
+    "event_label": "Loan growth is still carrying the system",
+    "compression_line": "The cluster keeps loan growth in view, but the useful read is whether that growth is becoming harder for borrowers to carry.",
+    "priority_score": 52,
+    "editorial_bucket": "structural_trend",
+    "cluster_type": "pattern",
+    "cluster_classification": "secondary",
+    "supporting_story_ids": [
+      "89a0473bd3c2"
     ]
   }
 ]
