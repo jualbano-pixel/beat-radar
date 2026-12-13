@@ -1,0 +1,343 @@
+[
+  {
+    "theme_id": "enterprise_technology",
+    "theme_label": "enterprise technology adoption",
+    "theme_summary": "enterprise technology adoption is the shared editorial thread across 13 related stories. The strongest signal is enterprise adoption pressure rising.",
+    "story_count": 13,
+    "cluster_ids": [],
+    "story_ids": [
+      "ec2251ce13b3",
+      "500f4960a4d2",
+      "1c4344b57d4e",
+      "b84023d58669",
+      "8021fadc0c48",
+      "27d2d00f9dcd",
+      "816d3da14b86",
+      "da6a284ef60f",
+      "c00a0c6d5178",
+      "7dd96501f27b",
+      "53d809d7420a",
+      "99be0c0a7e07",
+      "b43ef08ac3ed"
+    ],
+    "associated_stories": [
+      {
+        "id": "b84023d58669",
+        "title": "Huawei Cloud deepens ecosystem collaboration in Asia Pacific to build an open agentic cloud",
+        "url": "https://e27.co/huawei-cloud-deepens-ecosystem-collaboration-in-asia-pacific-to-build-an-open-agentic-cloud-at-inspire-apac-2026-20261211",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-11T08:00:22.000Z"
+      },
+      {
+        "id": "27d2d00f9dcd",
+        "title": "AI Mode now writes your customer’s shortlist. Here is the part you control",
+        "url": "https://e27.co/ai-mode-now-writes-your-customers-shortlist-here-is-the-part-you-control-20261202",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-11T02:00:20.000Z"
+      },
+      {
+        "id": "816d3da14b86",
+        "title": "From Cantonese to the rest of Asia: Votee AI takes its language playbook to Southeast Asia",
+        "url": "https://e27.co/from-cantonese-to-the-rest-of-asia-votee-ai-takes-its-language-playbook-to-southeast-asia-20261210",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-10T07:58:41.000Z"
+      },
+      {
+        "id": "da6a284ef60f",
+        "title": "Enterprises trust AI to assist. Only one in 10 lets it act alone",
+        "url": "https://e27.co/enterprises-trust-ai-to-assist-only-one-in-10-lets-it-act-alone-20261210",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-10T04:55:37.000Z"
+      },
+      {
+        "id": "c00a0c6d5178",
+        "title": "Winning Singapore in 2027 doesn’t mean you’ve won Southeast Asia",
+        "url": "https://e27.co/winning-singapore-in-2027-doesnt-mean-youve-won-southeast-asia-20261202",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-09T03:00:56.000Z"
+      },
+      {
+        "id": "500f4960a4d2",
+        "title": "Plastering House Bill 11014 against real world AI workflows",
+        "url": "https://technology.inquirer.net/150617/plastering-house-bill-11014-against-real-world-ai-workflows",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-24T21:18:10.000Z"
+      },
+      {
+        "id": "b43ef08ac3ed",
+        "title": "Astra for Law leads in legal intelligence",
+        "url": "https://openai.com/index/astra-law-6-2",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-17T00:00:00.000Z"
+      },
+      {
+        "id": "7dd96501f27b",
+        "title": "Expanding AI access for California’s public servants",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "source": "OpenAI Blog",
+        "published_at": "2026-12-04T16:00:00.000Z"
+      },
+      {
+        "id": "53d809d7420a",
+        "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+        "url": "https://openai.com/business/customer-stories/sumitomo-life",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-18T08:00:00.000Z"
+      },
+      {
+        "id": "99be0c0a7e07",
+        "title": "Managing frontier AI risk: From training to deployment",
+        "url": "https://openai.com/index/managing-frontier-ai-risk",
+        "source": "OpenAI Blog",
+        "published_at": "2026-11-18T06:00:00.000Z"
+      },
+      {
+        "id": "1c4344b57d4e",
+        "title": "Can AI make borrowing cheaper for Filipinos?",
+        "url": "https://www.philstar.com/business/2026/12/13/2576411/can-ai-make-borrowing-cheaper-filipinos",
+        "source": "Philippine Star Business AI/Tech",
+        "published_at": "2026-12-12T16:00:00.000Z"
+      },
+      {
+        "id": "ec2251ce13b3",
+        "title": "Telco reintroduces zero lock-in postpaid plans",
+        "url": "https://technology.inquirer.net/150620/telco-reintroduces-zero-lock-in-postpaid-plans",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-25T08:23:11.000Z"
+      },
+      {
+        "id": "8021fadc0c48",
+        "title": "From Singapore to Africa: What it really takes to scale workplace safety AI",
+        "url": "https://e27.co/from-singapore-to-africa-what-it-really-takes-to-scale-workplace-safety-ai-20261202",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-11T03:00:09.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "developing_pattern",
+      "market_signal",
+      "policy_regulatory_move"
+    ],
+    "dominant_angle_signals": [
+      "enterprise adoption pressure rising",
+      "investment caution showing",
+      "narrative outrunning reality"
+    ],
+    "top_story_refs": [
+      "b84023d58669",
+      "27d2d00f9dcd",
+      "816d3da14b86"
+    ]
+  },
+  {
+    "theme_id": "telecom_connectivity",
+    "theme_label": "connectivity buildout",
+    "theme_summary": "connectivity buildout is the shared editorial thread across 4 related stories. The strongest signal is connectivity buildout changing access.",
+    "story_count": 4,
+    "cluster_ids": [],
+    "story_ids": [
+      "301862d2813a",
+      "9504dd51060d",
+      "31d4b81429da",
+      "f0fd2bad9081"
+    ],
+    "associated_stories": [
+      {
+        "id": "31d4b81429da",
+        "title": "5G coverage expanded in CAMANAVA for TNT",
+        "url": "https://technology.inquirer.net/150648/5g-coverage-expanded-in-camanava-for-tnt",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-26T09:01:23.000Z"
+      },
+      {
+        "id": "f0fd2bad9081",
+        "title": "NTC tests mobile speeds as SM upgrades mall connectivity",
+        "url": "https://www.philstar.com/business/2026/12/13/2576395/ntc-tests-mobile-speeds-sm-upgrades-mall-connectivity",
+        "source": "Philippine Star Business AI/Tech",
+        "published_at": "2026-12-12T16:00:00.000Z"
+      },
+      {
+        "id": "9504dd51060d",
+        "title": "PH telco: 5G mobile data usage breaches 5,029 petabytes",
+        "url": "https://technology.inquirer.net/150687/ph-telco-5g-mobile-data-usage-breaches-5029-petabytes",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-28T19:21:50.000Z"
+      },
+      {
+        "id": "301862d2813a",
+        "title": "Globe taps P5-B loan from Bank of China",
+        "url": "https://business.inquirer.net/625778/globe-taps-p5-b-loan-from-bank-of-china",
+        "source": "Inquirer Business AI/Tech",
+        "published_at": "2026-12-11T01:48:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "watchlist_signal",
+      "policy_regulatory_move",
+      "local_business_relevance"
+    ],
+    "dominant_angle_signals": [
+      "connectivity buildout changing access",
+      "infrastructure lag visible",
+      "developer workflow changing"
+    ],
+    "top_story_refs": [
+      "31d4b81429da",
+      "f0fd2bad9081",
+      "9504dd51060d"
+    ]
+  },
+  {
+    "theme_id": "cybersecurity_resilience",
+    "theme_label": "cybersecurity and resilience",
+    "theme_summary": "cybersecurity and resilience is the shared editorial thread across 4 related stories. The strongest signal is cyber risk affecting operations.",
+    "story_count": 4,
+    "cluster_ids": [],
+    "story_ids": [
+      "bddc603d53b8",
+      "c6f4fbc9edad",
+      "c7b59ff52bd4",
+      "2bcd1f08c36d"
+    ],
+    "associated_stories": [
+      {
+        "id": "bddc603d53b8",
+        "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+        "url": "https://bworldonline.com/technology/2026/12/11/800305/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
+        "source": "BusinessWorld AI/Tech",
+        "published_at": "2026-12-11T03:28:15.000Z"
+      },
+      {
+        "id": "c6f4fbc9edad",
+        "title": "A primer on post-quantum security",
+        "url": "https://technology.inquirer.net/151039/a-primer-on-post-quantum-security",
+        "source": "Inquirer Tech",
+        "published_at": "2026-12-13T11:54:51.000Z"
+      },
+      {
+        "id": "c7b59ff52bd4",
+        "title": "BSP, economists highlight AI in Baguio dialogue",
+        "url": "https://www.philstar.com/business/2026/12/13/2576412/bsp-economists-highlight-ai-baguio-dialogue",
+        "source": "Philippine Star Business AI/Tech",
+        "published_at": "2026-12-12T16:00:00.000Z"
+      },
+      {
+        "id": "2bcd1f08c36d",
+        "title": "50 milliseconds from Dubai: What the UAE’s sovereign AI push means for Singapore",
+        "url": "https://e27.co/50-milliseconds-from-dubai-what-the-uaes-sovereign-ai-push-means-for-singapore-20261209",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-09T09:20:52.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "policy_regulatory_move",
+      "watchlist_signal"
+    ],
+    "dominant_angle_signals": [
+      "cyber risk affecting operations",
+      "safety pressure building",
+      "policy pressure building"
+    ],
+    "top_story_refs": [
+      "bddc603d53b8",
+      "c6f4fbc9edad",
+      "c7b59ff52bd4"
+    ]
+  },
+  {
+    "theme_id": "data_centers_infrastructure",
+    "theme_label": "data centers and digital infrastructure",
+    "theme_summary": "data centers and digital infrastructure is the shared editorial thread across 4 related stories. The strongest signal is infrastructure lag visible.",
+    "story_count": 4,
+    "cluster_ids": [],
+    "story_ids": [
+      "d02af238cf72",
+      "2164cef483e7",
+      "a2eb26cd40fb",
+      "01eb3d304f43"
+    ],
+    "associated_stories": [
+      {
+        "id": "d02af238cf72",
+        "title": "Sea is building the data centre its CEO said it didn’t need",
+        "url": "https://e27.co/sea-is-building-the-data-centre-its-ceo-said-it-didnt-need-20261211",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-11T08:52:00.000Z"
+      },
+      {
+        "id": "2164cef483e7",
+        "title": "The AI race will hit a power wall before it hits a chip wall, says DigitalBridge’s Ganzi",
+        "url": "https://e27.co/the-ai-race-will-hit-a-power-wall-before-it-hits-a-chip-wall-says-digitalbridges-ganzi-20261210",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-10T04:26:14.000Z"
+      },
+      {
+        "id": "a2eb26cd40fb",
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+        "source": "TechCrunch AI",
+        "published_at": "2026-12-11T20:57:05.000Z"
+      },
+      {
+        "id": "01eb3d304f43",
+        "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+        "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
+        "source": "TechCrunch AI",
+        "published_at": "2026-12-10T14:58:02.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "watchlist_signal",
+      "execution_consequence"
+    ],
+    "dominant_angle_signals": [
+      "infrastructure lag visible",
+      "supply risk rising",
+      "regulation moving ahead of capacity"
+    ],
+    "top_story_refs": [
+      "d02af238cf72",
+      "2164cef483e7",
+      "a2eb26cd40fb"
+    ]
+  },
+  {
+    "theme_id": "consumer_technology_shift",
+    "theme_label": "consumer technology shift",
+    "theme_summary": "consumer technology shift is the shared editorial thread across 2 related stories. The strongest signal is consumer technology behavior shifting.",
+    "story_count": 2,
+    "cluster_ids": [],
+    "story_ids": [
+      "8feef1a3bdc7",
+      "61c572682c63"
+    ],
+    "associated_stories": [
+      {
+        "id": "61c572682c63",
+        "title": "TCL’s NXTPAPER smartphones are now officially available in the Philippines",
+        "url": "https://technology.inquirer.net/150698/tcls-nxtpaper-smartphones-are-now-officially-available-in-the-philippines",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-30T12:33:09.000Z"
+      },
+      {
+        "id": "8feef1a3bdc7",
+        "title": "Filipino siblings’ disaster tech for hearing impaired wins int’l award",
+        "url": "https://technology.inquirer.net/150779/filipino-siblings-disaster-tech-for-hearing-impaired-wins-intl-award",
+        "source": "Inquirer Tech",
+        "published_at": "2026-12-02T11:07:48.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "watchlist_signal",
+      "local_business_relevance"
+    ],
+    "dominant_angle_signals": [
+      "consumer technology behavior shifting",
+      "local operators exposed"
+    ],
+    "top_story_refs": [
+      "61c572682c63",
+      "8feef1a3bdc7"
+    ]
+  }
+]

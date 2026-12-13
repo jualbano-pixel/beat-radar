@@ -1,39 +1,37 @@
 {
   "top_stories": [
     {
-      "title": "Globe Business steps up to power McDonald’s Philippines’ nationwide cloud and network infrastructure",
-      "source": "BusinessWorld AI/Tech",
-      "date": "2026-12-03T16:02:21.000Z",
-      "summary": "McDonald’s Philippines taps Globe Business to accelerate intelligent transformation Behind every McDonald’s order, whether placed at the counter,…",
+      "title": "Huawei Cloud deepens ecosystem collaboration in Asia Pacific to build an open agentic cloud",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-11T08:00:22.000Z",
+      "summary": "Huawei Cloud INSPIRE APAC 2026 concluded on December 10, 2026, in Singapore. At the event, Huawei Cloud launched a suite of enterprise-grade agent platforms and products for the APAC market, and teamed up with regional customers and partners to kick off the Huawei Cloud AgentArts Co-Innovation Program and the Huawei...",
       "tags": [
+        "ai_automation",
         "enterprise_tech",
-        "telecom_connectivity"
+        "startups_vc"
       ],
-      "priority_score": 18.3,
+      "priority_score": 16.1,
       "priority_reasons": [
         "reported_material_development",
         "infrastructure_move",
         "material_technology_effect",
-        "connectivity_expansion_signal",
         "enterprise_scale_signal",
-        "multi_group_impact",
+        "broad_ecosystem_impact",
         "editorial_source_confirmation"
       ],
-      "why_it_matters": "This matters because it is a concrete development in infrastructure, deployment, market behavior, or investment rather than vendor commentary."
+      "why_it_matters": "This belongs in the top group because its effects reach across multiple parts of the technology ecosystem, such as businesses, governments, infrastructure operators, consumers, or regulators."
     },
     {
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "source": "TechCrunch AI",
-      "date": "2026-12-03T16:40:08.000Z",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "date": "2026-12-11T20:57:05.000Z",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
       "tags": [
-        "ai_automation",
         "tech_infrastructure"
       ],
-      "priority_score": 17.3,
+      "priority_score": 15.8,
       "priority_reasons": [
         "reported_or_regulatory_development",
-        "model_or_platform_change",
         "infrastructure_move",
         "policy_shift",
         "material_technology_effect",
@@ -87,57 +85,59 @@
       "why_it_matters": "This belongs in the top group because its effects reach across multiple parts of the technology ecosystem, such as businesses, governments, infrastructure operators, consumers, or regulators."
     },
     {
-      "title": "Top contributors of 2026: 32 voices on why judgement still matters in the age of AI",
-      "source": "e27 SEA Tech",
-      "date": "2026-11-30T05:31:23.000Z",
-      "summary": "Every year, the e27 Contributor Programme brings together the people building, funding and shaping Southeast Asia’s tech ecosystem to share what they’re seeing on the ground. In 2026, more than 500 contributors from over 35 countries published more than 1,650 articles with us, on everything from AI and cybersecurity...",
+      "title": "Why AI rollouts stall before they scale: The 3Cs leaders often overlook",
+      "source": "Inquirer Business AI/Tech",
+      "date": "2026-12-11T02:12:00.000Z",
+      "summary": "MANILA, Philippines — Artificial intelligence (AI) can make a company faster without making it better. When an organization has flawed assumptions, disconnected departments or people who are unwilling to challenge decisions, automation simply scales the problem. Two popular narratives dominate today’s AI conversatio...",
       "tags": [
-        "cybersecurity",
-        "startups_vc"
+        "ai_automation",
+        "enterprise_tech"
       ],
-      "priority_score": 13.9,
-      "priority_reasons": [
-        "policy_shift",
-        "material_technology_effect",
-        "cybersecurity_or_resilience_signal",
-        "safety_or_governance",
-        "practical_usability_impact",
-        "editorial_source_confirmation"
-      ],
-      "why_it_matters": "This matters because cybersecurity pressure can quickly change operating risk, compliance expectations, and public trust."
-    },
-    {
-      "title": "ADB Approves $246 Million Loan to Strengthen Georgian Railway and Enhance Regional Connectivity",
-      "source": "Asian Development Bank Digital Economy",
-      "date": "2026-12-03T00:00:00.000Z",
-      "summary": "ADB has approved a €219 million ($246 million equivalent) loan to strengthen JSC Georgian Railway’s operational and institutional capacity to respond to freight and passenger traffic demand, improve service reliability and sustainable operations, and reinforce Georgia’s competitive position along the Middle Corridor...",
-      "tags": [
-        "general_ai_tech"
-      ],
-      "priority_score": 13.3,
+      "priority_score": 14.6,
       "priority_reasons": [
         "reported_or_regulatory_development",
-        "connectivity_expansion_signal",
+        "policy_shift",
+        "material_technology_effect",
         "enterprise_scale_signal",
-        "multi_group_impact",
+        "practical_usability_impact",
         "editorial_source_confirmation"
       ],
       "why_it_matters": "This belongs in the top group because it is a reported or official development with consequences beyond vendor positioning."
     },
     {
-      "title": "The most impressive AI number this month is also the least checked",
-      "source": "e27 SEA Tech",
-      "date": "2026-12-02T02:00:15.000Z",
-      "summary": "On 17 September, Singapore’s trade data produced a number that travelled fast: non-oil domestic exports (NODX) rose 46.2 per cent year-on-year in August, driven by a 131.8 per cent surge in electronics shipments. Personal computers were up 237.9 per cent. Integrated circuits rose 90.9 per cent. Total merchandise tra...",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "source": "TechCrunch AI",
+      "date": "2026-12-10T14:58:02.000Z",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
       "tags": [
-        "consumer_tech_shift"
+        "tech_infrastructure"
       ],
-      "priority_score": 13.1,
+      "priority_score": 14.6,
       "priority_reasons": [
         "reported_material_development",
         "infrastructure_move",
         "material_technology_effect",
-        "consumer_behavior_or_market_shift",
+        "enterprise_scale_signal",
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because it is a concrete development in infrastructure, deployment, market behavior, or investment rather than vendor commentary."
+    },
+    {
+      "title": "NTC tests mobile speeds as SM upgrades mall connectivity",
+      "source": "Philippine Star Business AI/Tech",
+      "date": "2026-12-12T16:00:00.000Z",
+      "summary": "The National Telecommunications Commission conducted mobile broadband speed testing at the newly unveiled SM Nuvali mall in Sta. Rosa, Laguna, in coordination with officials of SM Prime Holdings Inc. and viewed the latest network infrastructure installations that SM Supermalls pioneered in the first of five malls an...",
+      "tags": [
+        "tech_infrastructure",
+        "telecom_connectivity"
+      ],
+      "priority_score": 13.8,
+      "priority_reasons": [
+        "reported_material_development",
+        "infrastructure_move",
+        "material_technology_effect",
+        "connectivity_expansion_signal",
         "practical_usability_impact",
         "editorial_source_confirmation"
       ],
@@ -152,7 +152,7 @@
         "tech_infrastructure",
         "telecom_connectivity"
       ],
-      "priority_score": 12.4,
+      "priority_score": 12.2,
       "priority_reasons": [
         "reported_material_development",
         "infrastructure_move",
@@ -184,22 +184,20 @@
       "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
     },
     {
-      "title": "A local company won a global award for noise-cancelling innovation",
-      "source": "Inquirer Tech",
-      "date": "2026-11-22T19:43:41.000Z",
-      "summary": "Mobile services provider Smart Communications, Inc. (Smart), the wireless subsidiary of PLDT Inc. has bagged the Best 5G-A Service Innovation at the Global Core Summit Awards in Bangkok, Thailand, for PureVoice, Asia-Pacific’s first commercially launched native artificial intelligence (AI) voice enhancement service...",
+      "title": "Globe taps P5-B loan from Bank of China",
+      "source": "Inquirer Business AI/Tech",
+      "date": "2026-12-11T01:48:00.000Z",
+      "summary": "MANILA, Philippines — Ayala-backed Globe Telecom Inc. has obtained a 13-billion-yen (about P5 billion) term loan facility from the Bank of China to help bankroll its capital spending program, which is expected to fall below $1 billion this year. The bulk of Globe’s capital expenditures through the first three quarte...",
       "tags": [
-        "tech_infrastructure",
         "telecom_connectivity"
       ],
-      "priority_score": 11.2,
+      "priority_score": 11.6,
       "priority_reasons": [
         "reported_material_development",
-        "infrastructure_move",
-        "material_technology_effect",
+        "policy_shift",
         "connectivity_expansion_signal",
-        "editorial_source_confirmation",
-        "minor_or_routine"
+        "practical_usability_impact",
+        "editorial_source_confirmation"
       ],
       "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
     },
@@ -222,22 +220,21 @@
       "note": "Useful because it points to material technology impact beyond a single announcement."
     },
     {
-      "title": "Tech firm sees opening for Filipino talent in AI race",
-      "source": "Inquirer Business AI/Tech",
-      "date": "2026-12-04T02:10:00.000Z",
-      "summary": "MANILA, Philippines — The race to dominate the artificial intelligence (AI) industry is well under way. But while not every country can build the chips and infrastructure behind the technology, each can compete for a role in putting it to work. Makati-based technology firm Amihan Global Strategies is betting that Fi...",
+      "title": "Sea is building the data centre its CEO said it didn’t need",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-11T08:52:00.000Z",
+      "summary": "A month ago, Forrest Li told investors that Sea would not pour money into concrete. On the group’s third-quarter earnings call, he said Sea Cloud would lean on partners and customer prepayments to fund its computing gear, and would build dedicated capacity only when customers made firm commitments. On Thursday, Sea...",
       "tags": [
-        "tech_infrastructure"
+        "general_ai_tech"
       ],
-      "priority_score": 10.3,
+      "priority_score": 10.6,
       "priority_reasons": [
-        "reported_material_development",
+        "reported_or_regulatory_development",
         "infrastructure_move",
-        "material_technology_effect",
-        "practical_usability_impact",
+        "multi_group_impact",
         "editorial_source_confirmation"
       ],
-      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
+      "note": "Useful as a reported or official development rather than vendor-authored positioning."
     },
     {
       "title": "Plastering House Bill 11014 against real world AI workflows",
@@ -258,86 +255,47 @@
       "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
     },
     {
-      "title": "ChatGPT Enterprise now available in AWS Marketplace",
-      "source": "OpenAI Blog",
-      "date": "2026-11-09T19:00:00.000Z",
-      "summary": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
+      "title": "AI Mode now writes your customer’s shortlist. Here is the part you control",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-11T02:00:20.000Z",
+      "summary": "Google’s conversational search is live in Singapore and Hong Kong. It brings the shortlist habit of ChatGPT and Perplexity into the search box most customers already use, and a business owner controls less of it than the SEO trade likes to say, but far more than nothing. For as long as most of us have […] The post A...",
       "tags": [
         "enterprise_tech"
       ],
-      "priority_score": 9.7,
-      "priority_reasons": [
-        "vendor_announcement_supporting_signal",
-        "policy_shift",
-        "material_technology_effect",
-        "enterprise_scale_signal",
-        "multi_group_impact",
-        "editorial_source_confirmation",
-        "minor_or_routine",
-        "vendor_announcement_demoted"
-      ],
-      "note": "Useful because it affects more than one important audience or buyer group."
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "source": "OpenAI Blog",
-      "date": "2026-12-04T16:00:00.000Z",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "tags": [
-        "enterprise_tech"
-      ],
-      "priority_score": 9.3,
-      "priority_reasons": [
-        "vendor_announcement_supporting_signal",
-        "material_technology_effect",
-        "enterprise_scale_signal",
-        "broad_ecosystem_impact",
-        "editorial_source_confirmation",
-        "minor_or_routine"
-      ],
-      "note": "Useful because it has broad practical impact across the technology ecosystem."
-    },
-    {
-      "title": "Globe, Khan Academy Philippines help Filipino students bridge learning gaps with AI+ digital tools",
-      "source": "BusinessWorld AI/Tech",
-      "date": "2026-12-03T16:02:41.000Z",
-      "summary": "Globe customers can access Unli Khan Academy for as low as 2 Globe Rewards points through GlobeOne Filipino…",
-      "tags": [
-        "telecom_connectivity"
-      ],
-      "priority_score": 9.3,
+      "priority_score": 10.1,
       "priority_reasons": [
         "reported_material_development",
-        "connectivity_expansion_signal",
+        "model_or_platform_change",
+        "enterprise_scale_signal",
         "multi_group_impact",
         "editorial_source_confirmation"
       ],
       "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
     },
     {
-      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-      "source": "OpenAI Blog",
-      "date": "2026-11-10T08:00:00.000Z",
-      "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
+      "title": "From Cantonese to the rest of Asia: Votee AI takes its language playbook to Southeast Asia",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-10T07:58:41.000Z",
+      "summary": "Hong Kong-based enterprise AI firm Votee AI has signed a memorandum of understanding (MoU) with AI Singapore (AISG) to explore building large language models (LLMs) for Southeast Asian languages. The deal pairs a startup best known for its Cantonese AI work with the state-backed programme behind SEA-LION, the region...",
       "tags": [
-        "tech_infrastructure",
-        "enterprise_tech"
+        "enterprise_tech",
+        "startups_vc"
       ],
-      "priority_score": 9.2,
+      "priority_score": 9.1,
       "priority_reasons": [
-        "vendor_announcement_supporting_signal",
-        "model_or_platform_change",
+        "reported_material_development",
+        "material_technology_effect",
         "enterprise_scale_signal",
-        "broad_ecosystem_impact",
+        "practical_usability_impact",
         "editorial_source_confirmation"
       ],
-      "note": "Useful because it has broad practical impact across the technology ecosystem."
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
     },
     {
-      "title": "The littlest companies could have the biggest AI profits",
+      "title": "Enterprises trust AI to assist. Only one in 10 lets it act alone",
       "source": "e27 SEA Tech",
-      "date": "2026-12-01T03:30:35.000Z",
-      "summary": "A 133-year-old Singaporean soy sauce company is proof that the lowest-tech and smallest businesses might have the biggest opportunities to use AI to generate profits, relative to their enterprise size. Both Singapore and Malaysia are renowned as high-tech manufacturing economies, but small and low-tech businesses ac...",
+      "date": "2026-12-10T04:55:37.000Z",
+      "summary": "There is a polite fiction in most boardroom talk about AI agents: that autonomy is just around the corner. A new global study from Tata Consultancy Services (TCS) suggests that corner is a lot further away than the keynote slides imply. The study, TCS Enterprise AI Study: Intelligence that is Real, polled 1,333 seni...",
       "tags": [
         "enterprise_tech"
       ],
@@ -352,34 +310,102 @@
       "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
     },
     {
-      "title": "One in six Southeast Asian shoppers now finds products via AI. The rest are waiting for a sale",
-      "source": "e27 SEA Tech",
-      "date": "2026-12-03T04:56:15.000Z",
-      "summary": "The chatbot has made it into the Southeast Asian shopping basket, but it is not yet at the front of the queue. Some 16 per cent of consumers in the region discovered a new product through an AI assistant in the past three months, according to Milieu Insight’s Consumer Outlook Report 2027. The Singapore-based researc...",
+      "title": "Expanding AI access for California’s public servants",
+      "source": "OpenAI Blog",
+      "date": "2026-12-04T16:00:00.000Z",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "tags": [
-        "general_ai_tech"
+        "enterprise_tech"
       ],
-      "priority_score": 8.3,
+      "priority_score": 8.7,
+      "priority_reasons": [
+        "vendor_announcement_supporting_signal",
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "broad_ecosystem_impact",
+        "editorial_source_confirmation",
+        "minor_or_routine"
+      ],
+      "note": "Useful because it has broad practical impact across the technology ecosystem."
+    },
+    {
+      "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+      "source": "BusinessWorld AI/Tech",
+      "date": "2026-12-11T03:28:15.000Z",
+      "summary": "SYDNEY — Prime Minister Anthony Albanese said on Friday he will meet leaders of major AI firms to…",
+      "tags": [
+        "cybersecurity"
+      ],
+      "priority_score": 8.6,
       "priority_reasons": [
         "reported_or_regulatory_development",
-        "policy_shift",
+        "cybersecurity_or_resilience_signal",
         "editorial_source_confirmation"
       ],
       "note": "Useful as a reported or official development rather than vendor-authored positioning."
     },
     {
-      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-      "source": "OpenAI Blog",
-      "date": "2026-11-10T00:00:00.000Z",
-      "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
+      "title": "The AI race will hit a power wall before it hits a chip wall, says DigitalBridge’s Ganzi",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-10T04:26:14.000Z",
+      "summary": "For two years, the AI arms race has been scored in chips and parameters. Ask the people paying for the data centres underneath it what will run out first, and they name neither. They name electricity. “We will run out of power. That is absolutely true,” said Marc Ganzi, CEO of DigitalBridge, at GITEX GLOBAL […] The...",
       "tags": [
-        "enterprise_tech"
+        "tech_infrastructure"
       ],
-      "priority_score": 8.2,
+      "priority_score": 8.6,
       "priority_reasons": [
-        "vendor_announcement_supporting_signal",
-        "model_or_platform_change",
+        "reported_or_regulatory_development",
+        "infrastructure_move",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful as a reported or official development rather than vendor-authored positioning."
+    },
+    {
+      "title": "Winning Singapore in 2027 doesn’t mean you’ve won Southeast Asia",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-09T03:00:56.000Z",
+      "summary": "Singapore is one of the best places to build a startup with regional ambitions. Access to capital, sophisticated customers, international talent and a business-friendly environment make it an ideal launchpad. But success in Singapore can also create a dangerous sense of confidence about what comes next. You’ve raise...",
+      "tags": [
+        "enterprise_tech",
+        "startups_vc"
+      ],
+      "priority_score": 8.4,
+      "priority_reasons": [
+        "reported_material_development",
+        "enterprise_scale_signal",
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
+    },
+    {
+      "title": "BSP, economists highlight AI in Baguio dialogue",
+      "source": "Philippine Star Business AI/Tech",
+      "date": "2026-12-12T16:00:00.000Z",
+      "summary": "The Bangko Sentral ng Pilipinas and the Philippine Economic Society brought together students, educators, researchers, policymakers, and industry representatives for a Knowledge Sharing Event (KSE) on artificial intelligence in Baguio City.",
+      "tags": [
+        "general_ai_tech"
+      ],
+      "priority_score": 7.3,
+      "priority_reasons": [
+        "policy_shift",
         "material_technology_effect",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Worth watching for downstream regulatory impact."
+    },
+    {
+      "title": "From Singapore to Africa: What it really takes to scale workplace safety AI",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-11T03:00:09.000Z",
+      "summary": "Workplace safety AI is often evaluated on its detection capabilities. For industrial businesses operating across remote and complex sites, an equally important consideration is whether those capabilities can be scaled and sustained under actual working conditions. A mine cannot be relocated for better internet conne...",
+      "tags": [
+        "general_ai_tech"
+      ],
+      "priority_score": 6.6,
+      "priority_reasons": [
+        "safety_or_governance",
         "enterprise_scale_signal",
         "practical_usability_impact",
         "editorial_source_confirmation"
@@ -387,55 +413,20 @@
       "note": "Shows practical adoption or rollout worth tracking."
     },
     {
-      "title": "Vibe revenue: Rocket.new’s collapse is a warning Southeast Asia’s AI investors cannot ignore",
-      "source": "e27 SEA Tech",
-      "date": "2026-11-30T06:05:53.000Z",
-      "summary": "Two numbers landed in the same week, and they tell the same story from opposite ends. The first is US$30 billion. That is what Sierra, the AI customer service company co-founded by former Salesforce co-CEO Bret Taylor, says it is now worth after announcing a US$1.75 billion Series F led by Greenoaks and Lightspeed....",
+      "title": "Can AI make borrowing cheaper for Filipinos?",
+      "source": "Philippine Star Business AI/Tech",
+      "date": "2026-12-12T16:00:00.000Z",
+      "summary": "For a sari-sari store owner looking to replenish inventory or a market vendor seeking additional working capital, access to financing can mean the difference between keeping a business afloat and shutting it down.",
       "tags": [
         "enterprise_tech"
-      ],
-      "priority_score": 7.9,
-      "priority_reasons": [
-        "reported_material_development",
-        "policy_shift",
-        "practical_usability_impact",
-        "editorial_source_confirmation"
-      ],
-      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
-    },
-    {
-      "title": "The rise of the AI-enabled SME: Rethinking growth, people and the economics of scale",
-      "source": "e27 SEA Tech",
-      "date": "2026-11-30T03:00:13.000Z",
-      "summary": "Singapore, Hong Kong and London may sit in different parts of the world, but businesses in these cities face a familiar equation: business moves fast, talent is expensive, and growth can get heavy very quickly. Sometimes the top line grows while the bottom line groans More customers can lift the top line, but growth...",
-      "tags": [
-        "enterprise_tech"
-      ],
-      "priority_score": 6.9,
-      "priority_reasons": [
-        "reported_material_development",
-        "enterprise_scale_signal",
-        "practical_usability_impact",
-        "editorial_source_confirmation"
-      ],
-      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
-    },
-    {
-      "title": "Globe, Kickstart Ventures tap global startup innovation to expand digital ecosystem",
-      "source": "BusinessWorld AI/Tech",
-      "date": "2026-12-04T05:00:41.000Z",
-      "summary": "Globe is leveraging its network capabilities, strategic investments, and access to global startup innovation to unlock new opportunities…",
-      "tags": [
-        "telecom_connectivity",
-        "startups_vc"
       ],
       "priority_score": 6.3,
       "priority_reasons": [
-        "material_technology_effect",
-        "connectivity_expansion_signal",
+        "enterprise_scale_signal",
+        "multi_group_impact",
         "editorial_source_confirmation"
       ],
-      "note": "Worth tracking for access, coverage, or digital-service reach."
+      "note": "Useful because it affects more than one important audience or buyer group."
     }
   ]
 }

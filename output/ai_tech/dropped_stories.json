@@ -1,72 +1,168 @@
 [
   {
-    "title": "The Seventeenth ASEAN and Republic of Korea Transport Ministers Meeting (17th ATM+ROK)",
+    "title": "Secretary-General of ASEAN to participate in the Grand Opening Ceremony of the ASEAN-Hong Kong Economic and Trade Centre in Hong Kong, China",
     "source": "ASEAN Digital Economy and AI Governance",
-    "date": "2026-12-04T05:01:07.000Z",
+    "date": "2026-12-12T07:57:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "The 18th Coordinating Conference for the ASEAN Political-Security Community (ASCCO) convenes at the ASEAN Headquarters/ASEAN Secretariat",
+    "title": "ASEAN and Morocco Advance Cooperation at the 3rd ASEAN-Morocco Joint Sectoral Cooperation Committee Meeting",
     "source": "ASEAN Digital Economy and AI Governance",
-    "date": "2026-12-03T11:38:19.000Z",
+    "date": "2026-12-11T08:40:21.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Joint Ministerial Statement of the Twenty Fourth ASEAN and Japan Transport Ministers Meeting (24th ATM+Japan)",
+    "title": "Secretary-General of ASEAN delivers pre-recorded Welcome Remarks at the Launch of ASEAN Socio-Cultural Development Outlook (ADO) Volume 2",
     "source": "ASEAN Digital Economy and AI Governance",
-    "date": "2026-12-03T09:18:00.000Z",
+    "date": "2026-12-11T04:29:09.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Secretary-General of ASEAN delivered pre-recorded remarks at the ASEAN–India Conference on Maritime Adventure Tourism and Cultural Linkages 2026",
+    "title": "Secretary-General of ASEAN meets with ASEAN Committee in Seoul",
     "source": "ASEAN Digital Economy and AI Governance",
-    "date": "2026-12-03T08:25:15.000Z",
+    "date": "2026-12-10T08:11:02.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Joint Ministerial Statement of the Twenty-Fifth ASEAN and China Transport Ministers Meeting (25th ATM+China)",
+    "title": "Secretary-General of ASEAN gives media interview to Maeil Business Newspaper",
     "source": "ASEAN Digital Economy and AI Governance",
-    "date": "2026-12-03T08:13:00.000Z",
+    "date": "2026-12-10T03:47:52.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Joint Ministerial Statement of the Thirty-Second ASEAN Transport Ministers Meeting (32nd ATM)",
+    "title": "Secretary-General of ASEAN delivers keynote address at the 14th ASEAN Connectivity Forum",
     "source": "ASEAN Digital Economy and AI Governance",
-    "date": "2026-12-03T07:25:00.000Z",
+    "date": "2026-12-10T03:23:06.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ASEAN and Brazil Advance Cooperation at the 5th ASEAN-Brazil Joint Sectoral Cooperation Committee Meeting",
+    "title": "Deputy Secretary-General of ASEAN delivers opening remarks at the Launch Event of the ASEAN-New Zealand Vision Fund Logo and Website",
     "source": "ASEAN Digital Economy and AI Governance",
-    "date": "2026-12-03T04:31:00.000Z",
+    "date": "2026-12-10T02:23:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ASEAN, UK advance regional action on ecosystem restoration",
+    "title": "Secretary-General of ASEAN Meets with Executive Vice President and Chief Economist of Korea Chamber of Commerce and Industry",
     "source": "ASEAN Digital Economy and AI Governance",
-    "date": "2026-12-03T01:57:00.000Z",
+    "date": "2026-12-09T09:24:26.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Secretary-General of ASEAN to Undertake Working Visit to the Republic of Korea",
+    "title": "Secretary-General of ASEAN meets with Minister for Trade of the Republic of Korea",
     "source": "ASEAN Digital Economy and AI Governance",
-    "date": "2026-12-03T00:55:00.000Z",
+    "date": "2026-12-09T06:17:43.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Aus4ASEAN Futures: Working with ASEAN for a Peaceful, Stable and Prosperous Region",
+    "title": "ASEAN-Korea Centre set to host region’s Connectivity Forum",
     "source": "ASEAN Digital Economy and AI Governance",
-    "date": "2026-12-02T10:47:11.000Z",
+    "date": "2026-12-09T05:36:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB Appoints Joyce Y. Meyer as Vice-President for East and Southeast Asia, and the Pacific",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-11T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB Invests $27 Million to Enhance Digital Infrastructure Supply Chain Resilience in Southeast Asia",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-11T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB Supports Palau’s Energy Security through Grid Services and Power Reliability Strengthening",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-11T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB Approves $500 Million Partial Credit Enhancement Financing for India’s NaBFID",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-10T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB Approves Project to Equip Mongolia’s Workforce with Skills for Modern Agriculture",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-09T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB Approves $30 Million Financing to Build More Resilient, Safer, and Reliable Road Links in Cambodia’s Siem Reap Province",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-09T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB and Australia Partner to Help Expand Quality Rural Health Care in Papua New Guinea",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-09T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB Approves $75 Million for Samoa’s Power Grid Amid Middle East Price Shocks",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-09T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Growth in Developing Asia and the Pacific Holds Steady Even as Headwinds Persist",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-09T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB Launches New Country Partnership Strategy for the People’s Republic of China",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-08T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB Approves $20 Million to Support Preparation of High-Quality Energy Projects in Papua New Guinea",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-08T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB Approves $22.1 Million in Grants to Support Samoa’s Fiscal Resilience and Digital Transformation",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-07T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Lao PDR and Viet Nam to Study Expanding Power Trade with ADB Support",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-07T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB Approves $650 Million Loan to Advance Resilience in the Philippines",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-07T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB Approves $175.5 Million Loan to Advance Renewable Energy Adoption in Tripura, India",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-07T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB Grants to Boost Health Care, Nutrition, and Livelihoods for Vulnerable Households in Afghanistan",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-07T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ADB Approves $290 Million in Loans to Improve Road Connectivity in Bihar and Sikkim, India",
+    "source": "Asian Development Bank Digital Economy",
+    "date": "2026-12-07T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
     "title": "ADB Approves $300 Million Loan to Strengthen and Diversify Uzbekistan’s Finance Sector",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-12-04T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB Approves Over $524 Million to Improve Rural Roads and Higher Education in Karnataka, India",
     "source": "Asian Development Bank Digital Economy",
     "date": "2026-12-04T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -78,261 +174,183 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ADB Approves $40 Million Loan to Expand Access to Affordable Housing Mortgages for Refugees in Armenia",
+    "title": "ADB Approves Over $524 Million to Improve Rural Roads and Higher Education in Karnataka, India",
     "source": "Asian Development Bank Digital Economy",
     "date": "2026-12-04T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ADB, Viet Nam Sign $500 Million Loan to Boost Private Sector Growth and Competitiveness",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-12-03T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB Approves $250 Million Loan for Bhutan's First Major Storage Hydropower Plant",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-12-03T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB to Help Expand Agricultural Finance, Strengthen Agribusiness Competitiveness in Sri Lanka",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-12-03T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB Approves $100 Million to Transform High-Value Crops, Agribusiness in Bangladesh",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-12-03T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB Supports Sustainable and Green Economic Growth in Uzbekistan",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-12-03T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB Approves $92.1 Million Loan to Improve Urban Infrastructure and Services in Nagaland, India",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-12-02T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB Approves $350 Million Financial Package to Advance Modern Education in Bangladesh",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-12-02T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB Approves $52.2 Million Loan to Expand Quality Health Care in Cambodia",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-12-02T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB Approves $150 Million Loan for Rural Water and Hygiene Services in Sindh, Pakistan",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-12-02T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB President Meets Singapore Prime Minister, Pledges Support for ASEAN 2027 Chairmanship",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-12-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB Provides $10 Million to Support Tonga’s Response to El Niño-Related Drought",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-12-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB Increases Vanuatu Support as Earthquake Recovery, Middle East Impacts Converge",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-11-30T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB Approves $50 Million Reform Program to Improve Water Supply and Sanitation Services in the Kathmandu Valley",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-11-27T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB Approves $150 Million Loan to Support Improved Governance, Accountability for PNG's Public Sector",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-11-27T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ADB Approves $468 Million Financing Package to Boost Resilient Agriculture in Pakistan’s Provinces",
-    "source": "Asian Development Bank Digital Economy",
-    "date": "2026-11-27T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Pioneer champions the power of bayanihan through ‘Together, We Can’ campaign",
+    "title": "Let the whole SM Mall of Asia Arena sing",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T11:30:49.000Z",
+    "date": "2026-12-11T10:15:02.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "IDOL SA NEGOSYO launches maiden issue, bringing together the Philippines’ business leaders and entrepreneurs",
+    "title": "TESDA caravan offers over 1,200 TVET scholarships",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T10:40:00.000Z",
+    "date": "2026-12-11T10:01:22.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "OECD lowers Philippine growth forecasts for 2026, 2027",
+    "title": "Plan International Pilipinas marks 65 years, seeks stronger support for girls",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T10:30:48.000Z",
+    "date": "2026-12-11T09:14:05.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Dionela, Maki, Mariah Deborah, and more lead The Cozy Cove Fest 2027 lineup in Baguio",
+    "title": "Students, teachers to undergo first aid training for emergencies",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T10:30:32.000Z",
+    "date": "2026-12-11T09:04:17.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "VP Sara blames missing documents for errors in wealth disclosures",
+    "title": "PH’s Christmas capital sparkles with hundreds of ‘parols’ paraded in Megaworld’s Capital Town",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T09:17:11.000Z",
+    "date": "2026-12-11T09:00:44.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Government to recalibrate long-term goals after growth setbacks",
+    "title": "PHL logs 166 cases of heat-related illnesses; climate-sensitive infectious diseases fall",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T09:00:36.000Z",
+    "date": "2026-12-11T08:56:49.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Schools to follow three-tier class suspension framework",
+    "title": "Filipinos remain unconvinced by VP Sara Duterte testimony — Momentum Research",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T08:12:32.000Z",
+    "date": "2026-12-11T08:51:06.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "China to showcase stealth jets, robot soldiers at its biggest air show",
+    "title": "South Korea opposition calls chief justice impeachment political retaliation",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T08:08:21.000Z",
+    "date": "2026-12-11T08:15:24.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Hong Kong court finds three guilty of model’s gruesome murder",
+    "title": "Two decades of financial excellence: ING-FINEX CFO of the Year Award marks 20th year",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T07:41:06.000Z",
+    "date": "2026-12-11T08:00:10.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PNU students call out stalled DPWH buildings",
+    "title": "Europeans split on Tesla’s self-driving tech as EU vote nears",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T07:39:37.000Z",
+    "date": "2026-12-11T07:56:51.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "North Korea’s first nuclear-powered submarine in final construction stage, Seoul says",
+    "title": "Groups demand open bicam, urge Congress to reject questionable budget insertions",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T07:32:03.000Z",
+    "date": "2026-12-11T07:53:35.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Philippine inflation eases to 7.4% on rate hikes, oil retreat",
+    "title": "Love Knows No Season: World of Love unveils its December wedding installation at Newport Mall",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T06:08:23.000Z",
+    "date": "2026-12-11T07:45:13.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Scam calls surge to 3.4 million in PH in 2026 — Whoscall PH Scam Report",
+    "title": "Senate ratings dip anew in October, says WR Numero poll",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T04:00:34.000Z",
+    "date": "2026-12-11T07:39:35.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Tesla, SpaceX yet to agree on mega merger",
+    "title": "China institute accused of spy links funds research across US, Europe",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T01:48:49.000Z",
+    "date": "2026-12-11T07:18:30.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "LPA to bring heavy rains in over a dozen areas",
+    "title": "Fuji-Haya Electric triumphs at IIEE 2026, showcasing smart and future-ready power systems",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T01:48:01.000Z",
+    "date": "2026-12-11T07:00:39.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Polish defense chief warns NATO lacks air defense to handle Russian threats, letter shows",
+    "title": "‘Grand Theft Auto VI’ caps record-breaking run with top Game Awards win",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T01:46:35.000Z",
+    "date": "2026-12-11T06:55:49.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
+    "title": "Thai PM Anutin, 17 ministers win parliamentary confidence vote",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T01:45:29.000Z",
+    "date": "2026-12-11T06:48:07.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Trump says Nobel chair’s ouster shows Peace Prize ‘politically controlled’",
+    "title": "Meralco power rates to rise by nearly 4 centavos per kWh in December",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T01:44:23.000Z",
+    "date": "2026-12-11T06:27:17.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Philippine Vice President Duterte set to take the stand at impeachment trial",
+    "title": "Marco Polo Plaza Cebu welcomes the holidays as Federal Land marks landmark industry wins",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T01:43:24.000Z",
+    "date": "2026-12-11T06:15:13.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "JINS opens 10th Philippine store, marks bigger vision for nationwide expansion",
+    "title": "Vista Land on brink of default spotlights $2.4-billion debt",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-04T01:00:19.000Z",
+    "date": "2026-12-11T05:56:50.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Mall experience redefined at SM Nuvali",
+    "title": "BanKo extends system maintenance until Dec. 14",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-03T16:05:10.000Z",
+    "date": "2026-12-11T05:16:59.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Building on adaptability in a changing market",
+    "title": "From breakfast to dinner: Enjoy garden-side dining at SM Nuvali",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-03T16:04:42.000Z",
+    "date": "2026-12-11T05:00:08.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Ayala Group brings renewable energy to everyday Filipino life",
+    "title": "Indonesia’s parliament to appoint new vice president on Friday, official says",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-03T16:03:33.000Z",
+    "date": "2026-12-11T03:33:12.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "SM for MSMEs and DTI Strengthen Support for Start-up Businesses",
+    "title": "Northeast monsoon resurges amid Easterlies",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-03T16:03:24.000Z",
+    "date": "2026-12-11T03:06:03.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "NG debt rises to record P19.95T",
+    "title": "PNB Holdings builds momentum for next phase of growth",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-03T13:31:10.000Z",
+    "date": "2026-12-11T02:05:21.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "IMF sees Philippine growth at slowest in 17 years, excluding pandemic",
+    "title": "Anthropic CEO Dario Amodei named Time’s ‘Person of the Year’",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-03T13:23:27.000Z",
+    "date": "2026-12-11T01:54:22.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Philippines’ hot money net inflows hit $130M in October",
+    "title": "Israel’s Eisenkot ousts Netanyahu, takes power with fragile new government",
     "source": "BusinessWorld AI/Tech",
-    "date": "2026-12-03T13:22:39.000Z",
+    "date": "2026-12-11T01:01:42.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+    "source": "BusinessWorld AI/Tech",
+    "date": "2026-12-11T00:52:39.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Meghan Markle’s father pleads not guilty to child pornography charge",
+    "source": "BusinessWorld AI/Tech",
+    "date": "2026-12-11T00:51:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
@@ -340,6 +358,48 @@
     "source": "Inquirer Tech",
     "date": "2026-11-25T11:13:00.000Z",
     "reason_dropped": "hard_excluded_commerce"
+  },
+  {
+    "title": "COLORFUL introduces Epoch Air 14 SE AI Laptop weighing 888 grams",
+    "source": "Inquirer Tech",
+    "date": "2026-12-13T11:31:28.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Microsoft warns workers of 13th-month pay scams",
+    "source": "Inquirer Tech",
+    "date": "2026-12-09T19:24:43.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "The new anti-AI font is more of an annoyance than a solution",
+    "source": "Inquirer Tech",
+    "date": "2026-12-08T14:42:06.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Finally his turn: Yue’s first MPL Philippines title",
+    "source": "Inquirer Tech",
+    "date": "2026-12-08T11:34:30.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Post-quantum cryptography and theoretical apocalypses",
+    "source": "Inquirer Tech",
+    "date": "2026-12-07T22:55:40.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Free games to get for the Nintendo Switch this December",
+    "source": "Inquirer Tech",
+    "date": "2026-12-07T14:16:42.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Riot Games seeks to ease Wild Rift’s storage demands",
+    "source": "Inquirer Tech",
+    "date": "2026-12-07T09:53:08.000Z",
+    "reason_dropped": "low_relevance"
   },
   {
     "title": "Riemann hypothesis proven, claims Anthropic mathematician",
@@ -486,472 +546,592 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DepEd rolls out MacBook Neo to Antipolo teachers, boosts training",
-    "source": "Inquirer Tech",
-    "date": "2026-11-21T19:03:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "AI needs citizen representation",
-    "source": "Inquirer Tech",
-    "date": "2026-11-21T12:37:47.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "PLDT Home champions safer digital spaces for Filipino families, calls for shared responsibility in protecting children online",
-    "source": "Inquirer Tech",
-    "date": "2026-11-20T16:01:33.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "TV buyer’s guide for the holidays: OLED, micro RGB, QNED, LCD?!",
-    "source": "Inquirer Tech",
-    "date": "2026-11-18T23:58:41.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Grand Theft Auto: the evolution of a controversial franchise",
-    "source": "Inquirer Tech",
-    "date": "2026-11-18T19:45:15.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Cyberattack hits 178 websites, targets older Apple devices",
-    "source": "Inquirer Tech",
-    "date": "2026-11-18T19:00:39.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "America rejects what it seeks to export: The PAX Silica question",
-    "source": "Inquirer Tech",
-    "date": "2026-11-18T13:10:38.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Path of Exile 2’s Shadow turns every fight into an ambush",
-    "source": "Inquirer Tech",
-    "date": "2026-11-18T11:15:07.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Art collecting as philanthropy",
+    "title": "BFAR delivers P36M in boats, gear to Quezon fishing groups",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-06T02:05:00.000Z",
+    "date": "2026-12-13T10:37:27.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Points to ponder: When the bully is the boss",
+    "title": "Asean community finds common ground under PH leadership",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-06T02:00:00.000Z",
+    "date": "2026-12-13T02:04:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "As inflation cooled in November, BSP seen to turn less hawkish",
+    "title": "Robinsons Land sets blueprint for safer properties",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-05T02:18:00.000Z",
+    "date": "2026-12-13T02:03:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "OECD cuts PH ’26 growth forecast to 2.5%",
+    "title": "Rising to the challenge: Forged in fire, building a stronger Philippines",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-05T02:16:00.000Z",
+    "date": "2026-12-13T02:02:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DA tightens guard vs food safety violators",
+    "title": "Investing in the frontlines: Unilab Foundation, Iloilo province partner to elevate barangay health workers",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-05T02:14:00.000Z",
+    "date": "2026-12-12T10:44:20.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Ayala earmarks P5B more for ALI share purchases",
+    "title": "Diesel on track for new rollback Dec. 15",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-05T02:12:00.000Z",
+    "date": "2026-12-12T05:48:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Hotel101 starts work on 675-room Melbourne hotel",
+    "title": "PIDS: Poverty rate could hit 25.8% under higher threshold",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-05T02:10:00.000Z",
+    "date": "2026-12-12T05:44:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "GCash adds former SEC chief, Ayala CFO to board",
+    "title": "Meralco to hike rates in December, for 3rd straight month",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-05T02:08:00.000Z",
+    "date": "2026-12-12T05:40:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Philippine dollar bonds fail to price downside risks",
+    "title": "ADB invests $27M in Singapore-based Engtek",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-05T02:06:00.000Z",
+    "date": "2026-12-12T05:32:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Security Bank backs green energy with P400-B loans",
+    "title": "Peso dips to new record low vs US dollar",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-05T02:04:00.000Z",
+    "date": "2026-12-12T02:34:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PH retail sauce imports seen rising 3% yearly",
+    "title": "All set for PH shift to global bond pricing practice",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-05T02:02:00.000Z",
+    "date": "2026-12-12T02:30:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DEPDev readies infra report to spur 2027 recovery",
+    "title": "PH poised to stay as world’s top rice importer",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-05T02:00:00.000Z",
+    "date": "2026-12-12T02:28:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "7-Eleven hits 5,000-store milestone in Cebu",
+    "title": "Ramon Ang vies for Semirara, other coal mining concessions",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T17:09:24.000Z",
+    "date": "2026-12-12T02:26:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Economic woes drag PSEi below 5,600",
+    "title": "BlackRock seals P11.5-B Aboitiz InfraCapital buy-in deal",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T16:50:49.000Z",
+    "date": "2026-12-12T02:22:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BIR warns vs tax collection scammers",
+    "title": "BCDA groomed as driver of industrialization",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T13:51:09.000Z",
+    "date": "2026-12-12T02:20:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BOC surpasses November target with P9.951-B collection",
+    "title": "ACEN pumps P7B into Zambales energy projects",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T13:11:31.000Z",
+    "date": "2026-12-12T02:18:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Motorists face up to P3.50/L price hike next week",
+    "title": "SEC junks Piki Lopez complaint vs ABS-CBN, officers",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T11:01:19.000Z",
+    "date": "2026-12-12T02:14:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Razon-led power distributors record lowest rates in Panay, Negros",
+    "title": "Pag-Ibig multi-purpose loan releases hit record high of nearly P90B",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T10:31:25.000Z",
+    "date": "2026-12-12T02:10:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Philippine inflation eases to 7.4 pct. in Nov. as fuel prices drop",
+    "title": "Waiting for a Christmas padala? Here’s how families can prepare to receive remittances through Metrobank",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T10:20:51.000Z",
+    "date": "2026-12-11T21:07:18.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PH, US ink 5-year economic pact to spur investments",
+    "title": "PSEi slips below 5,600 as peso hits record low",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T05:30:00.000Z",
+    "date": "2026-12-11T16:56:08.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PH debt hits new high of P19.95 trillion",
+    "title": "Pag-IBIG MPL releases hit record P89.68B",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T02:30:00.000Z",
+    "date": "2026-12-11T16:30:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "IMF also cuts PH growth estimates as economy loses steam",
+    "title": "SMPC skips bidding for new coal contract, slams rules",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T02:28:00.000Z",
+    "date": "2026-12-11T15:37:31.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PH credit downgrade risk looms",
+    "title": "Group seeks probe into Meralco power auction",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T02:26:00.000Z",
+    "date": "2026-12-11T15:27:15.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Plushie maker Tanika investing $70 million in new factory",
+    "title": "BanKo app remains unavailable",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T02:24:00.000Z",
+    "date": "2026-12-11T14:52:54.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Bargain hunting drives ‘hot money’ return to PH",
+    "title": "Meralco bills rise again in December",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T02:22:00.000Z",
+    "date": "2026-12-11T14:18:38.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "REDC unit bags P1.9-B loan for hydropower plants",
+    "title": "The Medical City acquires South Imus Specialist Hospital, expands Cavite presence",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T02:20:00.000Z",
+    "date": "2026-12-11T12:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "MAP urges PhilHealth on timely payouts",
+    "title": "Peso hits new record low of 64.25:$1",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T02:18:00.000Z",
+    "date": "2026-12-11T10:57:12.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Ayala readies P7-B fundraise after Mitsubishi deal",
+    "title": "SEC dismisses Piki Lopez complaint vs ABS-CBN",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T02:16:00.000Z",
+    "date": "2026-12-11T10:39:17.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PetroEnergy unit gets ERC nod for Capiz battery grid link",
+    "title": "Diesel set for up to P3.50 rollback next week",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T02:14:00.000Z",
+    "date": "2026-12-11T10:13:39.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Why having more stores doesn’t always boost business",
+    "title": "Net FDI inflow eased to 3-mo low in September",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T02:12:00.000Z",
+    "date": "2026-12-11T02:30:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "PH mulls 85,000-MT sugar import to secure buffer stock",
+    "title": "DOF gets P 38.95-B Jica loans for health, antipoverty programs",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T02:08:00.000Z",
+    "date": "2026-12-11T02:28:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "The strategic difference between loyalty and inertia",
+    "title": "EU firms growing less bullish on PH",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T02:08:00.000Z",
+    "date": "2026-12-11T02:26:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Pantabangan Reservoir eyed as commercial fishery hub",
+    "title": "SM Group sees tough 2027 as inflation rises, peso weakens",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-04T02:06:00.000Z",
+    "date": "2026-12-11T02:24:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Groups push ‘buy local’ in infra projects",
+    "title": "Vista Land misses P3.17-B bond payment",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-03T20:07:01.000Z",
+    "date": "2026-12-11T02:22:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BOC revenues near P1T mark in end-November",
+    "title": "Consunjis ask CA to stop Semirara bidding",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-03T17:29:54.000Z",
+    "date": "2026-12-11T02:20:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Peso falls to weakest close in over a month as dollar rallies",
+    "title": "Angkas, Wildflour eye IPOs in second half of 2027",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-03T17:14:46.000Z",
+    "date": "2026-12-11T02:16:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Bargain hunting lifts PSEi by 1.87%",
+    "title": "Meralco subsidiary primed to win in power supply auction",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-03T17:05:18.000Z",
+    "date": "2026-12-11T02:14:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BSP says banknotes, coins enough to meet holiday demand",
+    "title": "Hotels are no longer just lodging places",
     "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-03T15:55:03.000Z",
+    "date": "2026-12-11T02:10:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Gov’t debt hits P19.95T in end-Oct",
-    "source": "Inquirer Business AI/Tech",
-    "date": "2026-12-03T15:41:36.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "The Filipino people as unwitting victims",
+    "title": "After Senate cuts DPWH projects, House makes case at budget bicam",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-05T16:00:00.000Z",
+    "date": "2026-12-13T04:15:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Ayala’s Paolo Borromeo joins iPeople board",
+    "title": "Pre-need industry nets P3.16 billion in 9 months",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-05T16:00:00.000Z",
+    "date": "2026-12-12T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "74% of Filipino professionals eye job switch in 2027",
+    "title": "Del Monte reports strong H1 profit",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-05T16:00:00.000Z",
+    "date": "2026-12-12T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "STI nets P514 million from July to September",
+    "title": "‘Capital market not doing enough for economy’",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-05T16:00:00.000Z",
+    "date": "2026-12-12T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "On success and succession",
+    "title": "Bethlehem knew hard times too",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-05T16:00:00.000Z",
+    "date": "2026-12-12T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Farmers want to expedite ASF payouts",
+    "title": "Pinoys’ love for Japanese culture, sweets fuels Tokyo Milk Cheese Factory’s Philippines success",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-05T16:00:00.000Z",
+    "date": "2026-12-12T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Laguna Aquatech rolls out P571- million infrastructure , service improvement program",
+    "title": "ACEN allots additional P7 billion for Zambales solar venture",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-05T16:00:00.000Z",
+    "date": "2026-12-12T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "First commercial-scale crayfish hatchery to be developed soon",
+    "title": "Sun Life dominates life insurance market",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-05T16:00:00.000Z",
+    "date": "2026-12-12T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "‘Half-cup rice serving can cut P24 billion waste’",
+    "title": "Knee-jerk solution",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-05T16:00:00.000Z",
+    "date": "2026-12-12T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "‘Government dollar bonds may underperform next year’",
+    "title": "Why the next leap is a treasury story",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-05T16:00:00.000Z",
+    "date": "2026-12-12T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Philippines, Oman seek stronger economic ties",
+    "title": "PEZA plans to spend P3 billion to develop 5 ecozones",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-05T16:00:00.000Z",
+    "date": "2026-12-12T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Dairy imports up 4% in 9 months",
+    "title": "Philippines firms deepen ASEAN trade ties",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-05T16:00:00.000Z",
+    "date": "2026-12-12T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Philippines eyes higher export targets",
+    "title": "BSP orders banks to adopt global bond pricing rules",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-05T16:00:00.000Z",
+    "date": "2026-12-12T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Maya launches mobile check deposit service",
+    "title": "DOF, JICA sign P40 billion loan deals",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-04T16:00:00.000Z",
+    "date": "2026-12-12T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "US eyes bigger share of Philippines sauces, condiments market",
+    "title": "Japan helps boost finfish, abalone production in Tawi-Tawi",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-04T16:00:00.000Z",
+    "date": "2026-12-12T09:39:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "The butter cookie tin can",
+    "title": "The good guys win",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-04T16:00:00.000Z",
+    "date": "2026-12-11T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Razon firms post lowest power rates in Panay and Negros",
+    "title": "Sanctity of contracts works both ways",
     "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-04T16:00:00.000Z",
+    "date": "2026-12-11T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "RLC reinforces safety standards across operations",
-    "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-04T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "PhilGuarantee loans hit P379 billion in 9 months",
-    "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-04T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Tubig Pilipinas gets SEC approval for P1.8 billion FOO",
-    "source": "Philippine Star Business AI/Tech",
-    "date": "2026-12-04T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "PCG reports second water cannon incident off Ilocos",
+    "title": "Namfrel vows to monitor any sign of another BSKE postponement",
     "source": "Malaya Business AI/Tech",
-    "date": "2026-12-05T12:01:08.000Z",
+    "date": "2026-12-12T08:40:55.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Chinese Coast Guard fires water cannon at PCG vessel off Ilocos Norte",
+    "title": "White Ribbon Movement urges impeachment court to ‘judge fairly, decide courageously’",
     "source": "Malaya Business AI/Tech",
-    "date": "2026-12-05T08:32:45.000Z",
+    "date": "2026-12-12T08:17:24.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "UN food agency seeks $2.99B to shield 80M from 2027 hunger shocks",
+    "title": "PH current account deficit widens to $21.1B in first 9 months",
     "source": "Malaya Business AI/Tech",
-    "date": "2026-12-05T07:13:00.000Z",
+    "date": "2026-12-12T07:22:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "LTFRB clears 313 extra buses for Christmas travel rush",
+    "title": "Diesel seen down P3.50 per liter, gasoline up slightly on Dec. 15",
     "source": "Malaya Business AI/Tech",
-    "date": "2026-12-05T07:00:00.000Z",
+    "date": "2026-12-12T07:15:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Pump prices seen climbing next week, snapping four-week rollback",
+    "title": "Semirara Mining skips coal contract bidding, cites unfair rules",
     "source": "Malaya Business AI/Tech",
-    "date": "2026-12-05T06:49:00.000Z",
+    "date": "2026-12-12T06:54:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "From minimum-wage earner to millionaire: hoops fan cashes in",
+    "title": "AS DEBT COST SURGE: Paris Club weighs regular talks with developing nations",
     "source": "Malaya Business AI/Tech",
-    "date": "2026-12-05T04:46:41.000Z",
+    "date": "2026-12-12T06:47:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "BEYOND THE CORTEZ NAME: JACOB’S JOURNEY TO HIS OWN BASKETBALL LEGACY",
+    "title": "Passenger vessel runs aground off Leyte town",
     "source": "Malaya Business AI/Tech",
-    "date": "2026-12-05T04:37:45.000Z",
+    "date": "2026-12-12T05:21:31.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Govt targets domestic bottlenecks in four-point recovery push",
+    "title": "OCTA survey: 46.3% of Filipinos favor Sara Duterte’s conviction",
     "source": "Malaya Business AI/Tech",
-    "date": "2026-12-05T02:06:00.000Z",
+    "date": "2026-12-12T03:16:05.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Senate ends impeachment proceedings against Sara Duterte",
+    "title": "AFP chief visits troops at two West Philippine Sea islands",
     "source": "Malaya Business AI/Tech",
-    "date": "2026-12-04T23:28:08.000Z",
+    "date": "2026-12-12T03:09:50.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Alston tells ICC he could not establish Duterte’s role in killings",
+    "title": "SC cites political question doctrine in rejecting impeachment petitions",
     "source": "Malaya Business AI/Tech",
-    "date": "2026-12-04T23:15:21.000Z",
+    "date": "2026-12-12T00:26:20.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Ecosystem Roundup: One front door, no new money: Singapore rewires its startup support",
+    "title": "Singapore’s learners are pairing agentic AI courses with critical thinking, Coursera data shows",
     "source": "e27 SEA Tech",
-    "date": "2026-12-01T08:25:40.000Z",
-    "reason_dropped": "hard_excluded_commerce"
+    "date": "2026-12-11T04:57:11.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Why Bitcoin’s 6% drop looks like a Wall Street problem, not a crypto problem",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-11T03:49:43.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Greeting cards, live captions and outreach lists: How I actually use AI in community building",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-11T01:00:33.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Japan shuts Cool Japan Fund after US$335M losses, and SEA startups inherit a forced seller",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-10T08:28:16.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Forget humanoids: RoboSpec says the real prize in physical AI is the brain",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-10T06:09:21.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "When AI tools come built in, what should China’s small businesses still pay for?",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-10T04:00:56.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Bitcoin needs to hold US$50,028 through CPI to turn a squeeze into a recovery",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-10T03:08:40.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Can Indonesia’s retail sales recovery last through 2026?",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-10T03:00:35.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Why every app is quietly becoming a social network",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-10T02:00:25.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "A Vietnamese outsourcer is hiring for AI skills its biggest clients won’t let it use",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-10T01:00:52.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "A US$60M runway couldn’t save Rest of World. What hope for SEA’s tech desks?",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-09T09:03:47.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "“My product had an accent”: 23 founders on the customer lessons investors missed",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-09T04:14:44.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "How industry experts can choose the right workflow for their first AI product",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-09T04:00:46.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Atome borrows US$170M as Malaysia’s BNPL rulebook tightens",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-09T03:07:23.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "A 20% haircut for Bitcoin and a 2% haircut for stablecoins. Who wins?",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-09T02:59:54.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Will the AI companies Amazonise the software and services industries?",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-09T02:00:52.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "AI made my PSLE score irrelevant. That should scare you",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-09T01:00:28.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Global equities retreat as AI stress and Fed expectations meet a fragile Bitcoin bounce",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-08T09:34:31.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "ASEAN’s AI boom meets its first speed bump as Maybank sees growth easing in 2027",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-08T06:01:58.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "If 2026 were a startup: 23 founders give the year their verdict, and their fine print",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-08T04:06:47.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "The best way to reduce AI slop is to build a better writing workflow",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-08T04:00:19.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Lock the fridge before you fear the quantum computer: a16z’s Neuberger on AI-era security",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-08T03:42:15.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Why the next wave of AI video starts with building the set?",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-08T03:00:22.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Responsible AI in the newsroom looks different from the operator’s seat",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-08T02:00:26.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "How vibe coding could help smaller contractors catch up on digital transformation",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-08T01:00:40.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Papaya raises US$3M to teach its restaurant POS to catch the till thief",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-07T08:19:30.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Bitcoin reclaims US$46,000 while volume drops 52.15%: A rally built on what?",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-07T07:34:11.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "From answers to actions: AI Hay raises fresh funds to build agentic AI for Vietnamese users",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-07T05:46:15.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "OECD tells Vietnam: open services to foreign capital if you want AI to stick",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-07T05:24:19.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Singapore’s building efficiency gap isn’t about technology, it’s about financing",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-07T04:00:54.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Learning AI and making money from AI are two different games",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-07T03:00:16.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "When your first big client starts running your startup",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-07T02:00:29.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "When a customer brings ChatGPT’s answer to your support desk",
+    "source": "e27 SEA Tech",
+    "date": "2026-12-07T01:00:59.000Z",
+    "reason_dropped": "low_relevance"
   },
   {
     "title": "No key was broken. So why did post-quantum warnings send Bitcoin down 10.71%?",
@@ -987,204 +1167,6 @@
     "title": "Malaysia’s 5.2 per cent growth forecast runs on servers it may not be allowed to ship",
     "source": "e27 SEA Tech",
     "date": "2026-12-03T09:22:17.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Huawei honours over 70,000 internal and partner employees as HarmonyOS crosses 100-million-device milestone",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-03T08:39:59.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Can crypto stabilise before the December 9 Fed meeting?",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-03T03:35:36.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "“Deeptech doesn’t die in the lab. It dies in the sales pipeline”, says Tribuana’s Ritesh Toshniwal",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-03T03:02:10.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Growth multiplies the margin you measure, not the margin you have",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-03T03:00:51.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Building consumer AI in a category built on belief",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-03T03:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Southeast Asia’s short-term rental rules just moved the paperwork onto hosts",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-03T02:00:35.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Southeast Asia’s delivery war moved into the feed, and every market fights it differently",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-03T01:00:11.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Graduated, sold or buried: The fate of 48 Southeast Asian startups that raised seed in 2023",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-02T05:45:50.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Why location context matters for the next generation of AI applications",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-02T04:00:04.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Warren Buffett died at 96. His fear and greed rule still fits crypto",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-02T03:27:27.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Retailers let 98 per cent of AI shopping agents in. That openness won’t last",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-02T03:15:36.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "What happens after a CEO is forced out",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-02T03:00:36.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Huang is back but has NVIDIA already peaked?",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-02T01:00:44.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Active Surfaces raises US$8M to stick solar on the roofs silicon can’t reach",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-01T17:59:26.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Malaysia dodges the worst of the US tariff net, but not Washington’s questions",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-01T10:04:02.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "The China+1 escape hatch is narrowing as the US tariff net sweeps across ASEAN",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-01T09:03:51.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Choosing a Future-Ready Transport Management System for Large Enterprises in Malaysia",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-01T06:15:26.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "From cap tables to courtrooms: The 50 Asian founders who defined 2026",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-01T05:33:28.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Does Bitcoin really need MSCI if Saylor keeps buying?",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-01T04:42:52.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "KICKS CREW raises US$15M to take its anti-fake playbook from sneakers to trading cards",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-01T04:29:20.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "The surprisingly simple guide to hiring engineers in 2027",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-01T02:00:39.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "From Starlink to sovereign AI: How startups became instruments of geopolitical power",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-01T01:00:57.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "If eFishery passed due diligence, what exactly were investors checking?",
-    "source": "e27 SEA Tech",
-    "date": "2026-12-01T01:00:05.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Singapore folds SGInnovate and ACE.SG into one startup body. Now comes the hard part",
-    "source": "e27 SEA Tech",
-    "date": "2026-11-30T11:03:37.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "What proves this relief bounce is real if volume and liquidations do not?",
-    "source": "e27 SEA Tech",
-    "date": "2026-11-30T08:19:11.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Seed rounds outside Singapore have fallen 88 per cent since 2022, and the recovery hasn’t reached them",
-    "source": "e27 SEA Tech",
-    "date": "2026-11-30T07:00:16.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Receipts for robots: Oracle’s bid to make Asia trust a thousand AI agents",
-    "source": "e27 SEA Tech",
-    "date": "2026-11-30T04:31:24.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Why Multiable Is the Best Transport Management System for Wholesale and Distribution in Singapore",
-    "source": "e27 SEA Tech",
-    "date": "2026-11-30T04:17:10.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Jeju Semiconductor buys into Hanoi’s chip ambitions with a US$19.5M bet on memory back-end",
-    "source": "e27 SEA Tech",
-    "date": "2026-11-30T03:51:40.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "AI can rank my campaigns. It cannot defend the budget",
-    "source": "e27 SEA Tech",
-    "date": "2026-11-30T03:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "The future is easier to see than tomorrow: A year-end reflection on geopolitics, AI and the need to think deeply",
-    "source": "e27 SEA Tech",
-    "date": "2026-11-30T02:00:11.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "What happened to the hours AI supposedly save",
-    "source": "e27 SEA Tech",
-    "date": "2026-11-30T01:00:09.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "How Hong Kong startups are winning trust at Changi, Fiumicino and the Sphere",
-    "source": "e27 SEA Tech",
-    "date": "2026-11-30T00:45:16.000Z",
     "reason_dropped": "low_relevance"
   },
   {
@@ -1248,6 +1230,78 @@
     "reason_dropped": "garbage_title"
   },
   {
+    "title": "Introducing GPT‑6.3 Astra",
+    "source": "OpenAI Blog",
+    "date": "2026-12-11T19:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "source": "OpenAI Blog",
+    "date": "2026-12-11T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Investing in San Francisco",
+    "source": "OpenAI Blog",
+    "date": "2026-12-10T15:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Honoring human rights defenders",
+    "source": "OpenAI Blog",
+    "date": "2026-12-10T14:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Additional privacy information for Australian users",
+    "source": "OpenAI Blog",
+    "date": "2026-12-10T12:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "source": "OpenAI Blog",
+    "date": "2026-12-10T08:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "source": "OpenAI Blog",
+    "date": "2026-12-09T18:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "source": "OpenAI Blog",
+    "date": "2026-12-09T16:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "How much water and electricity does AI use?",
+    "source": "OpenAI Blog",
+    "date": "2026-12-09T09:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "source": "OpenAI Blog",
+    "date": "2026-12-08T18:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "source": "OpenAI Blog",
+    "date": "2026-12-08T08:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "source": "OpenAI Blog",
+    "date": "2026-12-08T05:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "source": "OpenAI Blog",
     "date": "2026-12-05T09:00:00.000Z",
@@ -1308,13 +1362,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Momentic builds software tests that adapt as products change",
+    "title": "Bringing dots to more people in ChatGPT",
     "source": "OpenAI Blog",
     "date": "2026-12-02T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Bringing dots to more people in ChatGPT",
+    "title": "Momentic builds software tests that adapt as products change",
     "source": "OpenAI Blog",
     "date": "2026-12-02T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -1356,12 +1410,6 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "source": "OpenAI Blog",
-    "date": "2026-11-24T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "Clay helps sales teams win with Codex and ChatGPT",
     "source": "OpenAI Blog",
     "date": "2026-11-24T00:00:00.000Z",
@@ -1369,6 +1417,12 @@
   },
   {
     "title": "How Intentful uses dots to make more time for growth",
+    "source": "OpenAI Blog",
+    "date": "2026-11-24T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "How iFood scales coding agents across 15,000 repositories",
     "source": "OpenAI Blog",
     "date": "2026-11-24T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -1428,6 +1482,12 @@
     "reason_dropped": "low_relevance"
   },
   {
+    "title": "Deploying Daybreak Red",
+    "source": "OpenAI Blog",
+    "date": "2026-11-19T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
     "title": "Get started with Daybreak Blue",
     "source": "OpenAI Blog",
     "date": "2026-11-19T00:00:00.000Z",
@@ -1440,13 +1500,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Deploying Daybreak Red",
-    "source": "OpenAI Blog",
-    "date": "2026-11-19T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "The Silent Consensus",
+    "title": "The silent consensus",
     "source": "OpenAI Blog",
     "date": "2026-11-18T10:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -1464,13 +1518,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+    "title": "Advancing chip design with OpenAI models",
     "source": "OpenAI Blog",
     "date": "2026-11-18T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Advancing chip design with OpenAI models",
+    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
     "source": "OpenAI Blog",
     "date": "2026-11-18T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -1536,13 +1590,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Advancing computer-use agents for healthcare teams",
+    "title": "More ways to move care forward with ChatGPT for Healthcare",
     "source": "OpenAI Blog",
     "date": "2026-11-16T06:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "More ways to move care forward with ChatGPT for Healthcare",
+    "title": "Advancing computer-use agents for healthcare teams",
     "source": "OpenAI Blog",
     "date": "2026-11-16T06:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -1758,13 +1812,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Preparing our next security sprint to harden OpenAI",
+    "title": "Rewarding defenders with bigger bug bounties",
     "source": "OpenAI Blog",
     "date": "2026-11-02T18:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Rewarding defenders with bigger bug bounties",
+    "title": "Preparing our next security sprint to harden OpenAI",
     "source": "OpenAI Blog",
     "date": "2026-11-02T18:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -2214,13 +2268,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "How we will do better for Australia",
+    "title": "Towards safety cases for frontier AI training",
     "source": "OpenAI Blog",
     "date": "2026-09-28T19:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Towards safety cases for frontier AI training",
+    "title": "How we will do better for Australia",
     "source": "OpenAI Blog",
     "date": "2026-09-28T19:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -2232,13 +2286,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Are you a Codex Original?",
+    "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
     "source": "OpenAI Blog",
     "date": "2026-09-28T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
+    "title": "Are you a Codex Original?",
     "source": "OpenAI Blog",
     "date": "2026-09-28T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -2268,25 +2322,25 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI",
-    "source": "OpenAI Blog",
-    "date": "2026-09-23T12:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "Harvey turns legal context into stronger drafts with GPT-6 Astra",
     "source": "OpenAI Blog",
     "date": "2026-09-23T12:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Sam Altman’s remarks at the United Nations Security Council",
+    "title": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI",
     "source": "OpenAI Blog",
     "date": "2026-09-23T12:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
     "title": "How invideo improves color grading 3x with GPT‑6 Astra",
+    "source": "OpenAI Blog",
+    "date": "2026-09-23T12:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Sam Altman’s remarks at the United Nations Security Council",
     "source": "OpenAI Blog",
     "date": "2026-09-23T12:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -2328,13 +2382,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Advisory Group on Mathematics and Artificial Intelligence",
+    "title": "Higgsfield AI ships new video features in a day with GPT-6 Astra",
     "source": "OpenAI Blog",
     "date": "2026-09-21T12:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Higgsfield AI ships new video features in a day with GPT-6 Astra",
+    "title": "Advisory Group on Mathematics and Artificial Intelligence",
     "source": "OpenAI Blog",
     "date": "2026-09-21T12:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -2544,13 +2598,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Playco cut manual fixes 50% prototyping games with GPT-6 Astra",
+    "title": "Legora reviewed 41 documents in minutes with GPT-6 Astra",
     "source": "OpenAI Blog",
     "date": "2026-09-03T12:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Legora reviewed 41 documents in minutes with GPT-6 Astra",
+    "title": "Playco cut manual fixes 50% prototyping games with GPT-6 Astra",
     "source": "OpenAI Blog",
     "date": "2026-09-03T12:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -2610,13 +2664,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Bringing ChatGPT for Teachers to more U.S. school districts",
+    "title": "Learning never stops: How AI makes learning continuous",
     "source": "OpenAI Blog",
     "date": "2026-08-26T10:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Learning never stops: How AI makes learning continuous",
+    "title": "Bringing ChatGPT for Teachers to more U.S. school districts",
     "source": "OpenAI Blog",
     "date": "2026-08-26T10:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -2952,13 +3006,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Sales workflows with ChatGPT Work",
+    "title": "Data science workflows with ChatGPT Work",
     "source": "OpenAI Blog",
     "date": "2026-07-14T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Data science workflows with ChatGPT Work",
+    "title": "Sales workflows with ChatGPT Work",
     "source": "OpenAI Blog",
     "date": "2026-07-14T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -2982,13 +3036,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "GPT-5.6: Frontier intelligence that scales with your ambition",
+    "title": "ChatGPT is now a partner for your most ambitious work",
     "source": "OpenAI Blog",
     "date": "2026-07-09T10:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ChatGPT is now a partner for your most ambitious work",
+    "title": "GPT-5.6: Frontier intelligence that scales with your ambition",
     "source": "OpenAI Blog",
     "date": "2026-07-09T10:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -3138,13 +3192,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Supporting Europe’s work in ensuring a trustworthy AI ecosystem",
+    "title": "How an astrophysicist uses Codex to help simulate black holes",
     "source": "OpenAI Blog",
     "date": "2026-06-11T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "How an astrophysicist uses Codex to help simulate black holes",
+    "title": "Supporting Europe’s work in ensuring a trustworthy AI ecosystem",
     "source": "OpenAI Blog",
     "date": "2026-06-11T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -3408,13 +3462,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "How NVIDIA engineers and researchers build with Codex",
+    "title": "What Parameter Golf taught us about AI-assisted research",
     "source": "OpenAI Blog",
     "date": "2026-05-12T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "What Parameter Golf taught us about AI-assisted research",
+    "title": "How NVIDIA engineers and researchers build with Codex",
     "source": "OpenAI Blog",
     "date": "2026-05-12T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -3474,13 +3528,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing ChatGPT Futures: Class of 2026",
+    "title": "Singular Bank helps bankers move fast with ChatGPT and Codex",
     "source": "OpenAI Blog",
     "date": "2026-05-06T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Singular Bank helps bankers move fast with ChatGPT and Codex",
+    "title": "Introducing ChatGPT Futures: Class of 2026",
     "source": "OpenAI Blog",
     "date": "2026-05-06T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -3540,13 +3594,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Our commitment to community safety",
+    "title": "OpenAI models, Codex, and Managed Agents come to AWS",
     "source": "OpenAI Blog",
     "date": "2026-04-28T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "OpenAI models, Codex, and Managed Agents come to AWS",
+    "title": "Our commitment to community safety",
     "source": "OpenAI Blog",
     "date": "2026-04-28T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -3606,6 +3660,12 @@
     "reason_dropped": "low_relevance"
   },
   {
+    "title": "Workspace agents",
+    "source": "OpenAI Blog",
+    "date": "2026-04-22T10:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
     "title": "Speeding up agentic workflows with WebSockets in the Responses API",
     "source": "OpenAI Blog",
     "date": "2026-04-22T10:00:00.000Z",
@@ -3613,12 +3673,6 @@
   },
   {
     "title": "Introducing workspace agents in ChatGPT",
-    "source": "OpenAI Blog",
-    "date": "2026-04-22T10:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Workspace agents",
     "source": "OpenAI Blog",
     "date": "2026-04-22T10:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -3666,7 +3720,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Our response to the Axios developer tool compromise",
+    "title": "ChatGPT for marketing teams",
     "source": "OpenAI Blog",
     "date": "2026-04-10T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -3678,7 +3732,25 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Using skills",
+    "title": "Research with ChatGPT",
+    "source": "OpenAI Blog",
+    "date": "2026-04-10T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Learn ChatGPT workflows for sales teams",
+    "source": "OpenAI Blog",
+    "date": "2026-04-10T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Our response to the Axios developer tool compromise",
+    "source": "OpenAI Blog",
+    "date": "2026-04-10T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Healthcare",
     "source": "OpenAI Blog",
     "date": "2026-04-10T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -3696,18 +3768,6 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Using projects in ChatGPT",
-    "source": "OpenAI Blog",
-    "date": "2026-04-10T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Research with ChatGPT",
-    "source": "OpenAI Blog",
-    "date": "2026-04-10T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "ChatGPT for managers",
     "source": "OpenAI Blog",
     "date": "2026-04-10T00:00:00.000Z",
@@ -3715,24 +3775,6 @@
   },
   {
     "title": "Writing with ChatGPT",
-    "source": "OpenAI Blog",
-    "date": "2026-04-10T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Applications of AI at OpenAI",
-    "source": "OpenAI Blog",
-    "date": "2026-04-10T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Learn ChatGPT workflows for sales teams",
-    "source": "OpenAI Blog",
-    "date": "2026-04-10T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "ChatGPT for research",
     "source": "OpenAI Blog",
     "date": "2026-04-10T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -3750,7 +3792,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Healthcare",
+    "title": "Applications of AI at OpenAI",
+    "source": "OpenAI Blog",
+    "date": "2026-04-10T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Using projects in ChatGPT",
     "source": "OpenAI Blog",
     "date": "2026-04-10T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -3762,19 +3810,25 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ChatGPT for marketing teams",
+    "title": "Using skills",
     "source": "OpenAI Blog",
     "date": "2026-04-10T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Learn ChatGPT workflows for finance teams",
+    "title": "ChatGPT for research",
     "source": "OpenAI Blog",
     "date": "2026-04-10T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
     "title": "Brainstorming with ChatGPT",
+    "source": "OpenAI Blog",
+    "date": "2026-04-10T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Learn ChatGPT workflows for finance teams",
     "source": "OpenAI Blog",
     "date": "2026-04-10T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -3882,13 +3936,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing GPT-5.4 mini and nano",
+    "title": "OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first",
     "source": "OpenAI Blog",
     "date": "2026-03-17T10:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first",
+    "title": "Introducing GPT-5.4 mini and nano",
     "source": "OpenAI Blog",
     "date": "2026-03-17T10:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -3960,13 +4014,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing GPT-5.4",
+    "title": "Reasoning models struggle to control their chains of thought, and that’s good",
     "source": "OpenAI Blog",
     "date": "2026-03-05T10:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Reasoning models struggle to control their chains of thought, and that’s good",
+    "title": "Introducing GPT-5.4",
     "source": "OpenAI Blog",
     "date": "2026-03-05T10:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4008,13 +4062,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Understanding AI and learning outcomes",
+    "title": "How Axios uses AI to help deliver high-impact local journalism",
     "source": "OpenAI Blog",
     "date": "2026-03-04T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "How Axios uses AI to help deliver high-impact local journalism",
+    "title": "Understanding AI and learning outcomes",
     "source": "OpenAI Blog",
     "date": "2026-03-04T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4038,7 +4092,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Joint Statement from OpenAI and Microsoft",
+    "title": "Scaling AI for everyone",
     "source": "OpenAI Blog",
     "date": "2026-02-27T05:30:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4050,7 +4104,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Scaling AI for everyone",
+    "title": "Joint Statement from OpenAI and Microsoft",
     "source": "OpenAI Blog",
     "date": "2026-02-27T05:30:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4182,13 +4236,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing GPT-5.3-Codex",
+    "title": "GPT-5.3-Codex System Card",
     "source": "OpenAI Blog",
     "date": "2026-02-05T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "GPT-5.3-Codex System Card",
+    "title": "Introducing GPT-5.3-Codex",
     "source": "OpenAI Blog",
     "date": "2026-02-05T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4212,12 +4266,6 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Operation “Trolling Stone”: Russia-linked influence activity",
-    "source": "OpenAI Blog",
-    "date": "2026-02-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "“Cyber Special Operations”: China-linked influence planning",
     "source": "OpenAI Blog",
     "date": "2026-02-01T00:00:00.000Z",
@@ -4225,6 +4273,12 @@
   },
   {
     "title": "Operation “Fish Food”: Russia-origin content farm activity",
+    "source": "OpenAI Blog",
+    "date": "2026-02-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Operation “Trolling Stone”: Russia-linked influence activity",
     "source": "OpenAI Blog",
     "date": "2026-02-01T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4266,13 +4320,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "EMEA Youth & Wellbeing Grant",
+    "title": "The next chapter for AI in the EU",
     "source": "OpenAI Blog",
     "date": "2026-01-28T01:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "The next chapter for AI in the EU",
+    "title": "EMEA Youth & Wellbeing Grant",
     "source": "OpenAI Blog",
     "date": "2026-01-28T01:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4320,13 +4374,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Inside GPT-5 for Work: How Businesses Use GPT-5",
+    "title": "Inside Praktika's conversational approach to language learning",
     "source": "OpenAI Blog",
     "date": "2026-01-22T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Inside Praktika's conversational approach to language learning",
+    "title": "Inside GPT-5 for Work: How Businesses Use GPT-5",
     "source": "OpenAI Blog",
     "date": "2026-01-22T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4338,13 +4392,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "How countries can end the capability overhang",
+    "title": "Introducing Edu for Countries",
     "source": "OpenAI Blog",
     "date": "2026-01-21T01:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing Edu for Countries",
+    "title": "How countries can end the capability overhang",
     "source": "OpenAI Blog",
     "date": "2026-01-21T01:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4428,13 +4482,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "One in a million: celebrating the customers shaping AI’s future",
+    "title": "Continuously hardening ChatGPT Atlas against prompt injection",
     "source": "OpenAI Blog",
     "date": "2025-12-22T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Continuously hardening ChatGPT Atlas against prompt injection",
+    "title": "One in a million: celebrating the customers shaping AI’s future",
     "source": "OpenAI Blog",
     "date": "2025-12-22T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4446,6 +4500,12 @@
     "reason_dropped": "low_relevance"
   },
   {
+    "title": "AI literacy resources for teens and parents",
+    "source": "OpenAI Blog",
+    "date": "2025-12-18T11:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
     "title": "Deepening our collaboration with the U.S. Department of Energy",
     "source": "OpenAI Blog",
     "date": "2025-12-18T11:00:00.000Z",
@@ -4453,12 +4513,6 @@
   },
   {
     "title": "Updating our Model Spec with teen protections",
-    "source": "OpenAI Blog",
-    "date": "2025-12-18T11:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "AI literacy resources for teens and parents",
     "source": "OpenAI Blog",
     "date": "2025-12-18T11:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4518,7 +4572,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing GPT-5.2",
+    "title": "Ten years",
     "source": "OpenAI Blog",
     "date": "2025-12-11T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4530,13 +4584,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Ten years",
+    "title": "How Podium is arming 10,000+ SMBs with AI agents",
     "source": "OpenAI Blog",
     "date": "2025-12-11T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "How Podium is arming 10,000+ SMBs with AI agents",
+    "title": "Introducing GPT-5.2",
     "source": "OpenAI Blog",
     "date": "2025-12-11T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4578,13 +4632,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "How confessions can keep language models honest",
+    "title": "OpenAI to acquire Neptune",
     "source": "OpenAI Blog",
     "date": "2025-12-03T10:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "OpenAI to acquire Neptune",
+    "title": "How confessions can keep language models honest",
     "source": "OpenAI Blog",
     "date": "2025-12-03T10:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4632,13 +4686,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Using Codex across the software development lifecycle",
+    "title": "Early experiments in accelerating science with GPT-5",
     "source": "OpenAI Blog",
     "date": "2025-11-20T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Early experiments in accelerating science with GPT-5",
+    "title": "Using Codex across the software development lifecycle",
     "source": "OpenAI Blog",
     "date": "2025-11-20T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4656,13 +4710,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "A free version of ChatGPT built for teachers",
+    "title": "Building more with GPT-5.1-Codex-Max",
     "source": "OpenAI Blog",
     "date": "2025-11-19T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Building more with GPT-5.1-Codex-Max",
+    "title": "A free version of ChatGPT built for teachers",
     "source": "OpenAI Blog",
     "date": "2025-11-19T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4800,13 +4854,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "gpt-oss-safeguard technical report",
+    "title": "Introducing gpt-oss-safeguard",
     "source": "OpenAI Blog",
     "date": "2025-10-29T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing gpt-oss-safeguard",
+    "title": "gpt-oss-safeguard technical report",
     "source": "OpenAI Blog",
     "date": "2025-10-29T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4836,13 +4890,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Addendum to GPT-5 System Card: Sensitive conversations",
+    "title": "Strengthening ChatGPT’s responses in sensitive conversations",
     "source": "OpenAI Blog",
     "date": "2025-10-27T10:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Strengthening ChatGPT’s responses in sensitive conversations",
+    "title": "Addendum to GPT-5 System Card: Sensitive conversations",
     "source": "OpenAI Blog",
     "date": "2025-10-27T10:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4950,13 +5004,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Accelerating AI adoption in Europe",
+    "title": "Introducing AgentKit, new Evals, and RFT for agents",
     "source": "OpenAI Blog",
     "date": "2025-10-06T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing AgentKit, new Evals, and RFT for agents",
+    "title": "Accelerating AI adoption in Europe",
     "source": "OpenAI Blog",
     "date": "2025-10-06T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -4980,6 +5034,12 @@
     "reason_dropped": "low_relevance"
   },
   {
+    "title": "Operation “Stop News”: Recidivist influence activity",
+    "source": "OpenAI Blog",
+    "date": "2025-10-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
     "title": "PRC-linked abuse: Surveillance and influence activity",
     "source": "OpenAI Blog",
     "date": "2025-10-01T00:00:00.000Z",
@@ -4992,19 +5052,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Operation “Stop News”: Recidivist influence activity",
+    "title": "Cyber Operation: Russian-speaking malware tooling",
     "source": "OpenAI Blog",
     "date": "2025-10-01T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
     "title": "Cyber Operation: Phishing and scripting support",
-    "source": "OpenAI Blog",
-    "date": "2025-10-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Cyber Operation: Russian-speaking malware tooling",
     "source": "OpenAI Blog",
     "date": "2025-10-01T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5034,25 +5088,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Driving sales productivity and customer success at OpenAI",
-    "source": "OpenAI Blog",
-    "date": "2025-09-29T13:30:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "Empowering teams to unlock insights faster at OpenAI",
-    "source": "OpenAI Blog",
-    "date": "2025-09-29T13:30:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Building OpenAI with OpenAI",
-    "source": "OpenAI Blog",
-    "date": "2025-09-29T13:30:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Converting inbound leads into customers at OpenAI",
     "source": "OpenAI Blog",
     "date": "2025-09-29T13:30:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5064,13 +5100,31 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing parental controls",
+    "title": "Converting inbound leads into customers at OpenAI",
+    "source": "OpenAI Blog",
+    "date": "2025-09-29T13:30:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Building OpenAI with OpenAI",
+    "source": "OpenAI Blog",
+    "date": "2025-09-29T13:30:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Driving sales productivity and customer success at OpenAI",
+    "source": "OpenAI Blog",
+    "date": "2025-09-29T13:30:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Combating online child sexual exploitation & abuse",
     "source": "OpenAI Blog",
     "date": "2025-09-29T03:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Combating online child sexual exploitation & abuse",
+    "title": "Introducing parental controls",
     "source": "OpenAI Blog",
     "date": "2025-09-29T03:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5304,25 +5358,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "First look at GPT-5",
-    "source": "OpenAI Blog",
-    "date": "2025-08-07T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Introducing GPT-5",
-    "source": "OpenAI Blog",
-    "date": "2025-08-07T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "How Amgen uses GPT-5",
-    "source": "OpenAI Blog",
-    "date": "2025-08-07T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "How Cursor uses GPT-5",
+    "source": "OpenAI Blog",
+    "date": "2025-08-07T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "First look at GPT-5",
     "source": "OpenAI Blog",
     "date": "2025-08-07T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5335,6 +5377,18 @@
   },
   {
     "title": "From hard refusals to safe-completions: toward output-centric safety training",
+    "source": "OpenAI Blog",
+    "date": "2025-08-07T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "How Amgen uses GPT-5",
+    "source": "OpenAI Blog",
+    "date": "2025-08-07T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Introducing GPT-5",
     "source": "OpenAI Blog",
     "date": "2025-08-07T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5358,7 +5412,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "gpt-oss-120b & gpt-oss-20b Model Card",
+    "title": "Open Weights and AI for All",
     "source": "OpenAI Blog",
     "date": "2025-08-05T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5370,7 +5424,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Open Weights and AI for All",
+    "title": "gpt-oss-120b & gpt-oss-20b Model Card",
     "source": "OpenAI Blog",
     "date": "2025-08-05T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5448,19 +5502,19 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "ChatGPT agent System Card",
-    "source": "OpenAI Blog",
-    "date": "2025-07-17T10:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "Introducing ChatGPT agent",
     "source": "OpenAI Blog",
     "date": "2025-07-17T10:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Statement from the OpenAI Board of Directors on the Nonprofit Commission Report",
+    "title": "ChatGPT agent System Card",
+    "source": "OpenAI Blog",
+    "date": "2025-07-17T10:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "OpenAI nonprofit jam",
     "source": "OpenAI Blog",
     "date": "2025-07-17T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5472,7 +5526,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "OpenAI nonprofit jam",
+    "title": "Statement from the OpenAI Board of Directors on the Nonprofit Commission Report",
     "source": "OpenAI Blog",
     "date": "2025-07-17T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5550,31 +5604,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Operation “Uncle Spam”: US polarization influence activity",
-    "source": "OpenAI Blog",
-    "date": "2025-06-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Vixen and Keyhole Panda: China-linked cyber operations",
-    "source": "OpenAI Blog",
-    "date": "2025-06-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Operation “ScopeCreep”: Russian-speaking malware development",
-    "source": "OpenAI Blog",
-    "date": "2025-06-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Operation “VAGue Focus”: Social engineering and influence activity",
-    "source": "OpenAI Blog",
-    "date": "2025-06-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Deceptive Employment Scheme: IT worker activity",
+    "title": "STORM-2035: Recidivist influence activity",
     "source": "OpenAI Blog",
     "date": "2025-06-01T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5586,13 +5616,37 @@
     "reason_dropped": "low_relevance"
   },
   {
+    "title": "Operation “ScopeCreep”: Russian-speaking malware development",
+    "source": "OpenAI Blog",
+    "date": "2025-06-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Deceptive Employment Scheme: IT worker activity",
+    "source": "OpenAI Blog",
+    "date": "2025-06-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Operation “VAGue Focus”: Social engineering and influence activity",
+    "source": "OpenAI Blog",
+    "date": "2025-06-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
     "title": "Operation “High Five”: Philippines political comments",
     "source": "OpenAI Blog",
     "date": "2025-06-01T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "STORM-2035: Recidivist influence activity",
+    "title": "Operation “Sneer Review”: China-origin influence activity",
+    "source": "OpenAI Blog",
+    "date": "2025-06-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Vixen and Keyhole Panda: China-linked cyber operations",
     "source": "OpenAI Blog",
     "date": "2025-06-01T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5604,7 +5658,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Operation “Sneer Review”: China-origin influence activity",
+    "title": "Operation “Uncle Spam”: US polarization influence activity",
     "source": "OpenAI Blog",
     "date": "2025-06-01T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5664,25 +5718,25 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Connect internal knowledge from Google Drive",
-    "source": "OpenAI Blog",
-    "date": "2025-05-08T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Collaborate and write with GPT-4o",
-    "source": "OpenAI Blog",
-    "date": "2025-05-08T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "Automate complex workflows with OpenAI o3",
     "source": "OpenAI Blog",
     "date": "2025-05-08T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
+    "title": "Connect internal knowledge from Google Drive",
+    "source": "OpenAI Blog",
+    "date": "2025-05-08T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
     "title": "Create on-brand visuals with image generation",
+    "source": "OpenAI Blog",
+    "date": "2025-05-08T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Collaborate and write with GPT-4o",
     "source": "OpenAI Blog",
     "date": "2025-05-08T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5778,13 +5832,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "OpenAI o3 and o4-mini System Card",
+    "title": "Thinking with images",
     "source": "OpenAI Blog",
     "date": "2025-04-16T10:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Thinking with images",
+    "title": "OpenAI o3 and o4-mini System Card",
     "source": "OpenAI Blog",
     "date": "2025-04-16T10:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5808,12 +5862,6 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Creating a contextual workspace in ChatGPT",
-    "source": "OpenAI Blog",
-    "date": "2025-04-13T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "Market research with ChatGPT",
     "source": "OpenAI Blog",
     "date": "2025-04-13T00:00:00.000Z",
@@ -5821,6 +5869,12 @@
   },
   {
     "title": "Prototyping with canvas in ChatGPT",
+    "source": "OpenAI Blog",
+    "date": "2025-04-13T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Creating a contextual workspace in ChatGPT",
     "source": "OpenAI Blog",
     "date": "2025-04-13T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5838,7 +5892,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Vision and voice in ChatGPT",
+    "title": "Writing with canvas in ChatGPT",
     "source": "OpenAI Blog",
     "date": "2025-04-08T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -5850,25 +5904,25 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Writing with canvas in ChatGPT",
-    "source": "OpenAI Blog",
-    "date": "2025-04-08T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "Strategic planning with ChatGPT",
     "source": "OpenAI Blog",
     "date": "2025-04-08T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "OpenAI’s EU Economic Blueprint",
+    "title": "Vision and voice in ChatGPT",
+    "source": "OpenAI Blog",
+    "date": "2025-04-08T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Canva enables creativity with AI",
     "source": "OpenAI Blog",
     "date": "2025-04-07T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Canva enables creativity with AI",
+    "title": "OpenAI’s EU Economic Blueprint",
     "source": "OpenAI Blog",
     "date": "2025-04-07T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -6090,12 +6144,6 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Building a custom math tutor powered by ChatGPT",
-    "source": "OpenAI Blog",
-    "date": "2025-02-04T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "Catching halibut with ChatGPT",
     "source": "OpenAI Blog",
     "date": "2025-02-04T00:00:00.000Z",
@@ -6108,9 +6156,9 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing deep research",
+    "title": "Building a custom math tutor powered by ChatGPT",
     "source": "OpenAI Blog",
-    "date": "2025-02-02T16:00:00.000Z",
+    "date": "2025-02-04T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
@@ -6120,9 +6168,9 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Iranian influence nexus: Cross-platform activity",
+    "title": "Introducing deep research",
     "source": "OpenAI Blog",
-    "date": "2025-02-01T00:00:00.000Z",
+    "date": "2025-02-02T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
@@ -6138,19 +6186,25 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Deceptive Employment Scheme: AI-assisted hiring deception",
-    "source": "OpenAI Blog",
-    "date": "2025-02-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "Covert influence operation: Ghana election activity",
     "source": "OpenAI Blog",
     "date": "2025-02-01T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
+    "title": "Deceptive Employment Scheme: AI-assisted hiring deception",
+    "source": "OpenAI Blog",
+    "date": "2025-02-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
     "title": "Cyber threat actors: AI-assisted intrusion research",
+    "source": "OpenAI Blog",
+    "date": "2025-02-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Iranian influence nexus: Cross-platform activity",
     "source": "OpenAI Blog",
     "date": "2025-02-01T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -6180,13 +6234,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing Operator",
+    "title": "Computer-Using Agent",
     "source": "OpenAI Blog",
     "date": "2025-01-23T10:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Computer-Using Agent",
+    "title": "Introducing Operator",
     "source": "OpenAI Blog",
     "date": "2025-01-23T10:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -6204,13 +6258,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Stargate Infrastructure",
+    "title": "Announcing The Stargate Project",
     "source": "OpenAI Blog",
     "date": "2025-01-21T13:30:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Announcing The Stargate Project",
+    "title": "Stargate Infrastructure",
     "source": "OpenAI Blog",
     "date": "2025-01-21T13:30:00.000Z",
     "reason_dropped": "low_relevance"
@@ -6252,25 +6306,25 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Animator Lyndon Barrois creates new worlds with Sora",
-    "source": "OpenAI Blog",
-    "date": "2024-12-09T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Minne Atairu & Sora",
-    "source": "OpenAI Blog",
-    "date": "2024-12-09T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "Put AI to work for your product team",
     "source": "OpenAI Blog",
     "date": "2024-12-09T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
+    "title": "Animator Lyndon Barrois creates new worlds with Sora",
+    "source": "OpenAI Blog",
+    "date": "2024-12-09T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
     "title": "Sora System Card",
+    "source": "OpenAI Blog",
+    "date": "2024-12-09T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Minne Atairu & Sora",
     "source": "OpenAI Blog",
     "date": "2024-12-09T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -6438,49 +6492,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Operation “A2Z”: Multilingual influence activity",
-    "source": "OpenAI Blog",
-    "date": "2024-10-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Hoax: Fake Russian “troll” error message",
-    "source": "OpenAI Blog",
-    "date": "2024-10-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "CyberAv3ngers: Iran-linked cyber research activity",
-    "source": "OpenAI Blog",
-    "date": "2024-10-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "SweetSpecter: China-linked cyber activity",
-    "source": "OpenAI Blog",
-    "date": "2024-10-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Tort Report: Abusive reporting activity",
-    "source": "OpenAI Blog",
-    "date": "2024-10-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "STORM-0817: Iran-linked malware and scraping activity",
-    "source": "OpenAI Blog",
-    "date": "2024-10-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Rwandan election content: Political commenting network",
-    "source": "OpenAI Blog",
-    "date": "2024-10-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Bet Bot: Gambling spam network",
+    "title": "Operation “Stop News”: Russia-origin influence activity",
     "source": "OpenAI Blog",
     "date": "2024-10-01T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -6492,13 +6504,55 @@
     "reason_dropped": "low_relevance"
   },
   {
+    "title": "STORM-0817: Iran-linked malware and scraping activity",
+    "source": "OpenAI Blog",
+    "date": "2024-10-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Hoax: Fake Russian “troll” error message",
+    "source": "OpenAI Blog",
+    "date": "2024-10-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Bet Bot: Gambling spam network",
+    "source": "OpenAI Blog",
+    "date": "2024-10-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "SweetSpecter: China-linked cyber activity",
+    "source": "OpenAI Blog",
+    "date": "2024-10-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Rwandan election content: Political commenting network",
+    "source": "OpenAI Blog",
+    "date": "2024-10-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Tort Report: Abusive reporting activity",
+    "source": "OpenAI Blog",
+    "date": "2024-10-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "CyberAv3ngers: Iran-linked cyber research activity",
+    "source": "OpenAI Blog",
+    "date": "2024-10-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
     "title": "Corrupt Comment: Anti-corruption foundation criticism",
     "source": "OpenAI Blog",
     "date": "2024-10-01T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Operation “Stop News”: Russia-origin influence activity",
+    "title": "Operation “A2Z”: Multilingual influence activity",
     "source": "OpenAI Blog",
     "date": "2024-10-01T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -6564,7 +6618,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Economics and reasoning with OpenAI o1",
+    "title": "Answering quantum physics questions with OpenAI o1",
     "source": "OpenAI Blog",
     "date": "2024-09-12T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -6576,13 +6630,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Coding with OpenAI o1",
+    "title": "Economics and reasoning with OpenAI o1",
     "source": "OpenAI Blog",
     "date": "2024-09-12T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Answering quantum physics questions with OpenAI o1",
+    "title": "Coding with OpenAI o1",
     "source": "OpenAI Blog",
     "date": "2024-09-12T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -6720,12 +6774,6 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "A Holistic Approach to Undesired Content Detection in the Real World",
-    "source": "OpenAI Blog",
-    "date": "2024-06-20T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "Improved Techniques for Training Consistency Models",
     "source": "OpenAI Blog",
     "date": "2024-06-20T00:00:00.000Z",
@@ -6733,6 +6781,12 @@
   },
   {
     "title": "Consistency Models",
+    "source": "OpenAI Blog",
+    "date": "2024-06-20T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "A Holistic Approach to Undesired Content Detection in the Real World",
     "source": "OpenAI Blog",
     "date": "2024-06-20T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -6876,13 +6930,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing GPT-4o and more tools to ChatGPT free users",
+    "title": "Spring Update",
     "source": "OpenAI Blog",
     "date": "2024-05-13T10:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Spring Update",
+    "title": "Introducing GPT-4o and more tools to ChatGPT free users",
     "source": "OpenAI Blog",
     "date": "2024-05-13T10:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -6918,6 +6972,12 @@
     "reason_dropped": "low_relevance"
   },
   {
+    "title": "IUVM: Iran-linked influence content network",
+    "source": "OpenAI Blog",
+    "date": "2024-05-01T00:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
     "title": "Operation \"Zero Zeno\": Israel-linked influence activity",
     "source": "OpenAI Blog",
     "date": "2024-05-01T00:00:00.000Z",
@@ -6936,12 +6996,6 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "IUVM: Iran-linked influence content network",
-    "source": "OpenAI Blog",
-    "date": "2024-05-01T00:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "We’re bringing the Financial Times’ world-class journalism to ChatGPT",
     "source": "OpenAI Blog",
     "date": "2024-04-29T00:00:00.000Z",
@@ -6954,13 +7008,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing ChatGPT and Whisper APIs",
+    "title": "GPT-4 API general availability and deprecation of older models in the Completions API",
     "source": "OpenAI Blog",
     "date": "2024-04-24T00:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "GPT-4 API general availability and deprecation of older models in the Completions API",
+    "title": "Introducing ChatGPT and Whisper APIs",
     "source": "OpenAI Blog",
     "date": "2024-04-24T00:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -7068,13 +7122,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "OpenAI announces new members to board of directors",
+    "title": "Review completed & Altman, Brockman to continue to lead OpenAI",
     "source": "OpenAI Blog",
     "date": "2024-03-08T08:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Review completed & Altman, Brockman to continue to lead OpenAI",
+    "title": "OpenAI announces new members to board of directors",
     "source": "OpenAI Blog",
     "date": "2024-03-08T08:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -7140,13 +7194,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing ChatGPT Team",
+    "title": "Introducing the GPT Store",
     "source": "OpenAI Blog",
     "date": "2024-01-10T08:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Introducing the GPT Store",
+    "title": "Introducing ChatGPT Team",
     "source": "OpenAI Blog",
     "date": "2024-01-10T08:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -7170,13 +7224,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Practices for Governing Agentic AI Systems",
+    "title": "Superalignment Fast Grants",
     "source": "OpenAI Blog",
     "date": "2023-12-14T08:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Superalignment Fast Grants",
+    "title": "Practices for Governing Agentic AI Systems",
     "source": "OpenAI Blog",
     "date": "2023-12-14T08:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -7236,7 +7290,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Evolving online forms into dynamic data",
+    "title": "Building AI-powered apps for business",
     "source": "OpenAI Blog",
     "date": "2023-10-11T07:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -7248,7 +7302,7 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Building AI-powered apps for business",
+    "title": "Evolving online forms into dynamic data",
     "source": "OpenAI Blog",
     "date": "2023-10-11T07:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -7434,25 +7488,25 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Powering virtual education for the classroom",
-    "source": "OpenAI Blog",
-    "date": "2023-03-14T07:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
     "title": "Transforming visual accessibility",
     "source": "OpenAI Blog",
     "date": "2023-03-14T07:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Filling crucial language learning gaps",
+    "title": "Preserving languages for the future",
     "source": "OpenAI Blog",
     "date": "2023-03-14T07:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Preserving languages for the future",
+    "title": "Powering virtual education for the classroom",
+    "source": "OpenAI Blog",
+    "date": "2023-03-14T07:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Filling crucial language learning gaps",
     "source": "OpenAI Blog",
     "date": "2023-03-14T07:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -7836,13 +7890,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "CLIP: Connecting text and images",
+    "title": "DALL·E: Creating images from text",
     "source": "OpenAI Blog",
     "date": "2021-01-05T08:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "DALL·E: Creating images from text",
+    "title": "CLIP: Connecting text and images",
     "source": "OpenAI Blog",
     "date": "2021-01-05T08:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -7950,13 +8004,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Benchmarking safe exploration in deep reinforcement learning",
+    "title": "Safety Gym",
     "source": "OpenAI Blog",
     "date": "2019-11-21T08:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Safety Gym",
+    "title": "Benchmarking safe exploration in deep reinforcement learning",
     "source": "OpenAI Blog",
     "date": "2019-11-21T08:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -8304,13 +8358,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Report from the OpenAI hackathon",
+    "title": "Improving GANs using optimal transport",
     "source": "OpenAI Blog",
     "date": "2018-03-15T07:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Improving GANs using optimal transport",
+    "title": "Report from the OpenAI hackathon",
     "source": "OpenAI Blog",
     "date": "2018-03-15T07:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -8340,13 +8394,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Ingredients for robotics research",
+    "title": "Multi-Goal Reinforcement Learning: Challenging robotics environments and request for research",
     "source": "OpenAI Blog",
     "date": "2018-02-26T08:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Multi-Goal Reinforcement Learning: Challenging robotics environments and request for research",
+    "title": "Ingredients for robotics research",
     "source": "OpenAI Blog",
     "date": "2018-02-26T08:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -8358,13 +8412,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Preparing for malicious uses of AI",
+    "title": "OpenAI supporters",
     "source": "OpenAI Blog",
     "date": "2018-02-20T08:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "OpenAI supporters",
+    "title": "Preparing for malicious uses of AI",
     "source": "OpenAI Blog",
     "date": "2018-02-20T08:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -8442,13 +8496,13 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Competitive self-play",
+    "title": "Meta-learning for wrestling",
     "source": "OpenAI Blog",
     "date": "2017-10-11T07:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Meta-learning for wrestling",
+    "title": "Competitive self-play",
     "source": "OpenAI Blog",
     "date": "2017-10-11T07:00:00.000Z",
     "reason_dropped": "low_relevance"
@@ -8790,6 +8844,30 @@
     "reason_dropped": "low_relevance"
   },
   {
+    "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+    "source": "OpenAI Blog",
+    "date": "2026-11-10T08:00:00.000Z",
+    "reason_dropped": "dropped_time_mode"
+  },
+  {
+    "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+    "source": "OpenAI Blog",
+    "date": "2026-11-10T00:00:00.000Z",
+    "reason_dropped": "dropped_time_mode"
+  },
+  {
+    "title": "ChatGPT Enterprise now available in AWS Marketplace",
+    "source": "OpenAI Blog",
+    "date": "2026-11-09T19:00:00.000Z",
+    "reason_dropped": "dropped_time_mode"
+  },
+  {
+    "title": "Kuken Industries searches 70 years of drawings in minutes",
+    "source": "OpenAI Blog",
+    "date": "2026-11-09T08:00:00.000Z",
+    "reason_dropped": "dropped_time_mode"
+  },
+  {
     "title": "Australian universities are creating AI-native graduates",
     "source": "OpenAI Blog",
     "date": "2026-11-05T17:00:00.000Z",
@@ -8958,13 +9036,13 @@
     "reason_dropped": "dropped_time_mode"
   },
   {
-    "title": "Testing ads in ChatGPT",
+    "title": "Daybreak models are now available on AWS",
     "source": "OpenAI Blog",
     "date": "2026-08-11T10:00:00.000Z",
     "reason_dropped": "dropped_time_mode"
   },
   {
-    "title": "Daybreak models are now available on AWS",
+    "title": "Testing ads in ChatGPT",
     "source": "OpenAI Blog",
     "date": "2026-08-11T10:00:00.000Z",
     "reason_dropped": "dropped_time_mode"
@@ -9432,6 +9510,12 @@
     "reason_dropped": "dropped_time_mode"
   },
   {
+    "title": "Bringing powerful AI to millions across Europe with Deutsche Telekom",
+    "source": "OpenAI Blog",
+    "date": "2025-12-09T00:00:00.000Z",
+    "reason_dropped": "dropped_time_mode"
+  },
+  {
     "title": "Commonwealth Bank of Australia builds AI fluency at scale",
     "source": "OpenAI Blog",
     "date": "2025-12-09T00:00:00.000Z",
@@ -9439,12 +9523,6 @@
   },
   {
     "title": "OpenAI appoints Denise Dresser as Chief Revenue Officer",
-    "source": "OpenAI Blog",
-    "date": "2025-12-09T00:00:00.000Z",
-    "reason_dropped": "dropped_time_mode"
-  },
-  {
-    "title": "Bringing powerful AI to millions across Europe with Deutsche Telekom",
     "source": "OpenAI Blog",
     "date": "2025-12-09T00:00:00.000Z",
     "reason_dropped": "dropped_time_mode"
@@ -9462,13 +9540,13 @@
     "reason_dropped": "dropped_time_mode"
   },
   {
-    "title": "Accenture and OpenAI accelerate enterprise AI success",
+    "title": "OpenAI takes an ownership stake in Thrive Holdings to accelerate enterprise AI adoption",
     "source": "OpenAI Blog",
     "date": "2025-12-01T05:00:00.000Z",
     "reason_dropped": "dropped_time_mode"
   },
   {
-    "title": "OpenAI takes an ownership stake in Thrive Holdings to accelerate enterprise AI adoption",
+    "title": "Accenture and OpenAI accelerate enterprise AI success",
     "source": "OpenAI Blog",
     "date": "2025-12-01T05:00:00.000Z",
     "reason_dropped": "dropped_time_mode"
@@ -9498,13 +9576,13 @@
     "reason_dropped": "dropped_time_mode"
   },
   {
-    "title": "How Scania accelerates work with AI across its global workforce",
+    "title": "GPT-5.1-Codex-Max System Card",
     "source": "OpenAI Blog",
     "date": "2025-11-19T00:00:00.000Z",
     "reason_dropped": "dropped_time_mode"
   },
   {
-    "title": "GPT-5.1-Codex-Max System Card",
+    "title": "How Scania accelerates work with AI across its global workforce",
     "source": "OpenAI Blog",
     "date": "2025-11-19T00:00:00.000Z",
     "reason_dropped": "dropped_time_mode"
@@ -9822,6 +9900,60 @@
     "reason_dropped": "dropped_time_mode"
   },
   {
+    "title": "New updates to SynthID Detector",
+    "source": "Google AI Blog",
+    "date": "2026-12-10T17:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "source": "Google AI Blog",
+    "date": "2026-12-10T17:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "source": "Google AI Blog",
+    "date": "2026-12-10T17:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "source": "Google AI Blog",
+    "date": "2026-12-10T16:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "source": "Google AI Blog",
+    "date": "2026-12-09T22:30:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "source": "Google AI Blog",
+    "date": "2026-12-09T17:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "source": "Google AI Blog",
+    "date": "2026-12-08T17:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "source": "Google AI Blog",
+    "date": "2026-12-08T17:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "source": "Google AI Blog",
+    "date": "2026-12-07T18:00:00.000Z",
+    "reason_dropped": "low_relevance"
+  },
+  {
     "title": "Introducing mid-conversation instructions in the Gemini API",
     "source": "Google AI Blog",
     "date": "2026-12-03T18:00:00.000Z",
@@ -9882,51 +10014,9 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "New Ask Maps features to help with holiday travel and prep",
-    "source": "Google AI Blog",
-    "date": "2026-11-16T14:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-    "source": "Google AI Blog",
-    "date": "2026-11-12T18:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-    "source": "Google AI Blog",
-    "date": "2026-11-11T18:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-    "source": "Google AI Blog",
-    "date": "2026-11-11T16:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Experience the art and legacy of Dr. Esther Mahlangu",
-    "source": "Google AI Blog",
-    "date": "2026-11-11T09:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Gemini Intelligence: New features, on more devices",
-    "source": "Google AI Blog",
-    "date": "2026-11-10T19:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-    "source": "Google AI Blog",
-    "date": "2026-11-10T14:00:00.000Z",
-    "reason_dropped": "low_relevance"
-  },
-  {
-    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-    "source": "Google AI Blog",
-    "date": "2026-11-05T17:00:00.000Z",
+    "title": "AI safety can’t wait—We need bold action now to protect the public",
+    "source": "Microsoft Blog AI",
+    "date": "2026-12-08T12:00:02.000Z",
     "reason_dropped": "low_relevance"
   },
   {
@@ -9984,111 +10074,111 @@
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Microsoft 365 and LinkedIn leadership update",
-    "source": "Microsoft Blog AI",
-    "date": "2026-10-01T15:03:27.000Z",
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "source": "TechCrunch AI",
+    "date": "2026-12-12T20:50:56.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
     "source": "TechCrunch AI",
-    "date": "2026-12-05T20:22:40.000Z",
+    "date": "2026-12-12T18:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "title": "OpenAI reportedly sees major revenue slowdown",
     "source": "TechCrunch AI",
-    "date": "2026-12-05T18:51:03.000Z",
+    "date": "2026-12-12T17:27:55.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Jensen Huang does not recall",
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
     "source": "TechCrunch AI",
-    "date": "2026-12-05T16:45:11.000Z",
+    "date": "2026-12-12T00:11:21.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
     "source": "TechCrunch AI",
-    "date": "2026-12-05T01:29:08.000Z",
+    "date": "2026-12-11T16:10:27.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
     "source": "TechCrunch AI",
-    "date": "2026-12-05T00:14:47.000Z",
+    "date": "2026-12-11T16:05:06.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "title": "Jensen Huang had another bad day in Congress",
     "source": "TechCrunch AI",
-    "date": "2026-12-04T22:07:35.000Z",
+    "date": "2026-12-11T15:59:27.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
     "source": "TechCrunch AI",
-    "date": "2026-12-04T21:02:42.000Z",
+    "date": "2026-12-11T07:41:20.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
     "source": "TechCrunch AI",
-    "date": "2026-12-04T18:52:15.000Z",
+    "date": "2026-12-11T00:55:42.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
     "source": "TechCrunch AI",
-    "date": "2026-12-04T00:35:52.000Z",
+    "date": "2026-12-10T21:20:03.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "title": "Google engineer resigns over ‘reckless pace of AI development’",
     "source": "TechCrunch AI",
-    "date": "2026-12-04T00:14:12.000Z",
+    "date": "2026-12-10T21:14:59.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
     "source": "TechCrunch AI",
-    "date": "2026-12-03T22:22:38.000Z",
+    "date": "2026-12-10T18:49:39.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
     "source": "TechCrunch AI",
-    "date": "2026-12-03T19:52:11.000Z",
+    "date": "2026-12-10T16:39:55.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
     "source": "TechCrunch AI",
-    "date": "2026-12-03T17:36:34.000Z",
+    "date": "2026-12-10T16:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
     "source": "TechCrunch AI",
-    "date": "2026-12-03T16:27:49.000Z",
+    "date": "2026-12-10T15:20:13.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
     "source": "TechCrunch AI",
-    "date": "2026-12-03T15:48:02.000Z",
+    "date": "2026-12-10T13:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Dew’s new web browser is an Arc alternative with AI agents",
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
     "source": "TechCrunch AI",
-    "date": "2026-12-03T15:17:42.000Z",
+    "date": "2026-12-10T02:00:00.000Z",
     "reason_dropped": "low_relevance"
   },
   {
-    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
     "source": "TechCrunch AI",
-    "date": "2026-12-03T14:20:33.000Z",
+    "date": "2026-12-10T00:38:14.000Z",
     "reason_dropped": "low_relevance"
   }
 ]

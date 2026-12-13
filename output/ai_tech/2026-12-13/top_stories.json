@@ -1,0 +1,432 @@
+{
+  "top_stories": [
+    {
+      "title": "Huawei Cloud deepens ecosystem collaboration in Asia Pacific to build an open agentic cloud",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-11T08:00:22.000Z",
+      "summary": "Huawei Cloud INSPIRE APAC 2026 concluded on December 10, 2026, in Singapore. At the event, Huawei Cloud launched a suite of enterprise-grade agent platforms and products for the APAC market, and teamed up with regional customers and partners to kick off the Huawei Cloud AgentArts Co-Innovation Program and the Huawei...",
+      "tags": [
+        "ai_automation",
+        "enterprise_tech",
+        "startups_vc"
+      ],
+      "priority_score": 16.1,
+      "priority_reasons": [
+        "reported_material_development",
+        "infrastructure_move",
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "broad_ecosystem_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This belongs in the top group because its effects reach across multiple parts of the technology ecosystem, such as businesses, governments, infrastructure operators, consumers, or regulators."
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "source": "TechCrunch AI",
+      "date": "2026-12-11T20:57:05.000Z",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "tags": [
+        "tech_infrastructure"
+      ],
+      "priority_score": 15.8,
+      "priority_reasons": [
+        "reported_or_regulatory_development",
+        "infrastructure_move",
+        "policy_shift",
+        "material_technology_effect",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This belongs in the top group because it is a reported or official development with consequences beyond vendor positioning."
+    },
+    {
+      "title": "Managing frontier AI risk: From training to deployment",
+      "source": "OpenAI Blog",
+      "date": "2026-11-18T06:00:00.000Z",
+      "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
+      "tags": [
+        "ai_automation",
+        "tech_infrastructure"
+      ],
+      "priority_score": 14.7,
+      "priority_reasons": [
+        "vendor_announcement_supporting_signal",
+        "model_or_platform_change",
+        "infrastructure_move",
+        "material_technology_effect",
+        "safety_or_governance",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because infrastructure changes shape what the ecosystem can build next. It affects cost, capability, or speed at platform scale."
+    },
+    {
+      "title": "Astra for Law leads in legal intelligence",
+      "source": "OpenAI Blog",
+      "date": "2026-11-17T00:00:00.000Z",
+      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+      "tags": [
+        "enterprise_tech",
+        "digital_policy"
+      ],
+      "priority_score": 14.7,
+      "priority_reasons": [
+        "vendor_announcement_supporting_signal",
+        "policy_shift",
+        "material_technology_effect",
+        "safety_or_governance",
+        "enterprise_scale_signal",
+        "broad_ecosystem_impact",
+        "editorial_source_confirmation",
+        "vendor_announcement_demoted"
+      ],
+      "why_it_matters": "This belongs in the top group because its effects reach across multiple parts of the technology ecosystem, such as businesses, governments, infrastructure operators, consumers, or regulators."
+    },
+    {
+      "title": "Why AI rollouts stall before they scale: The 3Cs leaders often overlook",
+      "source": "Inquirer Business AI/Tech",
+      "date": "2026-12-11T02:12:00.000Z",
+      "summary": "MANILA, Philippines — Artificial intelligence (AI) can make a company faster without making it better. When an organization has flawed assumptions, disconnected departments or people who are unwilling to challenge decisions, automation simply scales the problem. Two popular narratives dominate today’s AI conversatio...",
+      "tags": [
+        "ai_automation",
+        "enterprise_tech"
+      ],
+      "priority_score": 14.6,
+      "priority_reasons": [
+        "reported_or_regulatory_development",
+        "policy_shift",
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This belongs in the top group because it is a reported or official development with consequences beyond vendor positioning."
+    },
+    {
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "source": "TechCrunch AI",
+      "date": "2026-12-10T14:58:02.000Z",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "tags": [
+        "tech_infrastructure"
+      ],
+      "priority_score": 14.6,
+      "priority_reasons": [
+        "reported_material_development",
+        "infrastructure_move",
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because it is a concrete development in infrastructure, deployment, market behavior, or investment rather than vendor commentary."
+    },
+    {
+      "title": "NTC tests mobile speeds as SM upgrades mall connectivity",
+      "source": "Philippine Star Business AI/Tech",
+      "date": "2026-12-12T16:00:00.000Z",
+      "summary": "The National Telecommunications Commission conducted mobile broadband speed testing at the newly unveiled SM Nuvali mall in Sta. Rosa, Laguna, in coordination with officials of SM Prime Holdings Inc. and viewed the latest network infrastructure installations that SM Supermalls pioneered in the first of five malls an...",
+      "tags": [
+        "tech_infrastructure",
+        "telecom_connectivity"
+      ],
+      "priority_score": 13.8,
+      "priority_reasons": [
+        "reported_material_development",
+        "infrastructure_move",
+        "material_technology_effect",
+        "connectivity_expansion_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because it is a concrete development in infrastructure, deployment, market behavior, or investment rather than vendor commentary."
+    },
+    {
+      "title": "PH telco: 5G mobile data usage breaches 5,029 petabytes",
+      "source": "Inquirer Tech",
+      "date": "2026-11-28T19:21:50.000Z",
+      "summary": "A breach of over 5,000 petabytes is roughly equivalent to 5 million terabytes of data. This is how much 5G mobile data is being used as of the first nine months of 2026. Smart advances AI-powered mobile experiences with 5G Mobile services provider Smart Communications, Inc. (Smart), the wireless arm of PLDT Inc., is...",
+      "tags": [
+        "tech_infrastructure",
+        "telecom_connectivity"
+      ],
+      "priority_score": 12.2,
+      "priority_reasons": [
+        "reported_material_development",
+        "infrastructure_move",
+        "material_technology_effect",
+        "connectivity_expansion_signal",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because it is a concrete development in infrastructure, deployment, market behavior, or investment rather than vendor commentary."
+    }
+  ],
+  "secondary_signals": [
+    {
+      "title": "5G coverage expanded in CAMANAVA for TNT",
+      "source": "Inquirer Tech",
+      "date": "2026-11-26T09:01:23.000Z",
+      "summary": "TNT is bringing its 5G experience closer to more communities, now covering Caloocan, Malabon, Navotas, and Valenzuela, collectively known as CAMANAVA. It is also expanding its 5G coverage across the country. With significantly faster, more responsive connectivity, students can access online learning resources, rider...",
+      "tags": [
+        "tech_infrastructure",
+        "telecom_connectivity"
+      ],
+      "priority_score": 12.2,
+      "priority_reasons": [
+        "reported_material_development",
+        "infrastructure_move",
+        "material_technology_effect",
+        "connectivity_expansion_signal",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
+    },
+    {
+      "title": "Globe taps P5-B loan from Bank of China",
+      "source": "Inquirer Business AI/Tech",
+      "date": "2026-12-11T01:48:00.000Z",
+      "summary": "MANILA, Philippines — Ayala-backed Globe Telecom Inc. has obtained a 13-billion-yen (about P5 billion) term loan facility from the Bank of China to help bankroll its capital spending program, which is expected to fall below $1 billion this year. The bulk of Globe’s capital expenditures through the first three quarte...",
+      "tags": [
+        "telecom_connectivity"
+      ],
+      "priority_score": 11.6,
+      "priority_reasons": [
+        "reported_material_development",
+        "policy_shift",
+        "connectivity_expansion_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
+    },
+    {
+      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+      "source": "OpenAI Blog",
+      "date": "2026-11-18T08:00:00.000Z",
+      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 10.7,
+      "priority_reasons": [
+        "vendor_announcement_supporting_signal",
+        "systemic_importance",
+        "enterprise_scale_signal",
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it points to material technology impact beyond a single announcement."
+    },
+    {
+      "title": "Sea is building the data centre its CEO said it didn’t need",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-11T08:52:00.000Z",
+      "summary": "A month ago, Forrest Li told investors that Sea would not pour money into concrete. On the group’s third-quarter earnings call, he said Sea Cloud would lean on partners and customer prepayments to fund its computing gear, and would build dedicated capacity only when customers made firm commitments. On Thursday, Sea...",
+      "tags": [
+        "general_ai_tech"
+      ],
+      "priority_score": 10.6,
+      "priority_reasons": [
+        "reported_or_regulatory_development",
+        "infrastructure_move",
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful as a reported or official development rather than vendor-authored positioning."
+    },
+    {
+      "title": "Plastering House Bill 11014 against real world AI workflows",
+      "source": "Inquirer Tech",
+      "date": "2026-11-24T21:18:10.000Z",
+      "summary": "For most of the last two years, we’ve treated AI as something we talk to. There is a dialogue of sorts happening – if you would like to call “talking to an AI” a dialogue. It’s a back and forth of asking questions and it spits out answers. What happens when you try to apply House",
+      "tags": [
+        "general_ai_tech"
+      ],
+      "priority_score": 10.2,
+      "priority_reasons": [
+        "reported_material_development",
+        "policy_shift",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
+    },
+    {
+      "title": "AI Mode now writes your customer’s shortlist. Here is the part you control",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-11T02:00:20.000Z",
+      "summary": "Google’s conversational search is live in Singapore and Hong Kong. It brings the shortlist habit of ChatGPT and Perplexity into the search box most customers already use, and a business owner controls less of it than the SEO trade likes to say, but far more than nothing. For as long as most of us have […] The post A...",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 10.1,
+      "priority_reasons": [
+        "reported_material_development",
+        "model_or_platform_change",
+        "enterprise_scale_signal",
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
+    },
+    {
+      "title": "From Cantonese to the rest of Asia: Votee AI takes its language playbook to Southeast Asia",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-10T07:58:41.000Z",
+      "summary": "Hong Kong-based enterprise AI firm Votee AI has signed a memorandum of understanding (MoU) with AI Singapore (AISG) to explore building large language models (LLMs) for Southeast Asian languages. The deal pairs a startup best known for its Cantonese AI work with the state-backed programme behind SEA-LION, the region...",
+      "tags": [
+        "enterprise_tech",
+        "startups_vc"
+      ],
+      "priority_score": 9.1,
+      "priority_reasons": [
+        "reported_material_development",
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
+    },
+    {
+      "title": "Enterprises trust AI to assist. Only one in 10 lets it act alone",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-10T04:55:37.000Z",
+      "summary": "There is a polite fiction in most boardroom talk about AI agents: that autonomy is just around the corner. A new global study from Tata Consultancy Services (TCS) suggests that corner is a lot further away than the keynote slides imply. The study, TCS Enterprise AI Study: Intelligence that is Real, polled 1,333 seni...",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 9.1,
+      "priority_reasons": [
+        "reported_material_development",
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "source": "OpenAI Blog",
+      "date": "2026-12-04T16:00:00.000Z",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 8.7,
+      "priority_reasons": [
+        "vendor_announcement_supporting_signal",
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "broad_ecosystem_impact",
+        "editorial_source_confirmation",
+        "minor_or_routine"
+      ],
+      "note": "Useful because it has broad practical impact across the technology ecosystem."
+    },
+    {
+      "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+      "source": "BusinessWorld AI/Tech",
+      "date": "2026-12-11T03:28:15.000Z",
+      "summary": "SYDNEY — Prime Minister Anthony Albanese said on Friday he will meet leaders of major AI firms to…",
+      "tags": [
+        "cybersecurity"
+      ],
+      "priority_score": 8.6,
+      "priority_reasons": [
+        "reported_or_regulatory_development",
+        "cybersecurity_or_resilience_signal",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful as a reported or official development rather than vendor-authored positioning."
+    },
+    {
+      "title": "The AI race will hit a power wall before it hits a chip wall, says DigitalBridge’s Ganzi",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-10T04:26:14.000Z",
+      "summary": "For two years, the AI arms race has been scored in chips and parameters. Ask the people paying for the data centres underneath it what will run out first, and they name neither. They name electricity. “We will run out of power. That is absolutely true,” said Marc Ganzi, CEO of DigitalBridge, at GITEX GLOBAL […] The...",
+      "tags": [
+        "tech_infrastructure"
+      ],
+      "priority_score": 8.6,
+      "priority_reasons": [
+        "reported_or_regulatory_development",
+        "infrastructure_move",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful as a reported or official development rather than vendor-authored positioning."
+    },
+    {
+      "title": "Winning Singapore in 2027 doesn’t mean you’ve won Southeast Asia",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-09T03:00:56.000Z",
+      "summary": "Singapore is one of the best places to build a startup with regional ambitions. Access to capital, sophisticated customers, international talent and a business-friendly environment make it an ideal launchpad. But success in Singapore can also create a dangerous sense of confidence about what comes next. You’ve raise...",
+      "tags": [
+        "enterprise_tech",
+        "startups_vc"
+      ],
+      "priority_score": 8.4,
+      "priority_reasons": [
+        "reported_material_development",
+        "enterprise_scale_signal",
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
+    },
+    {
+      "title": "BSP, economists highlight AI in Baguio dialogue",
+      "source": "Philippine Star Business AI/Tech",
+      "date": "2026-12-12T16:00:00.000Z",
+      "summary": "The Bangko Sentral ng Pilipinas and the Philippine Economic Society brought together students, educators, researchers, policymakers, and industry representatives for a Knowledge Sharing Event (KSE) on artificial intelligence in Baguio City.",
+      "tags": [
+        "general_ai_tech"
+      ],
+      "priority_score": 7.3,
+      "priority_reasons": [
+        "policy_shift",
+        "material_technology_effect",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Worth watching for downstream regulatory impact."
+    },
+    {
+      "title": "From Singapore to Africa: What it really takes to scale workplace safety AI",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-11T03:00:09.000Z",
+      "summary": "Workplace safety AI is often evaluated on its detection capabilities. For industrial businesses operating across remote and complex sites, an equally important consideration is whether those capabilities can be scaled and sustained under actual working conditions. A mine cannot be relocated for better internet conne...",
+      "tags": [
+        "general_ai_tech"
+      ],
+      "priority_score": 6.6,
+      "priority_reasons": [
+        "safety_or_governance",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Shows practical adoption or rollout worth tracking."
+    },
+    {
+      "title": "Can AI make borrowing cheaper for Filipinos?",
+      "source": "Philippine Star Business AI/Tech",
+      "date": "2026-12-12T16:00:00.000Z",
+      "summary": "For a sari-sari store owner looking to replenish inventory or a market vendor seeking additional working capital, access to financing can mean the difference between keeping a business afloat and shutting it down.",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 6.3,
+      "priority_reasons": [
+        "enterprise_scale_signal",
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it affects more than one important audience or buyer group."
+    }
+  ]
+}

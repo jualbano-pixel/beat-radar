@@ -1,45 +1,123 @@
 [
   {
-    "theme_id": "energy_fuel_prices_easing",
-    "theme_label": "Fuel prices are easing through rollbacks",
-    "theme_summary": "Pump-price movement is pointing downward, with diesel, gasoline, and fuel-monitor stories reinforcing the same cost direction.",
-    "story_count": 3,
+    "theme_id": "energy_power_costs_moving_through_recovery",
+    "theme_label": "Electricity costs are moving through rates and recovery",
+    "theme_summary": "Regulated rate, tariff, and recovery signals are changing how generation and electricity costs pass through the system.",
+    "story_count": 4,
     "cluster_ids": [
       "energy_001"
     ],
     "story_ids": [
-      "1304f09fa17a",
-      "7b7375fa0caa",
-      "52d9bbf16a60"
+      "5d8f3803f02d",
+      "54fa7e065fd4",
+      "fdf85d6e9e0a",
+      "fdf85d6e9e0a"
     ],
     "associated_stories": [
       {
-        "id": "1304f09fa17a",
-        "title": "Pump prices seen climbing next week, snapping four-week rollback",
-        "url": "https://malaya.com.ph/business/business-news/pump-prices-seen-climbing-next-week-snapping-four-week-rollback",
-        "source": "Malaya Business",
-        "published_at": "2026-12-05T06:49:00.000Z"
+        "id": "5d8f3803f02d",
+        "title": "Meralco bills rise again in December",
+        "url": "https://business.inquirer.net/625921/meralco-bills-rise-again-in-december",
+        "source": "Inquirer Business Energy",
+        "published_at": "2026-12-11T14:18:38.000Z"
       },
       {
-        "id": "7b7375fa0caa",
-        "title": "Motorists face up to P3.50/L price hike next week",
-        "url": "https://business.inquirer.net/624065/motorists-face-up-to-p3-50-l-price-hike-next-week",
+        "id": "54fa7e065fd4",
+        "title": "Meralco to hike rates in December, for 3rd straight month",
+        "url": "https://business.inquirer.net/626187/meralco-to-hike-rates-in-december-for-3rd-straight-month",
         "source": "Inquirer Business Energy",
-        "published_at": "2026-12-04T11:01:19.000Z"
+        "published_at": "2026-12-12T05:40:00.000Z"
       },
       {
-        "id": "52d9bbf16a60",
-        "title": "Philippine inflation eases to 7.4 pct. in Nov. as fuel prices drop",
-        "url": "https://business.inquirer.net/624055/philippine-inflation-eases-to-7-4-pct-in-nov-as-fuel-prices-drop",
-        "source": "Inquirer Business Energy",
-        "published_at": "2026-12-04T10:20:51.000Z"
+        "id": "fdf85d6e9e0a",
+        "title": "Meralco power rates to rise by nearly 4 centavos per kWh in December",
+        "url": "https://bworldonline.com/top-stories/2026/12/11/800339/meralco-power-rates-to-rise-by-nearly-4-centavos-per-kwh-in-december",
+        "source": "BusinessWorld Energy",
+        "published_at": "2026-12-11T06:27:17.000Z"
+      },
+      {
+        "id": "fdf85d6e9e0a",
+        "title": "Meralco power rates to rise by nearly 4 centavos per kWh in December",
+        "url": "https://bworldonline.com/top-stories/2026/12/11/800339/meralco-power-rates-to-rise-by-nearly-4-centavos-per-kwh-in-december",
+        "source": "BusinessWorld Energy",
+        "published_at": "2026-12-11T06:27:17.000Z"
       }
     ],
     "dominant_reason_codes": [],
     "dominant_angle_signals": [],
     "top_story_refs": [
-      "1304f09fa17a"
+      "5d8f3803f02d"
     ],
     "theme_type": "primary"
+  },
+  {
+    "theme_id": "energy_fuel_prices_easing",
+    "theme_label": "Fuel prices are easing through rollbacks",
+    "theme_summary": "Pump-price movement is pointing downward, with diesel, gasoline, and fuel-monitor stories reinforcing the same cost direction.",
+    "story_count": 2,
+    "cluster_ids": [
+      "energy_003"
+    ],
+    "story_ids": [
+      "30b8c6163b2e",
+      "f1fc1094f372"
+    ],
+    "associated_stories": [
+      {
+        "id": "30b8c6163b2e",
+        "title": "Diesel set for up to P3.50 rollback next week",
+        "url": "https://business.inquirer.net/625868/diesel-set-for-up-to-p3-50-rollback-next-week",
+        "source": "Inquirer Business Energy",
+        "published_at": "2026-12-11T10:13:39.000Z"
+      },
+      {
+        "id": "f1fc1094f372",
+        "title": "Diesel on track for new rollback Dec. 15",
+        "url": "https://business.inquirer.net/626195/diesel-on-track-for-new-rollback-dec-15",
+        "source": "Inquirer Business Energy",
+        "published_at": "2026-12-12T05:48:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [],
+    "dominant_angle_signals": [],
+    "top_story_refs": [
+      "30b8c6163b2e"
+    ],
+    "theme_type": "primary"
+  },
+  {
+    "theme_id": "energy_infrastructure_execution_advancing",
+    "theme_label": "Energy infrastructure execution is advancing",
+    "theme_summary": "Project execution signals show rehabilitation, EPC, commissioning, or delivery steps moving system capability forward.",
+    "story_count": 2,
+    "cluster_ids": [
+      "energy_002"
+    ],
+    "story_ids": [
+      "d526d9c287f1",
+      "1036c4b2c517"
+    ],
+    "associated_stories": [
+      {
+        "id": "d526d9c287f1",
+        "title": "Japan helps boost finfish, abalone production in Tawi-Tawi",
+        "url": "https://www.philstar.com/agriculture/2026/12/12/2576390/japan-helps-boost-finfish-abalone-production-tawi-tawi",
+        "source": "Philippine Star Business Energy",
+        "published_at": "2026-12-12T09:39:00.000Z"
+      },
+      {
+        "id": "1036c4b2c517",
+        "title": "Meralco subsidiary primed to win in power supply auction",
+        "url": "https://business.inquirer.net/625793/meralco-subsidiary-primed-to-win-in-power-supply-auction",
+        "source": "Inquirer Business Energy",
+        "published_at": "2026-12-11T02:14:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [],
+    "dominant_angle_signals": [],
+    "top_story_refs": [
+      "d526d9c287f1"
+    ],
+    "theme_type": "secondary"
   }
 ]
