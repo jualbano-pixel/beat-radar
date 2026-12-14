@@ -1,64 +1,66 @@
 # Weekly Editorial Packet — Philippine Motoring
 
-Week of 2026-11-30
+Week of 2026-12-07
 
 ## Editorial Read
 
-- The cost of keeping a vehicle on the road is becoming harder to separate from fuel, financing, and regulation.
-- The EV signal is shifting from model arrival to whether the operating math works for cost-sensitive owners.
+- Shell's P5/L gasoline and P3/L diesel discount makes affordability concrete this week, especially for motorists and operators who feel fuel costs immediately.
+- EV adoption is being tested at the ownership layer, where supply and cost have to translate into practical use.
+- The viral crash arrest gives enforcement a visible consequence, turning road discipline from background complaint into this week's concrete signal.
 - Premium SUV attention is testing aspiration at the top end while the rest of the beat is still ruled by cost and daily use.
-- Demand now has to clear the operating-cost test, not just the launch or showroom test.
 
 ## What matters most
 
-### pricing pressure
-- Why it matters: The affordability read is moving from sticker price to weekly fuel exposure, where buyers and operators feel changes fastest.
-- Pattern: Pressure is moving from vehicle acquisition to weekly fuel exposure.
-- Tension: purchase intent vs cost of use
+### infrastructure constraint
+- Why it matters: Traffic and road-condition stories keep the infrastructure read tied to daily travel time, health, and vehicle wear.
+- Pattern: Traffic, road hazards, and transport infrastructure are defining the daily-use limits around the vehicle market.
+- Tension: vehicle use vs road conditions
 - Supporting stories:
+- [MMFF Parade 2026: Temporary lane closures, stop-and-go schemes set for Dec. 19](https://www.topgear.com.ph/news/motoring-news/mmff-parade-2027-alternate-routes-a6941-20261210) | TopGear Philippines | Shows where road rules are starting to meet actual driver behavior.
+- [The new Genesis G90 looks cleaner than ever](https://www.topgear.com.ph/news/car-news/genesis-g90-new-look-tguk-a6957-20261213) | TopGear Philippines | Shows the premium-aspiration side of the market split.
+
+### consumer demand shift
+- Why it matters: Honda's 12-million motorcycle milestone shows the practical end of the market still has scale.
+- Pattern: The pressure is shifting from the purchase decision to driver and operator behavior.
+- Tension: mobility need vs affordability
+- Supporting stories:
+- [Size comparo: How big is the BYD Ti7 versus the Toyota Land Cruiser Prado?](https://www.topgear.com.ph/features/feature-articles/size-comparo-byd-ti-7-toyota-land-cruiser-prado-a2588-20261211) | TopGear Philippines | Shows which vehicle segments brands think Filipino buyers will still stretch for.
+- [The 2027 Kia Seltos earns a five-star ANCAP safety rating](https://www.topgear.com.ph/news/car-news/kia-seltos-2027-ancap-safety-rating-a6938-20261211) | TopGear Philippines | Shows where road rules are starting to meet actual driver behavior.
+- [Five stars: The 2027 GWM Haval H7’s ANCAP Safety results are out](https://www.topgear.com.ph/news/car-news/gwm-haval-h7-ancap-safety-rating-a6938-20261211) | TopGear Philippines | Turns a product story into a read on buyer appetite.
 
 ### EV transition gap
-- Why it matters: Charging access and owner support are becoming the adoption test.
+- Why it matters: The EV read is shifting from availability to whether cost-sensitive buyers can make the operating math work.
 - Pattern: EV availability is ahead of the everyday cost math needed for broader adoption.
 - Tension: model arrival vs practical ownership
 - Supporting stories:
-- [Ford PH looking to bump up EV market share in 2027 with new models](https://www.topgear.com.ph/news/industry-news/ford-philippines-2027-plans-a6941-20261204) | TopGear Philippines | Shows how electrified models are being pushed into a still-cost-sensitive market.
-- [Should Xpeng bring its sharp-looking electric sports sedan to PH?](https://www.topgear.com.ph/news/car-news/xpeng-p7-2027-new-colors-a6941-20261202) | TopGear Philippines | Adds a concrete read on buyer behavior in the Philippine motoring market.
 
-### regulation and enforcement
-- Why it matters: The policy read is moving from rule announcement to visible driver consequence.
-- Pattern: Enforcement matters because it changes the cost of delay, violations, and loose road behavior.
-- Tension: road behavior vs enforcement consequence
+### pricing pressure
+- Why it matters: Shell's fuel discount makes the affordability signal visible at the pump.
+- Pattern: The cost of keeping a vehicle on the road is becoming harder to separate from fuel, financing, and regulation.
+- Tension: purchase intent vs cost of use
 - Supporting stories:
-- [DOTr aims to open Cavitex–CALAX Link before Christmas](https://www.topgear.com.ph/news/motoring-news/calax-cavitex-link-open-before-xmas-a6888-20261204) | TopGear Philippines | Shows where road rules are starting to meet actual driver behavior.
+- [Diesel on track for new rollback Dec. 15](https://business.inquirer.net/626195/diesel-on-track-for-new-rollback-dec-15) | Inquirer Business | Makes fuel-price pressure part of the buyer and operator story.
 
-### models and platform releases
-- Why it matters: Launches are increasingly carrying platform consequences, not just product novelty, because they shape where developers and users spend time.
-- Pattern: Platform expansion is outrunning stable operating models.
-- Tension: momentum vs operating reality
+### ownership cost reality
+- Why it matters: What matters now is not just vehicle price, but the cost of continuing to use it.
+- Pattern: The pressure is shifting from the purchase decision to driver and operator behavior.
+- Tension: purchase intent vs cost of use
 - Supporting stories:
-- [Gallery: The fully electric BYD Sealion 08 in the metal](https://www.topgear.com.ph/news/car-news/byd-sealion-08-2027-auto-guangzhou-2026-a6941-20261202) | TopGear Philippines | Makes buyer demand easier to read through pricing and product choices.
-
-### motoring market signal
-- Why it matters: The live read is what changed for motorists and operators, not just which product or promo appeared on the market.
-- Pattern: The market is starting to show what buyers can still afford, and what they will not.
-- Tension: cost vs demand
-- Supporting stories:
-- [This could be how the all-new Nissan Skyline’s engine sounds](https://www.topgear.com.ph/news/car-news/nissan-skyline-2027-v6-sound-teaser-a6941-20261203) | TopGear Philippines | Adds a concrete read on buyer behavior in the Philippine motoring market.
+- [MyMazda PH app enhances aftersales experience for Mazda owners](https://www.topgear.com.ph/news/industry-news/mazda-ph-mymazda-app-launch-a6941-20261212) | TopGear Philippines | Shows where road rules are starting to meet actual driver behavior.
 
 ## Structural shifts
 
-### consumer demand shift
-- Editorial note: Honda's 12-million motorcycle milestone shows the practical end of the market still has scale.
-- Pattern: The demand signal is split between basic mobility and higher-end aspiration.
-- Tension: mobility need vs affordability
+### motoring market signal
+- Editorial note: The live read is what changed for motorists and operators, not just which product or promo appeared on the market.
+- Pattern: The market is starting to show what buyers can still afford, and what they will not.
+- Tension: cost vs demand
 - Supporting stories:
-- [The Nissan Elgrand has been crowned the 2026–2027 Japan Car of the Year](https://www.topgear.com.ph/news/car-news/nissan-elgrand-japan-car-of-the-year-2026-a6941-20261203) | TopGear Philippines | Shows the premium-aspiration side of the market split.
+- [The new Nissan Skyline is making its video game debut...in ‘Rocket League’](https://www.topgear.com.ph/news/car-news/nissan-skyline-2027-rocket-league-teaser-a6941-20261211) | TopGear Philippines | Adds a concrete read on buyer behavior in the Philippine motoring market.
 
 ## What seems to be happening
 
-- Fare and fuel exposure are carrying more of the weekly cost read.
+- Traffic, road hazards, and transport infrastructure are defining the daily-use limits around the vehicle market.
+- The pressure is shifting from the purchase decision to driver and operator behavior.
 - EV availability is ahead of the everyday cost math needed for broader adoption.
-- Enforcement matters because it changes the cost of delay, violations, and loose road behavior.
-- Platform expansion is outrunning stable operating models.
+- Fuel, fares, and compliance are now doing more work than sticker price.
 - The market is starting to show what buyers can still afford, and what they will not.

@@ -1,110 +1,129 @@
 [
   {
-    "theme_id": "ev_transition_gap",
-    "theme_label": "EV transition gap",
-    "theme_summary": "EV transition gap is the shared editorial thread across 4 related stories. The strongest signal is EV transition gap visible.",
-    "story_count": 4,
+    "theme_id": "consumer_demand_shift",
+    "theme_label": "consumer demand shift",
+    "theme_summary": "consumer demand shift is the shared editorial thread across 3 related stories. The strongest signal is consumer demand shifting by segment.",
+    "story_count": 3,
     "cluster_ids": [],
     "story_ids": [
-      "05d909a78bb0",
-      "b159ce7cfd30",
-      "506e4ee54303",
-      "aa4b3b523026"
+      "73730d0b0e82",
+      "515bdfc86243",
+      "84436ee93530"
     ],
     "associated_stories": [
       {
-        "id": "05d909a78bb0",
-        "title": "Ford PH looking to bump up EV market share in 2027 with new models",
-        "url": "https://www.topgear.com.ph/news/industry-news/ford-philippines-2027-plans-a6941-20261204",
+        "id": "73730d0b0e82",
+        "title": "Size comparo: How big is the BYD Ti7 versus the Toyota Land Cruiser Prado?",
+        "url": "https://www.topgear.com.ph/features/feature-articles/size-comparo-byd-ti-7-toyota-land-cruiser-prado-a2588-20261211",
         "source": "TopGear Philippines",
-        "published_at": "2026-12-04T10:33:00.000Z"
+        "published_at": "2026-12-11T12:20:00.000Z"
       },
       {
-        "id": "aa4b3b523026",
-        "title": "Should Xpeng bring its sharp-looking electric sports sedan to PH?",
-        "url": "https://www.topgear.com.ph/news/car-news/xpeng-p7-2027-new-colors-a6941-20261202",
+        "id": "515bdfc86243",
+        "title": "The 2027 Kia Seltos earns a five-star ANCAP safety rating",
+        "url": "https://www.topgear.com.ph/news/car-news/kia-seltos-2027-ancap-safety-rating-a6938-20261211",
         "source": "TopGear Philippines",
-        "published_at": "2026-12-02T08:38:00.000Z"
+        "published_at": "2026-12-11T06:31:00.000Z"
       },
       {
-        "id": "b159ce7cfd30",
-        "title": "2026 Kia Technician Bootcamp enhances brand’s EV service readiness",
-        "url": "https://www.topgear.com.ph/news/industry-news/kia-ev-technician-bootcamp-2026-a6941-20261204",
+        "id": "84436ee93530",
+        "title": "Five stars: The 2027 GWM Haval H7’s ANCAP Safety results are out",
+        "url": "https://www.topgear.com.ph/news/car-news/gwm-haval-h7-ancap-safety-rating-a6938-20261211",
         "source": "TopGear Philippines",
-        "published_at": "2026-12-04T08:09:00.000Z"
+        "published_at": "2026-12-11T01:52:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "ongoing_story_advance",
+      "policy_regulatory_move",
+      "watchlist_signal"
+    ],
+    "dominant_angle_signals": [
+      "consumer demand shifting by segment",
+      "regulation moving into ownership reality"
+    ],
+    "top_story_refs": [
+      "73730d0b0e82",
+      "515bdfc86243",
+      "84436ee93530"
+    ]
+  },
+  {
+    "theme_id": "ev_transition_gap",
+    "theme_label": "EV transition gap",
+    "theme_summary": "EV transition gap is the shared editorial thread across 2 related stories. The strongest signal is EV transition gap visible.",
+    "story_count": 2,
+    "cluster_ids": [],
+    "story_ids": [
+      "c9ab278e6f57",
+      "72fc4cd71fa3"
+    ],
+    "associated_stories": [
+      {
+        "id": "c9ab278e6f57",
+        "title": "First drive: The Suzuki Ignis is a fun little EV with 90hp and 220km of range",
+        "url": "https://www.topgear.com.ph/drives/car-reviews/suzuki-ignis-ev-tguk-a3832-20261213-lfrm",
+        "source": "TopGear Philippines",
+        "published_at": "2026-12-12T16:15:00.000Z"
       },
       {
-        "id": "506e4ee54303",
-        "title": "Could the 2027 NX be Lexus PH’s next plug-in hybrid offering?",
-        "url": "https://www.topgear.com.ph/news/car-news/lexus-nx-phev-2027-doe-a6941-20261204",
+        "id": "72fc4cd71fa3",
+        "title": "VinFast PH refreshes VF3 with more essential features for 2027",
+        "url": "https://www.topgear.com.ph/news/car-news/vinfast-vf3-2027-update-a6941-20261209",
         "source": "TopGear Philippines",
-        "published_at": "2026-12-04T02:10:00.000Z"
+        "published_at": "2026-12-09T06:17:00.000Z"
       }
     ],
     "dominant_reason_codes": [
       "market_signal",
-      "ongoing_story_advance",
-      "product_signal"
+      "ongoing_story_advance"
     ],
     "dominant_angle_signals": [
-      "EV transition gap visible",
-      "consumer demand shifting by segment",
-      "product launch reveals market bet"
+      "EV transition gap visible"
     ],
     "top_story_refs": [
-      "05d909a78bb0",
-      "aa4b3b523026",
-      "b159ce7cfd30"
+      "c9ab278e6f57",
+      "72fc4cd71fa3"
     ]
   },
   {
-    "theme_id": "pricing_pressure",
-    "theme_label": "pricing pressure",
-    "theme_summary": "pricing pressure is the shared editorial thread across 3 related stories. The strongest signal is pricing pressure building.",
-    "story_count": 3,
+    "theme_id": "infrastructure_constraint",
+    "theme_label": "infrastructure constraint",
+    "theme_summary": "infrastructure constraint is the shared editorial thread across 2 related stories. The strongest signal is infrastructure constraint showing.",
+    "story_count": 2,
     "cluster_ids": [],
     "story_ids": [
-      "d344ced6e625",
-      "2919c6ab92e5",
-      "b116e180e174"
+      "bf968f6f29c3",
+      "4eb915e4c277"
     ],
     "associated_stories": [
       {
-        "id": "2919c6ab92e5",
-        "title": "Yamaha launches new Sniper 155 and Sniper 155 SP; prices start at P133.9k",
-        "url": "https://www.topgear.com.ph/moto-sapiens/motorcycle-news/yamaha-sniper-155-sp-2027-launch-a4354-20261204",
+        "id": "4eb915e4c277",
+        "title": "MMFF Parade 2026: Temporary lane closures, stop-and-go schemes set for Dec. 19",
+        "url": "https://www.topgear.com.ph/news/motoring-news/mmff-parade-2027-alternate-routes-a6941-20261210",
         "source": "TopGear Philippines",
-        "published_at": "2026-12-04T11:59:00.000Z"
+        "published_at": "2026-12-10T03:29:00.000Z"
       },
       {
-        "id": "d344ced6e625",
-        "title": "Oil price swings, El Niño may stall disinflation",
-        "url": "https://bworldonline.com/top-stories/2026/12/06/798993/oil-price-swings-el-nino-may-stall-disinflation",
-        "source": "BusinessWorld Online",
-        "published_at": "2026-12-06T12:44:05.000Z"
-      },
-      {
-        "id": "b116e180e174",
-        "title": "GWM opens preorders for the fully electric Ora 5; prices start under P1.4-M",
-        "url": "https://www.topgear.com.ph/news/car-news/gwm-ora-5-2027-ph-reservations-a6888-20261203",
+        "id": "bf968f6f29c3",
+        "title": "The new Genesis G90 looks cleaner than ever",
+        "url": "https://www.topgear.com.ph/news/car-news/genesis-g90-new-look-tguk-a6957-20261213",
         "source": "TopGear Philippines",
-        "published_at": "2026-12-03T03:42:00.000Z"
+        "published_at": "2026-12-12T16:01:00.000Z"
       }
     ],
     "dominant_reason_codes": [
-      "local_business_relevance",
-      "product_signal",
-      "market_signal"
+      "watchlist_signal",
+      "policy_regulatory_move"
     ],
     "dominant_angle_signals": [
-      "pricing pressure building",
-      "consumer demand shifting by segment",
-      "product launch reveals market bet"
+      "infrastructure constraint showing",
+      "EV transition gap visible",
+      "regulation moving into ownership reality"
     ],
     "top_story_refs": [
-      "2919c6ab92e5",
-      "d344ced6e625",
-      "b116e180e174"
+      "4eb915e4c277",
+      "bf968f6f29c3"
     ]
   }
 ]

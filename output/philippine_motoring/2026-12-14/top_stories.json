@@ -1,0 +1,149 @@
+{
+  "top_stories": [
+    {
+      "title": "Diesel on track for new rollback Dec. 15",
+      "source": "Inquirer Business",
+      "date": "2026-12-12T05:48:00.000Z",
+      "summary": "Local petroleum products may have mixed price movements next week, with diesel slated for a rollback of up to P3.50 a liter. In an advisory on Friday, Jetti Petroleum president Leo Bellas said diesel prices could drop by P3.30 to P3.50 per liter next week. Gasoline, meanwhile, is expected to inch up by 20 to",
+      "tags": [
+        "pricing_pressure"
+      ],
+      "priority_score": 4.8,
+      "priority_reasons": [
+        "policy_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
+    },
+    {
+      "title": "The 2027 Kia Seltos earns a five-star ANCAP safety rating",
+      "source": "TopGear Philippines",
+      "date": "2026-12-11T06:31:00.000Z",
+      "summary": "Are you looking forward to this compact SUV?",
+      "tags": [
+        "consumer_demand_shift"
+      ],
+      "priority_score": 3.1,
+      "priority_reasons": [
+        "safety_or_governance"
+      ],
+      "why_it_matters": "This matters because it affects how AI systems are governed, evaluated, or deployed responsibly. Those choices can shape the broader direction of the market."
+    },
+    {
+      "title": "Five stars: The 2027 GWM Haval H7’s ANCAP Safety results are out",
+      "source": "TopGear Philippines",
+      "date": "2026-12-11T01:52:00.000Z",
+      "summary": "Have you been considering this SUV?",
+      "tags": [
+        "consumer_demand_shift"
+      ],
+      "priority_score": 3.1,
+      "priority_reasons": [
+        "safety_or_governance"
+      ],
+      "why_it_matters": "This matters because it affects how AI systems are governed, evaluated, or deployed responsibly. Those choices can shape the broader direction of the market."
+    },
+    {
+      "title": "MyMazda PH app enhances aftersales experience for Mazda owners",
+      "source": "TopGear Philippines",
+      "date": "2026-12-12T01:14:00.000Z",
+      "summary": "All Mazda vehicles are eligible for registration on the app",
+      "tags": [
+        "ownership_cost",
+        "regulation_enforcement"
+      ],
+      "priority_score": 1.6,
+      "priority_reasons": [
+        "practical_usability_impact"
+      ],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "First drive: The Suzuki Ignis is a fun little EV with 90hp and 220km of range",
+      "source": "TopGear Philippines",
+      "date": "2026-12-12T16:15:00.000Z",
+      "summary": "Will this ever make it to our market?",
+      "tags": [
+        "ev_transition_gap"
+      ],
+      "priority_score": 0.6,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "The new Genesis G90 looks cleaner than ever",
+      "source": "TopGear Philippines",
+      "date": "2026-12-12T16:01:00.000Z",
+      "summary": "The luxury sedan ditches the bling for a classier design with more road presence",
+      "tags": [
+        "motoring_infrastructure"
+      ],
+      "priority_score": 0.6,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "Size comparo: How big is the BYD Ti7 versus the Toyota Land Cruiser Prado?",
+      "source": "TopGear Philippines",
+      "date": "2026-12-11T12:20:00.000Z",
+      "summary": "We also compare the boxy BYD SUV against the iCaur V27",
+      "tags": [
+        "consumer_demand_shift"
+      ],
+      "priority_score": 0.6,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "The new Nissan Skyline is making its video game debut...in ‘Rocket League’",
+      "source": "TopGear Philippines",
+      "date": "2026-12-11T10:07:00.000Z",
+      "summary": "Well, it’s certainly not our first choice for the JDM sports sedan",
+      "tags": [
+        "general_philippine_motoring"
+      ],
+      "priority_score": 0.6,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    }
+  ],
+  "secondary_signals": [
+    {
+      "title": "MG PH rings in the holiday season with up to P140k in cash discounts",
+      "source": "TopGear Philippines",
+      "date": "2026-12-10T10:59:00.000Z",
+      "summary": "Flexible down payment offers and low monthly fees are also available",
+      "tags": [
+        "pricing_pressure"
+      ],
+      "priority_score": 0.4,
+      "priority_reasons": [],
+      "note": "Useful supporting editorial signal."
+    },
+    {
+      "title": "MMFF Parade 2026: Temporary lane closures, stop-and-go schemes set for Dec. 19",
+      "source": "TopGear Philippines",
+      "date": "2026-12-10T03:29:00.000Z",
+      "summary": "The MMDA also announced alternative traffic routes for the parade area",
+      "tags": [
+        "motoring_infrastructure",
+        "regulation_enforcement"
+      ],
+      "priority_score": 0.4,
+      "priority_reasons": [],
+      "note": "Useful supporting editorial signal."
+    },
+    {
+      "title": "VinFast PH refreshes VF3 with more essential features for 2027",
+      "source": "TopGear Philippines",
+      "date": "2026-12-09T06:17:00.000Z",
+      "summary": "A light update to keep the best-selling EV enticing",
+      "tags": [
+        "ev_transition_gap"
+      ],
+      "priority_score": 0.4,
+      "priority_reasons": [],
+      "note": "Useful supporting editorial signal."
+    }
+  ]
+}

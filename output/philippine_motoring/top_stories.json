@@ -1,56 +1,93 @@
 {
   "top_stories": [
     {
-      "title": "Ford PH looking to bump up EV market share in 2027 with new models",
-      "source": "TopGear Philippines",
-      "date": "2026-12-04T10:33:00.000Z",
-      "summary": "Sounds like it’s going to be a very busy 30th anniversary for Ford PH",
+      "title": "Diesel on track for new rollback Dec. 15",
+      "source": "Inquirer Business",
+      "date": "2026-12-12T05:48:00.000Z",
+      "summary": "Local petroleum products may have mixed price movements next week, with diesel slated for a rollback of up to P3.50 a liter. In an advisory on Friday, Jetti Petroleum president Leo Bellas said diesel prices could drop by P3.30 to P3.50 per liter next week. Gasoline, meanwhile, is expected to inch up by 20 to",
       "tags": [
-        "ev_transition_gap",
-        "consumer_demand_shift"
+        "pricing_pressure"
       ],
-      "priority_score": 5.4,
+      "priority_score": 4.8,
       "priority_reasons": [
-        "material_technology_effect",
-        "consumer_behavior_or_market_shift"
+        "policy_shift",
+        "editorial_source_confirmation"
       ],
-      "why_it_matters": "This matters because it points to a change in consumer adoption, market share, or ecosystem direction rather than a routine device launch."
+      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
     },
     {
-      "title": "2026 Kia Technician Bootcamp enhances brand’s EV service readiness",
+      "title": "The 2027 Kia Seltos earns a five-star ANCAP safety rating",
       "source": "TopGear Philippines",
-      "date": "2026-12-04T08:09:00.000Z",
-      "summary": "Participants’ fundamental skills were developed further for work with EVs",
+      "date": "2026-12-11T06:31:00.000Z",
+      "summary": "Are you looking forward to this compact SUV?",
+      "tags": [
+        "consumer_demand_shift"
+      ],
+      "priority_score": 3.1,
+      "priority_reasons": [
+        "safety_or_governance"
+      ],
+      "why_it_matters": "This matters because it affects how AI systems are governed, evaluated, or deployed responsibly. Those choices can shape the broader direction of the market."
+    },
+    {
+      "title": "Five stars: The 2027 GWM Haval H7’s ANCAP Safety results are out",
+      "source": "TopGear Philippines",
+      "date": "2026-12-11T01:52:00.000Z",
+      "summary": "Have you been considering this SUV?",
+      "tags": [
+        "consumer_demand_shift"
+      ],
+      "priority_score": 3.1,
+      "priority_reasons": [
+        "safety_or_governance"
+      ],
+      "why_it_matters": "This matters because it affects how AI systems are governed, evaluated, or deployed responsibly. Those choices can shape the broader direction of the market."
+    },
+    {
+      "title": "MyMazda PH app enhances aftersales experience for Mazda owners",
+      "source": "TopGear Philippines",
+      "date": "2026-12-12T01:14:00.000Z",
+      "summary": "All Mazda vehicles are eligible for registration on the app",
+      "tags": [
+        "ownership_cost",
+        "regulation_enforcement"
+      ],
+      "priority_score": 1.6,
+      "priority_reasons": [
+        "practical_usability_impact"
+      ],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "First drive: The Suzuki Ignis is a fun little EV with 90hp and 220km of range",
+      "source": "TopGear Philippines",
+      "date": "2026-12-12T16:15:00.000Z",
+      "summary": "Will this ever make it to our market?",
       "tags": [
         "ev_transition_gap"
       ],
-      "priority_score": 3.4,
-      "priority_reasons": [
-        "enterprise_scale_signal"
-      ],
-      "why_it_matters": "This is a strong editorial signal because it shows technology moving into real-world deployment at scale. It points to traction beyond experimentation."
+      "priority_score": 0.6,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
     },
     {
-      "title": "Gallery: The fully electric BYD Sealion 08 in the metal",
+      "title": "The new Genesis G90 looks cleaner than ever",
       "source": "TopGear Philippines",
-      "date": "2026-12-02T02:26:00.000Z",
-      "summary": "Should BYD Cars Philippines bring over this flagship model?",
+      "date": "2026-12-12T16:01:00.000Z",
+      "summary": "The luxury sedan ditches the bling for a classier design with more road presence",
       "tags": [
-        "product_market_signal"
+        "motoring_infrastructure"
       ],
-      "priority_score": 1.7,
-      "priority_reasons": [
-        "model_or_platform_change"
-      ],
-      "why_it_matters": "This belongs in the top group because it changes what developers, businesses, or users can do with an important AI platform. It has clear downstream ecosystem impact."
+      "priority_score": 0.6,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
     },
     {
-      "title": "Oil price swings, El Niño may stall disinflation",
-      "source": "BusinessWorld Online",
-      "date": "2026-12-06T12:44:05.000Z",
-      "summary": "PHILIPPINE INFLATION may have already peaked for the year as the headline print slowed in November, oil price volatility, weather disruptions, and holiday-driven demand pressures stand in the way of a sustained deceleration, analysts said.",
+      "title": "Size comparo: How big is the BYD Ti7 versus the Toyota Land Cruiser Prado?",
+      "source": "TopGear Philippines",
+      "date": "2026-12-11T12:20:00.000Z",
+      "summary": "We also compare the boxy BYD SUV against the iCaur V27",
       "tags": [
-        "pricing_pressure",
         "consumer_demand_shift"
       ],
       "priority_score": 0.6,
@@ -58,86 +95,24 @@
       "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
     },
     {
-      "title": "Could the 2027 NX be Lexus PH’s next plug-in hybrid offering?",
+      "title": "The new Nissan Skyline is making its video game debut...in ‘Rocket League’",
       "source": "TopGear Philippines",
-      "date": "2026-12-04T02:10:00.000Z",
-      "summary": "It would follow the RX’s lead with a PHEV option supported by HEV variants",
-      "tags": [
-        "ev_transition_gap",
-        "product_market_signal"
-      ],
-      "priority_score": 0.4,
-      "priority_reasons": [],
-      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
-    },
-    {
-      "title": "DOTr aims to open Cavitex–CALAX Link before Christmas",
-      "source": "TopGear Philippines",
-      "date": "2026-12-04T01:07:00.000Z",
-      "summary": "The link will also complete the CALAX system",
-      "tags": [
-        "regulation_enforcement"
-      ],
-      "priority_score": 0.4,
-      "priority_reasons": [],
-      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
-    },
-    {
-      "title": "The Nissan Elgrand has been crowned the 2026–2027 Japan Car of the Year",
-      "source": "TopGear Philippines",
-      "date": "2026-12-03T10:04:00.000Z",
-      "summary": "The panel agreed that Nissan’s premium MPV raised the bar for the segment",
-      "tags": [
-        "consumer_demand_shift"
-      ],
-      "priority_score": 0.4,
-      "priority_reasons": [],
-      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
-    },
-    {
-      "title": "Hyundai just gave the Custin a Palisade-inspired facelift in China",
-      "source": "TopGear Philippines",
-      "date": "2026-12-03T06:21:00.000Z",
-      "summary": "No electrified powertrain in sight, but at least it looks a bit more macho",
+      "date": "2026-12-11T10:07:00.000Z",
+      "summary": "Well, it’s certainly not our first choice for the JDM sports sedan",
       "tags": [
         "general_philippine_motoring"
       ],
-      "priority_score": 0.4,
+      "priority_score": 0.6,
       "priority_reasons": [],
       "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
     }
   ],
   "secondary_signals": [
     {
-      "title": "This could be how the all-new Nissan Skyline’s engine sounds",
+      "title": "MG PH rings in the holiday season with up to P140k in cash discounts",
       "source": "TopGear Philippines",
-      "date": "2026-12-03T04:03:00.000Z",
-      "summary": "In case you missed it, the JDM sports sedan is due to arrive this December",
-      "tags": [
-        "general_philippine_motoring"
-      ],
-      "priority_score": 0.4,
-      "priority_reasons": [],
-      "note": "Useful supporting editorial signal."
-    },
-    {
-      "title": "GWM opens preorders for the fully electric Ora 5; prices start under P1.4-M",
-      "source": "TopGear Philippines",
-      "date": "2026-12-03T03:42:00.000Z",
-      "summary": "Deliveries are expected by January 2027",
-      "tags": [
-        "pricing_pressure",
-        "supply_availability"
-      ],
-      "priority_score": 0.4,
-      "priority_reasons": [],
-      "note": "Useful supporting editorial signal."
-    },
-    {
-      "title": "Yikes! The Honda Avancier will cost P3.55-M in Thailand",
-      "source": "TopGear Philippines",
-      "date": "2026-12-03T01:15:00.000Z",
-      "summary": "It doesn’t look good for those hoping for more affordable Hondas",
+      "date": "2026-12-10T10:59:00.000Z",
+      "summary": "Flexible down payment offers and low monthly fees are also available",
       "tags": [
         "pricing_pressure"
       ],
@@ -146,29 +121,28 @@
       "note": "Useful supporting editorial signal."
     },
     {
-      "title": "Should Xpeng bring its sharp-looking electric sports sedan to PH?",
+      "title": "MMFF Parade 2026: Temporary lane closures, stop-and-go schemes set for Dec. 19",
       "source": "TopGear Philippines",
-      "date": "2026-12-02T08:38:00.000Z",
-      "summary": "Also, check out these new color options revealed at Auto Guangzhou",
+      "date": "2026-12-10T03:29:00.000Z",
+      "summary": "The MMDA also announced alternative traffic routes for the parade area",
       "tags": [
-        "general_philippine_motoring"
+        "motoring_infrastructure",
+        "regulation_enforcement"
       ],
-      "priority_score": 0.2,
+      "priority_score": 0.4,
       "priority_reasons": [],
       "note": "Useful supporting editorial signal."
     },
     {
-      "title": "Yamaha launches new Sniper 155 and Sniper 155 SP; prices start at P133.9k",
+      "title": "VinFast PH refreshes VF3 with more essential features for 2027",
       "source": "TopGear Philippines",
-      "date": "2026-12-04T11:59:00.000Z",
-      "summary": "Along with a new Philippine-exclusive Premier Purple colorway",
+      "date": "2026-12-09T06:17:00.000Z",
+      "summary": "A light update to keep the best-selling EV enticing",
       "tags": [
-        "pricing_pressure"
+        "ev_transition_gap"
       ],
-      "priority_score": -2.6,
-      "priority_reasons": [
-        "routine_launch_without_broader_impact"
-      ],
+      "priority_score": 0.4,
+      "priority_reasons": [],
       "note": "Useful supporting editorial signal."
     }
   ]
