@@ -1,0 +1,161 @@
+{
+  "top_stories": [
+    {
+      "title": "SEC cracks down on unauthorized lending app InstaPondo over 290% monthly interest rate",
+      "source": "Manila Bulletin Business Property JSON Fallback",
+      "date": "2026-12-15T16:08:00.000Z",
+      "summary": "The Securities and Exchange Commission (SEC) has ordered AGA RA Ltd., the developer of the lending application InstaPondo-AI review limited, to stop conducting unauthorized online lending transactions and imposing interest rates higher than those prescribed by law. In a cease-and-desist order...",
+      "tags": [
+        "enterprise_tech",
+        "digital_policy"
+      ],
+      "priority_score": 10.1,
+      "priority_reasons": [
+        "policy_shift",
+        "enterprise_scale_signal",
+        "multi_group_impact"
+      ],
+      "why_it_matters": "This matters because it changes how more than one important group can build, buy, deploy, secure, or govern technology."
+    },
+    {
+      "title": "Vista Land settles bond dues at the grace-period deadline",
+      "source": "Inquirer Business Property",
+      "date": "2026-12-17T02:34:00.000Z",
+      "summary": "MANILA, Philippines — Villar-led Vista Land & Lifescapes Inc. has settled P3.17 billion in retail bonds using shareholder advances, completing the payment on the final day of its grace period to avert a default. In a regulatory disclosure on Wednesday, the property developer said it had “obtained financing, in the f...",
+      "tags": [
+        "enterprise_tech",
+        "digital_policy"
+      ],
+      "priority_score": 8.8,
+      "priority_reasons": [
+        "policy_shift",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
+    },
+    {
+      "title": "Vista Land clears P3.17-B bond payment",
+      "source": "Inquirer Business Property",
+      "date": "2026-12-16T11:33:52.000Z",
+      "summary": "MANILA, Philippines — Vista Land & Lifescapes Inc. has settled P3.17 billion in retail bonds after securing financing through shareholder advances. The Villar-led property developer confirmed that it paid the bonds on Dec. 15. READ: PhilRatings, PDEx verify Vista Land bond payment “[The company] has obtained financi...",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 8.8,
+      "priority_reasons": [
+        "policy_shift",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
+    },
+    {
+      "title": "ACEN weighs cashing out of AREIT stake to fund solar, storage",
+      "source": "Manila Bulletin Business Property JSON Fallback",
+      "date": "2026-12-15T15:40:00.000Z",
+      "summary": "ACEN Corp., the listed renewable energy arm of Ayala Corp., approved a potential divestment of up to 100 percent of its stake in real estate investment trust AREIT, Inc. while earmarking fresh capital for distributed solar and battery storage projects. In a disclosure to the Philippine Stock...",
+      "tags": [
+        "general_property_real_estate"
+      ],
+      "priority_score": 5.1,
+      "priority_reasons": [
+        "material_technology_effect",
+        "multi_group_impact"
+      ],
+      "why_it_matters": "This matters because it changes how more than one important group can build, buy, deploy, secure, or govern technology."
+    },
+    {
+      "title": "PhilRatings, PDEx verify Vista Land bond payment",
+      "source": "Inquirer Business Property",
+      "date": "2026-12-15T23:24:48.000Z",
+      "summary": "MANILA, Philippines — PhilRatings has yet to receive confirmation whether or not Vista Land and Lifescapes Inc. has fully paid its P3.17 billion in matured bonds. PhilRatings said it was coordinating closely with the Philippine Dealing & Exchange Corp. (PDEX) to verify the payment status. READ: Vista Land confirms c...",
+      "tags": [
+        "general_property_real_estate"
+      ],
+      "priority_score": 4.8,
+      "priority_reasons": [
+        "policy_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
+    },
+    {
+      "title": "Vista Land dodges default on day five, but faces ₱8.2 billion test next",
+      "source": "Manila Bulletin Business Property JSON Fallback",
+      "date": "2026-12-16T13:23:00.000Z",
+      "summary": "Villar-led Vista Land & Lifescapes, Inc. (VLL) repaid ₱3.17 billion in retail bonds using shareholder advances on Tuesday, Dec. 15, avoiding default after a 21-notch credit downgrade while facing a heavy debt maturity schedule through next year. In a disclosure to the Philippine Stock Exchange...",
+      "tags": [
+        "general_property_real_estate"
+      ],
+      "priority_score": 4.6,
+      "priority_reasons": [
+        "policy_shift"
+      ],
+      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
+    },
+    {
+      "title": "ACEN sells entire stake in AREIT",
+      "source": "Inquirer Business Property",
+      "date": "2026-12-16T02:03:00.000Z",
+      "summary": "MANILA, Philippines — ACEN Corp. is divesting its entire stake in the real estate investment trust (REIT) unit of sister firm Ayala Land Inc. (ALI) to raise fresh capital for its renewable energy expansion. In a regulatory filing on Tuesday, the power generation arm of the Ayala Group said its board’s executive comm...",
+      "tags": [
+        "digital_policy"
+      ],
+      "priority_score": 3.8,
+      "priority_reasons": [
+        "material_technology_effect",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "PNB Holdings fully leases out PNB Makati Center retail spaces",
+      "source": "BusinessWorld Property",
+      "date": "2026-12-16T13:19:14.000Z",
+      "summary": "LUCIO TAN-LED PNB Holdings Corp. has fully leased out approximately 4,780 square meters (sq.m.) of retail space at…",
+      "tags": [
+        "general_property_real_estate"
+      ],
+      "priority_score": 1.8,
+      "priority_reasons": [
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    }
+  ],
+  "secondary_signals": [
+    {
+      "title": "Metrobank, ICBC expand cross-border banking ties",
+      "source": "Philippine Star Property",
+      "date": "2026-12-16T16:00:00.000Z",
+      "summary": "Metropolitan Bank & Trust Co. (Metrobank) has expanded its partnership with the Manila branch of Industrial and Commercial Bank of China (ICBC) to help Philippine and Chinese companies access financing and banking services as they venture into each other’s markets.",
+      "tags": [
+        "general_property_real_estate"
+      ],
+      "priority_score": 0.8,
+      "priority_reasons": [
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful supporting editorial signal."
+    },
+    {
+      "title": "Property lending may pick up in ’27",
+      "source": "BusinessWorld Property",
+      "date": "2026-12-16T13:48:17.000Z",
+      "summary": "REAL ESTATE lending in the Philippines is expected to gradually recover next year, with banks likely to favor industrial and logistics developments, as well as affordable housing projects, amid elevated borrowing costs and persistent oversupply, analysts said.",
+      "tags": [
+        "general_property_real_estate"
+      ],
+      "priority_score": 0.8,
+      "priority_reasons": [
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful supporting editorial signal."
+    }
+  ]
+}
