@@ -1,0 +1,224 @@
+[
+  {
+    "cluster_id": "banking_001",
+    "cluster_kind": "same_event",
+    "lead_story_id": "6840b613f809",
+    "story_count": 4,
+    "story_ids": [
+      "6840b613f809",
+      "d6bd9656a66b",
+      "d703d8d35aaf",
+      "9abc3301a82b"
+    ],
+    "story_titles": [
+      "Foreign outflows hit local stocks ahead of expected BSP rate hike",
+      "BSP may be done raising rates, analysts say",
+      "Ramon Ang closes in on Semirara Island coal mine takeover",
+      "Asean bets on ‘network of networks’ to ease cross-border payment friction in 2027"
+    ],
+    "associated_stories": [
+      {
+        "id": "6840b613f809",
+        "title": "Foreign outflows hit local stocks ahead of expected BSP rate hike",
+        "url": "https://mb.com.ph/article/10948870/business/the-stock-market/foreign-outflows-hit-local-stocks-ahead-of-expected-bsp-rate-hike",
+        "source": "Manila Bulletin Business",
+        "published_at": "2026-12-16T11:04:00.000Z"
+      },
+      {
+        "id": "d6bd9656a66b",
+        "title": "BSP may be done raising rates, analysts say",
+        "url": "https://business.inquirer.net/627125/bsp-may-be-done-raising-rates-analysts-say",
+        "source": "Inquirer Business",
+        "published_at": "2026-12-19T02:22:00.000Z"
+      },
+      {
+        "id": "d703d8d35aaf",
+        "title": "Ramon Ang closes in on Semirara Island coal mine takeover",
+        "url": "https://business.inquirer.net/626982/ramon-ang-closes-in-on-semirara-island-coal-mine-takeover",
+        "source": "Inquirer Business",
+        "published_at": "2026-12-18T02:26:00.000Z"
+      },
+      {
+        "id": "9abc3301a82b",
+        "title": "Asean bets on ‘network of networks’ to ease cross-border payment friction in 2027",
+        "url": "https://www.businesstimes.com.sg/international/asean/asean-bets-network-networks-ease-cross-border-payment-friction-2027",
+        "source": "The Business Times Banking",
+        "published_at": "2026-12-18T02:22:58.000Z"
+      }
+    ],
+    "entities": [
+      "regulator",
+      "private_bank"
+    ],
+    "event_label": "Credit rules are moving onto the watchlist",
+    "compression_line": "Loan rules and regulatory signals are putting credit discipline back on the banking desk's watchlist.",
+    "priority_score": 64,
+    "editorial_bucket": "structural_trend",
+    "cluster_type": "pattern",
+    "cluster_classification": "secondary",
+    "supporting_story_ids": [
+      "d6bd9656a66b",
+      "d703d8d35aaf",
+      "9abc3301a82b"
+    ]
+  },
+  {
+    "cluster_id": "banking_002",
+    "cluster_kind": "same_event",
+    "lead_story_id": "fb73f3f87c12",
+    "story_count": 2,
+    "story_ids": [
+      "fb73f3f87c12",
+      "ca8da8ef4ffb"
+    ],
+    "story_titles": [
+      "BSP caps 2026 with fresh rate hike to 5.75%",
+      "Economists split on whether BSP is done raising rates"
+    ],
+    "associated_stories": [
+      {
+        "id": "fb73f3f87c12",
+        "title": "BSP caps 2026 with fresh rate hike to 5.75%",
+        "url": "https://business.inquirer.net/626987/bsp-caps-2026-with-fresh-rate-hike-to-5-75",
+        "source": "Inquirer Business",
+        "published_at": "2026-12-18T02:30:00.000Z"
+      },
+      {
+        "id": "ca8da8ef4ffb",
+        "title": "Economists split on whether BSP is done raising rates",
+        "url": "https://www.philstar.com/business/2026/12/19/2577718/economists-split-whether-bsp-done-raising-rates",
+        "source": "Philstar Business",
+        "published_at": "2026-12-18T16:00:00.000Z"
+      }
+    ],
+    "entities": [
+      "regulator"
+    ],
+    "event_label": "Credit tightening is emerging",
+    "compression_line": "The cluster points to stricter credit conditions, with banks or regulators becoming less willing to let lending run on autopilot.",
+    "priority_score": 56,
+    "editorial_bucket": "structural_trend",
+    "cluster_type": "pattern",
+    "cluster_classification": "secondary",
+    "primary_theme_id": "credit_tightening",
+    "primary_theme_label": "Credit tightening is emerging",
+    "supporting_story_ids": [
+      "ca8da8ef4ffb"
+    ]
+  },
+  {
+    "cluster_id": "banking_003",
+    "cluster_kind": "same_event",
+    "lead_story_id": "05132109cd2f",
+    "story_count": 1,
+    "story_ids": [
+      "05132109cd2f"
+    ],
+    "story_titles": [
+      "DOF works to bring climate funding"
+    ],
+    "associated_stories": [
+      {
+        "id": "05132109cd2f",
+        "title": "DOF works to bring climate funding",
+        "url": "https://www.dof.gov.ph/dof-works-to-bring-climate-funding",
+        "source": "Department of Finance",
+        "published_at": "2026-11-25T01:26:54.000Z"
+      }
+    ],
+    "entities": [
+      "regulator"
+    ],
+    "event_label": "Funding costs are pressing margins",
+    "compression_line": "Loan rules and regulatory signals are putting credit discipline back on the banking desk's watchlist.",
+    "priority_score": 48,
+    "editorial_bucket": "structural_trend",
+    "cluster_type": "event",
+    "cluster_classification": "secondary",
+    "supporting_story_ids": []
+  },
+  {
+    "cluster_id": "banking_004",
+    "cluster_kind": "same_event",
+    "lead_story_id": "4299be7bbdc2",
+    "story_count": 1,
+    "story_ids": [
+      "4299be7bbdc2"
+    ],
+    "story_titles": [
+      "MariBank beefs up security features"
+    ],
+    "associated_stories": [
+      {
+        "id": "4299be7bbdc2",
+        "title": "MariBank beefs up security features",
+        "url": "https://www.philstar.com/business/2026/12/19/2577712/maribank-beefs-security-features",
+        "source": "Philstar Business",
+        "published_at": "2026-12-18T16:00:00.000Z"
+      }
+    ],
+    "entities": [
+      "private_bank"
+    ],
+    "event_label": "Digital competition is pulling at deposits",
+    "compression_line": "The grouped stories point to deposit movement that could change funding cost, liquidity, or competitive behavior.",
+    "priority_score": 32,
+    "editorial_bucket": "context_watch",
+    "cluster_type": "event",
+    "cluster_classification": "watch",
+    "supporting_story_ids": []
+  },
+  {
+    "cluster_id": "banking_005",
+    "cluster_kind": "same_event",
+    "lead_story_id": "831ca5ed9c31",
+    "story_count": 3,
+    "story_ids": [
+      "831ca5ed9c31",
+      "8c3f4b3d443b",
+      "178917d20f42"
+    ],
+    "story_titles": [
+      "DITO misses P7.6-B interest payment",
+      "World Bank downgrades implementation progress of $512-million Philippine health project as loan disbursement lags",
+      "World Bank sees ‘meaningful progress’ in $300-million ‘Big One’ earthquake preparedness project, but building retrofitting yet to start"
+    ],
+    "associated_stories": [
+      {
+        "id": "831ca5ed9c31",
+        "title": "DITO misses P7.6-B interest payment",
+        "url": "https://business.inquirer.net/626866/dito-misses-p7-6-b-interest-payment",
+        "source": "Inquirer Business",
+        "published_at": "2026-12-17T02:30:00.000Z"
+      },
+      {
+        "id": "8c3f4b3d443b",
+        "title": "World Bank downgrades implementation progress of $512-million Philippine health project as loan disbursement lags",
+        "url": "https://mb.com.ph/article/10948869/business/banking-finance/world-bank-downgrades-implementation-progress-of-512-million-philippine-health-project-as-loan-disbursement-lags",
+        "source": "Manila Bulletin Business",
+        "published_at": "2026-12-16T11:21:00.000Z"
+      },
+      {
+        "id": "178917d20f42",
+        "title": "World Bank sees ‘meaningful progress’ in $300-million ‘Big One’ earthquake preparedness project, but building retrofitting yet to start",
+        "url": "https://mb.com.ph/article/10949053/business/banking-finance/world-bank-sees-meaningful-progress-in-300-million-big-one-earthquake-preparedness-project-but-building-retrofitting-yet-to-start",
+        "source": "Manila Bulletin Business",
+        "published_at": "2026-12-18T06:24:00.000Z"
+      }
+    ],
+    "entities": [
+      "private_bank",
+      "multilateral"
+    ],
+    "event_label": "Credit rules are moving onto the watchlist",
+    "compression_line": "The stories belong together as early banking-system signals, but the direction still needs confirmation.",
+    "priority_score": 44,
+    "editorial_bucket": "context_watch",
+    "cluster_type": "pattern",
+    "cluster_classification": "watch",
+    "supporting_story_ids": [
+      "8c3f4b3d443b",
+      "178917d20f42"
+    ]
+  }
+]

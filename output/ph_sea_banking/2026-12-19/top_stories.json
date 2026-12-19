@@ -1,0 +1,234 @@
+{
+  "top_stories": [
+    {
+      "title": "Foreign outflows hit local stocks ahead of expected BSP rate hike",
+      "source": "Manila Bulletin Business",
+      "date": "2026-12-16T11:04:00.000Z",
+      "summary": "Renewed foreign selling pulled the Philippine Stock Exchange index (PSEi) to its lowest finish in nearly three weeks on Wednesday, Dec. 16, as investors braced for the Bangko Sentral ng Pilipinas (BSP) rate decision and Senate impeachment verdict. The main index tumbled 82.04 points, or 1.46 percent, to settle at 5,...",
+      "tags": [
+        "banking_regulation",
+        "banking_falling",
+        "banking_system",
+        "banking_driver_policy",
+        "banking_regulator"
+      ],
+      "priority_score": 15.1,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "BSP caps 2026 with fresh rate hike to 5.75%",
+      "source": "Inquirer Business",
+      "date": "2026-12-18T02:30:00.000Z",
+      "summary": "MANILA, Philippines — The Bangko Sentral ng Pilipinas (BSP) finished 2026 with a fresh interest rate hike, citing the need for a “measured” tightening to prevent inflation from further spreading to other key consumer items. The Monetary Board, the top policymaking body of the BSP, voted to raise the overnight borrow...",
+      "tags": [
+        "banking_regulation",
+        "banking_tightening",
+        "banking_system",
+        "banking_driver_policy",
+        "banking_driver_market",
+        "banking_regulator"
+      ],
+      "priority_score": 13.8,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "BSP may be done raising rates, analysts say",
+      "source": "Inquirer Business",
+      "date": "2026-12-19T02:22:00.000Z",
+      "summary": "MANILA, Philippines — The Bangko Sentral ng Pilipinas (BSP) may be done raising interest rates, with analysts expecting the central bank to shift its focus toward supporting the sluggish economy. In a note, BMI, a unit of the Fitch Group, said last Thursday’s quarter-point rate hike could be the final move in the cu...",
+      "tags": [
+        "banking_regulation",
+        "banking_shifting",
+        "banking_system",
+        "banking_driver_policy",
+        "banking_driver_market",
+        "banking_driver_institution",
+        "banking_regulator"
+      ],
+      "priority_score": 13.55,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "Economists split on whether BSP is done raising rates",
+      "source": "Philstar Business",
+      "date": "2026-12-18T16:00:00.000Z",
+      "summary": "The Bangko Sentral ng Pilipinas (BSP) may have reached the end of its tightening cycle as inflation shows signs of peaking, although some economists see room for another rate hike early next year amid persistent price pressures.",
+      "tags": [
+        "banking_regulation",
+        "banking_tightening",
+        "banking_system",
+        "banking_driver_policy",
+        "banking_driver_market",
+        "banking_regulator"
+      ],
+      "priority_score": 12.8,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "Ramon Ang closes in on Semirara Island coal mine takeover",
+      "source": "Inquirer Business",
+      "date": "2026-12-18T02:26:00.000Z",
+      "summary": "MANILA, Philippines — Billionaire Ramon Ang’s consortium has emerged as the sole qualified bidder in the Philippine government’s contested coal mine auction, positioning the group to secure the Semirara coal operating contract even as an analyst warns of higher capital requirements and potential legal challenges. Un...",
+      "tags": [
+        "banking_regulation",
+        "banking_rising",
+        "banking_system",
+        "banking_driver_institution",
+        "banking_private_bank"
+      ],
+      "priority_score": 12.8,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "DOF works to bring climate funding",
+      "source": "Department of Finance",
+      "date": "2026-11-25T01:26:54.000Z",
+      "summary": "The Department of Finance (DOF) is beginning the implementation of the Third Readiness and Preparatory Support Programme for the Philippines (RPSP3), in partnership with the Global Green Growth Institute (GGGI), to bring in more global climate funding to the Philippines. Backed by a grant of approximately USD 6.78 m...",
+      "tags": [
+        "banking_funding",
+        "banking_regulation",
+        "banking_rising",
+        "banking_single_bank",
+        "banking_driver_policy",
+        "banking_regulator"
+      ],
+      "priority_score": 11.7,
+      "priority_reasons": [
+        "banking_secondary_movement",
+        "banking_policy_pressure",
+        "banking_deposit_funding_signal",
+        "banking_behavior_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "Asean bets on ‘network of networks’ to ease cross-border payment friction in 2027",
+      "source": "The Business Times Banking",
+      "date": "2026-12-18T02:22:58.000Z",
+      "summary": "Central banks are connecting national instant-payment schemes through a single multilateral hub",
+      "tags": [
+        "banking_regulation",
+        "banking_system",
+        "banking_driver_policy",
+        "banking_driver_institution",
+        "banking_driver_regional",
+        "banking_regulator"
+      ],
+      "priority_score": 11.05,
+      "priority_reasons": [
+        "banking_weak_cluster_signal",
+        "banking_policy_pressure",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because policy pressure can change how banks lend, preserve liquidity, price risk, or compete for deposits."
+    },
+    {
+      "title": "DITO misses P7.6-B interest payment",
+      "source": "Inquirer Business",
+      "date": "2026-12-17T02:30:00.000Z",
+      "summary": "MANILA, Philippines — DITO Telecommunity Corp. disclosed on Wednesday that it missed roughly P7.6 billion in scheduled loan interest payments, compounding financial pressures on the Philippines’ third telecommunications operator, which has yet to reach profitability. In a disclosure to the Philippine Stock Exchange,...",
+      "tags": [
+        "banking_lending",
+        "banking_digital_shift",
+        "banking_single_bank",
+        "banking_driver_institution",
+        "banking_private_bank"
+      ],
+      "priority_score": 10.55,
+      "priority_reasons": [
+        "banking_weak_cluster_signal",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This surfaced because it carries a concrete banking-system signal rather than generic finance noise."
+    }
+  ],
+  "secondary_signals": [
+    {
+      "title": "World Bank downgrades implementation progress of $512-million Philippine health project as loan disbursement lags",
+      "source": "Manila Bulletin Business",
+      "date": "2026-12-16T11:21:00.000Z",
+      "summary": "The World Bank has further downgraded the implementation progress of its loan-funded project aimed at strengthening the Philippine health system, with only 2.4 percent of the over half-a-billion-dollar financing disbursed despite nearly a third of the project’s implementation period having elapsed. In an implementat...",
+      "tags": [
+        "banking_lending",
+        "banking_single_bank",
+        "banking_driver_institution",
+        "banking_multilateral"
+      ],
+      "priority_score": 9.6,
+      "priority_reasons": [
+        "banking_weak_cluster_signal",
+        "editorial_source_confirmation"
+      ],
+      "note": "Weak but relevant banking signal retained because it may cluster into a larger pattern."
+    },
+    {
+      "title": "World Bank sees ‘meaningful progress’ in $300-million ‘Big One’ earthquake preparedness project, but building retrofitting yet to start",
+      "source": "Manila Bulletin Business",
+      "date": "2026-12-18T06:24:00.000Z",
+      "summary": "The World Bank has reported “meaningful progress” in the implementation of its long-delayed $300-million loan-funded project aimed at protecting Metro Manila from a potentially devastating “The Big One” earthquake, although actual construction works have yet to commence and less than a fourth of the financing has be...",
+      "tags": [
+        "banking_lending",
+        "banking_single_bank",
+        "banking_driver_institution",
+        "banking_multilateral"
+      ],
+      "priority_score": 9.05,
+      "priority_reasons": [
+        "banking_weak_cluster_signal",
+        "editorial_source_confirmation"
+      ],
+      "note": "Weak but relevant banking signal retained because it may cluster into a larger pattern."
+    },
+    {
+      "title": "MariBank beefs up security features",
+      "source": "Philstar Business",
+      "date": "2026-12-18T16:00:00.000Z",
+      "summary": "MariBank Philippines is strengthening its preventive security measures amid the growing prevalence of financial scams, with more customers turning to digital banking safeguards to protect their savings.",
+      "tags": [
+        "banking_deposits",
+        "banking_digital_shift",
+        "banking_single_bank",
+        "banking_driver_institution",
+        "banking_private_bank"
+      ],
+      "priority_score": 8.3,
+      "priority_reasons": [
+        "banking_weak_cluster_signal",
+        "banking_deposit_funding_signal",
+        "editorial_source_confirmation"
+      ],
+      "note": "Weak but relevant banking signal retained because it may cluster into a larger pattern."
+    }
+  ]
+}

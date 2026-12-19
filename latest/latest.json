@@ -14,8 +14,8 @@
   "ph_sea_banking": {
     "beat_name": "Philippine / SEA Banking",
     "latest_packet": "latest/ph_sea_banking.md",
-    "archived_packet": "output/ph_sea_banking/2026-12-13/weekly_editorial_packet.md",
-    "updated_at": "2026-12-13T01:36:50.501Z"
+    "archived_packet": "output/ph_sea_banking/2026-12-19/weekly_editorial_packet.md",
+    "updated_at": "2026-12-19T15:13:30.424Z"
   },
   "ph_sea_energy": {
     "beat_name": "Philippine / SEA Energy",

@@ -1,0 +1,43 @@
+[
+  {
+    "theme_id": "credit_tightening",
+    "theme_label": "Credit tightening is emerging",
+    "theme_summary": "Banks and regulators are giving more attention to loan terms, borrower capacity, and credit discipline than to simple volume growth.",
+    "story_count": 2,
+    "cluster_ids": [
+      "banking_002"
+    ],
+    "story_ids": [
+      "fb73f3f87c12",
+      "ca8da8ef4ffb"
+    ],
+    "associated_stories": [
+      {
+        "id": "fb73f3f87c12",
+        "title": "BSP caps 2026 with fresh rate hike to 5.75%",
+        "url": "https://business.inquirer.net/626987/bsp-caps-2026-with-fresh-rate-hike-to-5-75",
+        "source": "Inquirer Business",
+        "published_at": "2026-12-18T02:30:00.000Z"
+      },
+      {
+        "id": "ca8da8ef4ffb",
+        "title": "Economists split on whether BSP is done raising rates",
+        "url": "https://www.philstar.com/business/2026/12/19/2577718/economists-split-whether-bsp-done-raising-rates",
+        "source": "Philstar Business",
+        "published_at": "2026-12-18T16:00:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "policy_regulatory_move"
+    ],
+    "dominant_angle_signals": [
+      "credit behavior tightening",
+      "regulatory pressure shaping bank behavior"
+    ],
+    "top_story_refs": [
+      "fb73f3f87c12",
+      "ca8da8ef4ffb"
+    ],
+    "theme_type": "secondary"
+  }
+]
