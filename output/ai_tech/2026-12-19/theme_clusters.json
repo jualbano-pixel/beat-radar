@@ -1,0 +1,343 @@
+[
+  {
+    "theme_id": "enterprise_technology",
+    "theme_label": "enterprise technology adoption",
+    "theme_summary": "enterprise technology adoption is the shared editorial thread across 10 related stories. The strongest signal is enterprise adoption pressure rising.",
+    "story_count": 10,
+    "cluster_ids": [],
+    "story_ids": [
+      "c313636d78f2",
+      "f7ec9d0a1fcb",
+      "ffc224c7ecdc",
+      "b84023d58669",
+      "8021fadc0c48",
+      "27d2d00f9dcd",
+      "816d3da14b86",
+      "da6a284ef60f",
+      "297804c941d4",
+      "7dd96501f27b"
+    ],
+    "associated_stories": [
+      {
+        "id": "b84023d58669",
+        "title": "Huawei Cloud deepens ecosystem collaboration in Asia Pacific to build an open agentic cloud",
+        "url": "https://e27.co/huawei-cloud-deepens-ecosystem-collaboration-in-asia-pacific-to-build-an-open-agentic-cloud-at-inspire-apac-2026-20261211",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-11T08:00:22.000Z"
+      },
+      {
+        "id": "27d2d00f9dcd",
+        "title": "AI Mode now writes your customer’s shortlist. Here is the part you control",
+        "url": "https://e27.co/ai-mode-now-writes-your-customers-shortlist-here-is-the-part-you-control-20261202",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-11T02:00:20.000Z"
+      },
+      {
+        "id": "816d3da14b86",
+        "title": "From Cantonese to the rest of Asia: Votee AI takes its language playbook to Southeast Asia",
+        "url": "https://e27.co/from-cantonese-to-the-rest-of-asia-votee-ai-takes-its-language-playbook-to-southeast-asia-20261210",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-10T07:58:41.000Z"
+      },
+      {
+        "id": "da6a284ef60f",
+        "title": "Enterprises trust AI to assist. Only one in 10 lets it act alone",
+        "url": "https://e27.co/enterprises-trust-ai-to-assist-only-one-in-10-lets-it-act-alone-20261210",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-10T04:55:37.000Z"
+      },
+      {
+        "id": "7dd96501f27b",
+        "title": "Expanding AI access for California’s public servants",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "source": "OpenAI Blog",
+        "published_at": "2026-12-04T16:00:00.000Z"
+      },
+      {
+        "id": "c313636d78f2",
+        "title": "Five technology trends to expect in 2027",
+        "url": "https://technology.inquirer.net/151102/five-technology-trends-to-expect-in-2027",
+        "source": "Inquirer Tech",
+        "published_at": "2026-12-15T14:34:33.000Z"
+      },
+      {
+        "id": "f7ec9d0a1fcb",
+        "title": "What AI changed for a business with no developer and no marketing team",
+        "url": "https://e27.co/what-ai-changed-for-a-business-with-no-developer-and-no-marketing-team-20261202",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-14T04:00:35.000Z"
+      },
+      {
+        "id": "ffc224c7ecdc",
+        "title": "“Confidently wrong”: What SEA founders learnt after handing their businesses to AI agents",
+        "url": "https://e27.co/confidently-wrong-what-sea-founders-learnt-after-handing-their-businesses-to-ai-agents-20261209",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-14T01:00:44.000Z"
+      },
+      {
+        "id": "8021fadc0c48",
+        "title": "From Singapore to Africa: What it really takes to scale workplace safety AI",
+        "url": "https://e27.co/from-singapore-to-africa-what-it-really-takes-to-scale-workplace-safety-ai-20261202",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-11T03:00:09.000Z"
+      },
+      {
+        "id": "297804c941d4",
+        "title": "AI use is accelerating. So is the gap between companies.",
+        "url": "https://openai.com/index/enterprise-ai-in-2027",
+        "source": "OpenAI Blog",
+        "published_at": "2026-12-15T06:00:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "developing_pattern",
+      "policy_regulatory_move",
+      "market_signal"
+    ],
+    "dominant_angle_signals": [
+      "enterprise adoption pressure rising",
+      "narrative outrunning reality",
+      "safety pressure building"
+    ],
+    "top_story_refs": [
+      "b84023d58669",
+      "27d2d00f9dcd",
+      "816d3da14b86"
+    ]
+  },
+  {
+    "theme_id": "data_centers_infrastructure",
+    "theme_label": "data centers and digital infrastructure",
+    "theme_summary": "data centers and digital infrastructure is the shared editorial thread across 6 related stories. The strongest signal is infrastructure lag visible.",
+    "story_count": 6,
+    "cluster_ids": [],
+    "story_ids": [
+      "eec64306180e",
+      "cc6a501dd85e",
+      "d02af238cf72",
+      "2164cef483e7",
+      "aa3ea7c82288",
+      "a9e79e8ade0e"
+    ],
+    "associated_stories": [
+      {
+        "id": "d02af238cf72",
+        "title": "Sea is building the data centre its CEO said it didn’t need",
+        "url": "https://e27.co/sea-is-building-the-data-centre-its-ceo-said-it-didnt-need-20261211",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-11T08:52:00.000Z"
+      },
+      {
+        "id": "cc6a501dd85e",
+        "title": "Political tensions beyond Sara Duterte’s conviction may cloud investor confidence",
+        "url": "https://malaya.com.ph/business/business-news/political-tensions-beyond-sara-dutertes-conviction-may-cloud-investor-confidence",
+        "source": "Malaya Business AI/Tech",
+        "published_at": "2026-12-19T06:56:50.000Z"
+      },
+      {
+        "id": "2164cef483e7",
+        "title": "The AI race will hit a power wall before it hits a chip wall, says DigitalBridge’s Ganzi",
+        "url": "https://e27.co/the-ai-race-will-hit-a-power-wall-before-it-hits-a-chip-wall-says-digitalbridges-ganzi-20261210",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-10T04:26:14.000Z"
+      },
+      {
+        "id": "aa3ea7c82288",
+        "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+        "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+        "source": "TechCrunch AI",
+        "published_at": "2026-12-17T17:42:57.000Z"
+      },
+      {
+        "id": "a9e79e8ade0e",
+        "title": "PerfectTed is making AI everyone’s advantage",
+        "url": "https://openai.com/business/customer-stories/perfectted",
+        "source": "OpenAI Blog",
+        "published_at": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "id": "eec64306180e",
+        "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+        "url": "https://bworldonline.com/technology/2026/12/18/802253/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say",
+        "source": "BusinessWorld AI/Tech",
+        "published_at": "2026-12-18T08:43:22.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "watchlist_signal",
+      "execution_consequence"
+    ],
+    "dominant_angle_signals": [
+      "infrastructure lag visible",
+      "supply risk rising",
+      "execution gap showing"
+    ],
+    "top_story_refs": [
+      "d02af238cf72",
+      "cc6a501dd85e",
+      "2164cef483e7"
+    ]
+  },
+  {
+    "theme_id": "cybersecurity_resilience",
+    "theme_label": "cybersecurity and resilience",
+    "theme_summary": "cybersecurity and resilience is the shared editorial thread across 5 related stories. The strongest signal is safety pressure building.",
+    "story_count": 5,
+    "cluster_ids": [],
+    "story_ids": [
+      "36b8d5b73e0a",
+      "c6f4fbc9edad",
+      "7ce48a5f3fa3",
+      "85912af6539d",
+      "ebba7d7b1d91"
+    ],
+    "associated_stories": [
+      {
+        "id": "36b8d5b73e0a",
+        "title": "The hidden risk beneath Asean’s digital infrastructure",
+        "url": "https://business.inquirer.net/627382/the-hidden-risk-beneath-aseans-digital-infrastructure",
+        "source": "Inquirer Business AI/Tech",
+        "published_at": "2026-12-20T02:02:00.000Z"
+      },
+      {
+        "id": "7ce48a5f3fa3",
+        "title": "You know you need cybersecurity help. CyberSG Atlas helps you work out what to look for",
+        "url": "https://e27.co/you-know-you-need-cybersecurity-help-cybersg-atlas-helps-you-work-out-what-to-look-for-20261218",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-18T03:04:09.000Z"
+      },
+      {
+        "id": "c6f4fbc9edad",
+        "title": "A primer on post-quantum security",
+        "url": "https://technology.inquirer.net/151039/a-primer-on-post-quantum-security",
+        "source": "Inquirer Tech",
+        "published_at": "2026-12-13T11:54:51.000Z"
+      },
+      {
+        "id": "85912af6539d",
+        "title": "Why more data is stifling Southeast Asia’s marketers (and how to pivot)",
+        "url": "https://e27.co/why-more-data-is-stifling-southeast-asias-marketers-and-how-to-pivot-20261215",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-17T01:00:39.000Z"
+      },
+      {
+        "id": "ebba7d7b1d91",
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+        "source": "Google AI Blog",
+        "published_at": "2026-12-16T16:00:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "policy_regulatory_move",
+      "local_business_relevance"
+    ],
+    "dominant_angle_signals": [
+      "safety pressure building",
+      "cyber risk affecting operations",
+      "enterprise adoption pressure rising"
+    ],
+    "top_story_refs": [
+      "36b8d5b73e0a",
+      "7ce48a5f3fa3",
+      "c6f4fbc9edad"
+    ]
+  },
+  {
+    "theme_id": "technology_investment",
+    "theme_label": "technology investment and startups",
+    "theme_summary": "technology investment and startups is the shared editorial thread across 4 related stories. The strongest signal is investment caution showing.",
+    "story_count": 4,
+    "cluster_ids": [],
+    "story_ids": [
+      "f0967295c756",
+      "9378e7d46860",
+      "09ccafd91939",
+      "96b1350b7994"
+    ],
+    "associated_stories": [
+      {
+        "id": "f0967295c756",
+        "title": "Born in Vietnam, incorporated elsewhere: Why startups move their holding companies offshore",
+        "url": "https://e27.co/born-in-vietnam-incorporated-elsewhere-why-startups-move-their-holding-companies-offshore-20261202",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-18T01:00:52.000Z"
+      },
+      {
+        "id": "9378e7d46860",
+        "title": "2026 at e27: The year Southeast Asia’s tech ecosystem got honest",
+        "url": "https://e27.co/2026-at-e27-the-year-southeast-asias-tech-ecosystem-got-honest-20261216",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-16T06:36:44.000Z"
+      },
+      {
+        "id": "09ccafd91939",
+        "title": "My own AI caught my startup padding its signals, and most AI products are doing the same",
+        "url": "https://e27.co/my-own-ai-caught-my-startup-padding-its-signals-and-most-ai-products-are-doing-the-same-20261215",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-16T01:00:31.000Z"
+      },
+      {
+        "id": "96b1350b7994",
+        "title": "Asian startups going global are checking their AI visibility in the wrong language",
+        "url": "https://e27.co/asian-startups-going-global-are-checking-their-ai-visibility-in-the-wrong-language-20261202",
+        "source": "e27 SEA Tech",
+        "published_at": "2026-12-11T04:00:55.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "policy_regulatory_move",
+      "watchlist_signal",
+      "industry_repositioning"
+    ],
+    "dominant_angle_signals": [
+      "investment caution showing",
+      "narrative outrunning reality",
+      "developer workflow changing"
+    ],
+    "top_story_refs": [
+      "f0967295c756",
+      "9378e7d46860",
+      "09ccafd91939"
+    ]
+  },
+  {
+    "theme_id": "consumer_technology_shift",
+    "theme_label": "consumer technology shift",
+    "theme_summary": "consumer technology shift is the shared editorial thread across 2 related stories. The strongest signal is consumer technology behavior shifting.",
+    "story_count": 2,
+    "cluster_ids": [],
+    "story_ids": [
+      "8feef1a3bdc7",
+      "61c572682c63"
+    ],
+    "associated_stories": [
+      {
+        "id": "61c572682c63",
+        "title": "TCL’s NXTPAPER smartphones are now officially available in the Philippines",
+        "url": "https://technology.inquirer.net/150698/tcls-nxtpaper-smartphones-are-now-officially-available-in-the-philippines",
+        "source": "Inquirer Tech",
+        "published_at": "2026-11-30T12:33:09.000Z"
+      },
+      {
+        "id": "8feef1a3bdc7",
+        "title": "Filipino siblings’ disaster tech for hearing impaired wins int’l award",
+        "url": "https://technology.inquirer.net/150779/filipino-siblings-disaster-tech-for-hearing-impaired-wins-intl-award",
+        "source": "Inquirer Tech",
+        "published_at": "2026-12-02T11:07:48.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "watchlist_signal",
+      "local_business_relevance"
+    ],
+    "dominant_angle_signals": [
+      "consumer technology behavior shifting",
+      "local operators exposed"
+    ],
+    "top_story_refs": [
+      "61c572682c63",
+      "8feef1a3bdc7"
+    ]
+  }
+]

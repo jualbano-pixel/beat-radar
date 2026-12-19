@@ -1,0 +1,73 @@
+[
+  {
+    "cluster_id": "energy_001",
+    "cluster_kind": "same_event",
+    "lead_story_id": "5a28a703602a",
+    "story_count": 2,
+    "story_ids": [
+      "5a28a703602a",
+      "810862486c50"
+    ],
+    "story_titles": [
+      "Diesel prices seen falling up to P3.20 per liter Tuesday",
+      "Bigger diesel rollbacks seen next week"
+    ],
+    "associated_stories": [
+      {
+        "id": "5a28a703602a",
+        "title": "Diesel prices seen falling up to P3.20 per liter Tuesday",
+        "url": "https://malaya.com.ph/business/business-news/diesel-prices-seen-falling-up-to-p3-20-per-liter-tuesday",
+        "source": "Malaya Business",
+        "published_at": "2026-12-19T06:39:33.000Z"
+      },
+      {
+        "id": "810862486c50",
+        "title": "Bigger diesel rollbacks seen next week",
+        "url": "https://business.inquirer.net/627084/bigger-diesel-rollbacks-seen-next-week",
+        "source": "Inquirer Business Energy",
+        "published_at": "2026-12-18T11:18:30.000Z"
+      }
+    ],
+    "entities": [],
+    "event_label": "Fuel price movement",
+    "compression_line": "Fuel prices are moving through pump-price signals, changing the near-term cost read for consumers and fuel-sensitive sectors.",
+    "priority_score": 20,
+    "editorial_bucket": "background",
+    "cluster_type": "pattern",
+    "cluster_classification": "primary",
+    "supporting_story_ids": [
+      "810862486c50"
+    ],
+    "primary_theme_id": "energy_fuel_prices_easing",
+    "primary_theme_label": "Fuel prices are easing through rollbacks"
+  },
+  {
+    "cluster_id": "energy_002",
+    "cluster_kind": "same_event",
+    "lead_story_id": "77db5eb2fca4",
+    "story_count": 1,
+    "story_ids": [
+      "77db5eb2fca4"
+    ],
+    "story_titles": [
+      "NGCP seeks regulators’ go signal for ‘Project Airbag’"
+    ],
+    "associated_stories": [
+      {
+        "id": "77db5eb2fca4",
+        "title": "NGCP seeks regulators’ go signal for ‘Project Airbag’",
+        "url": "https://business.inquirer.net/626986/ngcp-seeks-regulators-go-signal-for-project-airbag",
+        "source": "Inquirer Business Energy",
+        "published_at": "2026-12-18T02:22:00.000Z"
+      }
+    ],
+    "entities": [],
+    "event_label": "Project execution and infrastructure progress",
+    "compression_line": "Infrastructure execution is moving through rehabilitation, EPC, commissioning, or delivery steps that affect system capability.",
+    "priority_score": 20,
+    "editorial_bucket": "background",
+    "cluster_type": "event",
+    "cluster_classification": "watch",
+    "supporting_story_ids": []
+  }
+]

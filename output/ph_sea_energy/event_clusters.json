@@ -2,173 +2,69 @@
   {
     "cluster_id": "energy_001",
     "cluster_kind": "same_event",
-    "lead_story_id": "5d8f3803f02d",
-    "story_count": 4,
-    "story_ids": [
-      "5d8f3803f02d",
-      "54fa7e065fd4",
-      "fdf85d6e9e0a",
-      "fdf85d6e9e0a"
-    ],
-    "story_titles": [
-      "Meralco bills rise again in December",
-      "Meralco to hike rates in December, for 3rd straight month",
-      "Meralco power rates to rise by nearly 4 centavos per kWh in December",
-      "Meralco power rates to rise by nearly 4 centavos per kWh in December"
-    ],
-    "associated_stories": [
-      {
-        "id": "5d8f3803f02d",
-        "title": "Meralco bills rise again in December",
-        "url": "https://business.inquirer.net/625921/meralco-bills-rise-again-in-december",
-        "source": "Inquirer Business Energy",
-        "published_at": "2026-12-11T14:18:38.000Z"
-      },
-      {
-        "id": "54fa7e065fd4",
-        "title": "Meralco to hike rates in December, for 3rd straight month",
-        "url": "https://business.inquirer.net/626187/meralco-to-hike-rates-in-december-for-3rd-straight-month",
-        "source": "Inquirer Business Energy",
-        "published_at": "2026-12-12T05:40:00.000Z"
-      },
-      {
-        "id": "fdf85d6e9e0a",
-        "title": "Meralco power rates to rise by nearly 4 centavos per kWh in December",
-        "url": "https://bworldonline.com/top-stories/2026/12/11/800339/meralco-power-rates-to-rise-by-nearly-4-centavos-per-kwh-in-december",
-        "source": "BusinessWorld Energy",
-        "published_at": "2026-12-11T06:27:17.000Z"
-      },
-      {
-        "id": "fdf85d6e9e0a",
-        "title": "Meralco power rates to rise by nearly 4 centavos per kWh in December",
-        "url": "https://bworldonline.com/top-stories/2026/12/11/800339/meralco-power-rates-to-rise-by-nearly-4-centavos-per-kwh-in-december",
-        "source": "BusinessWorld Energy",
-        "published_at": "2026-12-11T06:27:17.000Z"
-      }
-    ],
-    "entities": [],
-    "event_label": "Electricity rate, tariff, or recovery movement",
-    "compression_line": "Electricity cost recovery or tariff signals are moving through the regulated price chain rather than appearing as isolated company news.",
-    "priority_score": 48,
-    "editorial_bucket": "context_watch",
-    "cluster_type": "pattern",
-    "cluster_classification": "primary",
-    "supporting_story_ids": [
-      "54fa7e065fd4",
-      "fdf85d6e9e0a",
-      "fdf85d6e9e0a"
-    ],
-    "primary_theme_id": "energy_power_costs_moving_through_recovery",
-    "primary_theme_label": "Electricity costs are moving through rates and recovery"
-  },
-  {
-    "cluster_id": "energy_002",
-    "cluster_kind": "same_event",
-    "lead_story_id": "d526d9c287f1",
+    "lead_story_id": "5a28a703602a",
     "story_count": 2,
     "story_ids": [
-      "d526d9c287f1",
-      "1036c4b2c517"
+      "5a28a703602a",
+      "810862486c50"
     ],
     "story_titles": [
-      "Japan helps boost finfish, abalone production in Tawi-Tawi",
-      "Meralco subsidiary primed to win in power supply auction"
+      "Diesel prices seen falling up to P3.20 per liter Tuesday",
+      "Bigger diesel rollbacks seen next week"
     ],
     "associated_stories": [
       {
-        "id": "d526d9c287f1",
-        "title": "Japan helps boost finfish, abalone production in Tawi-Tawi",
-        "url": "https://www.philstar.com/agriculture/2026/12/12/2576390/japan-helps-boost-finfish-abalone-production-tawi-tawi",
-        "source": "Philippine Star Business Energy",
-        "published_at": "2026-12-12T09:39:00.000Z"
+        "id": "5a28a703602a",
+        "title": "Diesel prices seen falling up to P3.20 per liter Tuesday",
+        "url": "https://malaya.com.ph/business/business-news/diesel-prices-seen-falling-up-to-p3-20-per-liter-tuesday",
+        "source": "Malaya Business",
+        "published_at": "2026-12-19T06:39:33.000Z"
       },
       {
-        "id": "1036c4b2c517",
-        "title": "Meralco subsidiary primed to win in power supply auction",
-        "url": "https://business.inquirer.net/625793/meralco-subsidiary-primed-to-win-in-power-supply-auction",
+        "id": "810862486c50",
+        "title": "Bigger diesel rollbacks seen next week",
+        "url": "https://business.inquirer.net/627084/bigger-diesel-rollbacks-seen-next-week",
         "source": "Inquirer Business Energy",
-        "published_at": "2026-12-11T02:14:00.000Z"
-      }
-    ],
-    "entities": [],
-    "event_label": "Project execution and infrastructure progress",
-    "compression_line": "Infrastructure execution is moving through rehabilitation, EPC, commissioning, or delivery steps that affect system capability.",
-    "priority_score": 40,
-    "editorial_bucket": "context_watch",
-    "cluster_type": "pattern",
-    "cluster_classification": "secondary",
-    "supporting_story_ids": [
-      "1036c4b2c517"
-    ],
-    "primary_theme_id": "energy_infrastructure_execution_advancing",
-    "primary_theme_label": "Energy infrastructure execution is advancing"
-  },
-  {
-    "cluster_id": "energy_003",
-    "cluster_kind": "same_event",
-    "lead_story_id": "30b8c6163b2e",
-    "story_count": 2,
-    "story_ids": [
-      "30b8c6163b2e",
-      "f1fc1094f372"
-    ],
-    "story_titles": [
-      "Diesel set for up to P3.50 rollback next week",
-      "Diesel on track for new rollback Dec. 15"
-    ],
-    "associated_stories": [
-      {
-        "id": "30b8c6163b2e",
-        "title": "Diesel set for up to P3.50 rollback next week",
-        "url": "https://business.inquirer.net/625868/diesel-set-for-up-to-p3-50-rollback-next-week",
-        "source": "Inquirer Business Energy",
-        "published_at": "2026-12-11T10:13:39.000Z"
-      },
-      {
-        "id": "f1fc1094f372",
-        "title": "Diesel on track for new rollback Dec. 15",
-        "url": "https://business.inquirer.net/626195/diesel-on-track-for-new-rollback-dec-15",
-        "source": "Inquirer Business Energy",
-        "published_at": "2026-12-12T05:48:00.000Z"
+        "published_at": "2026-12-18T11:18:30.000Z"
       }
     ],
     "entities": [],
     "event_label": "Fuel price movement",
     "compression_line": "Fuel prices are moving through pump-price signals, changing the near-term cost read for consumers and fuel-sensitive sectors.",
-    "priority_score": 32,
-    "editorial_bucket": "context_watch",
+    "priority_score": 20,
+    "editorial_bucket": "background",
     "cluster_type": "pattern",
     "cluster_classification": "primary",
     "supporting_story_ids": [
-      "f1fc1094f372"
+      "810862486c50"
     ],
     "primary_theme_id": "energy_fuel_prices_easing",
     "primary_theme_label": "Fuel prices are easing through rollbacks"
   },
   {
-    "cluster_id": "energy_004",
+    "cluster_id": "energy_002",
     "cluster_kind": "same_event",
-    "lead_story_id": "822a27bf66b2",
+    "lead_story_id": "77db5eb2fca4",
     "story_count": 1,
     "story_ids": [
-      "822a27bf66b2"
+      "77db5eb2fca4"
     ],
     "story_titles": [
-      "Diesel seen down P3.50 per liter, gasoline up slightly on Dec. 15"
+      "NGCP seeks regulators’ go signal for ‘Project Airbag’"
     ],
     "associated_stories": [
       {
-        "id": "822a27bf66b2",
-        "title": "Diesel seen down P3.50 per liter, gasoline up slightly on Dec. 15",
-        "url": "https://malaya.com.ph/business/business-news/diesel-seen-down-p3-50-per-liter-gasoline-up-slightly-on-dec-15",
-        "source": "Malaya Business",
-        "published_at": "2026-12-12T07:15:00.000Z"
+        "id": "77db5eb2fca4",
+        "title": "NGCP seeks regulators’ go signal for ‘Project Airbag’",
+        "url": "https://business.inquirer.net/626986/ngcp-seeks-regulators-go-signal-for-project-airbag",
+        "source": "Inquirer Business Energy",
+        "published_at": "2026-12-18T02:22:00.000Z"
       }
     ],
     "entities": [],
-    "event_label": "External shock transmitting locally",
-    "compression_line": "External fuel, commodity, or geopolitical pressure is transmitting into local Energy cost, supply, or generation behavior.",
-    "priority_score": 24,
+    "event_label": "Project execution and infrastructure progress",
+    "compression_line": "Infrastructure execution is moving through rehabilitation, EPC, commissioning, or delivery steps that affect system capability.",
+    "priority_score": 20,
     "editorial_bucket": "background",
     "cluster_type": "event",
     "cluster_classification": "watch",

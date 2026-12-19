@@ -1,0 +1,412 @@
+{
+  "top_stories": [
+    {
+      "title": "The hidden risk beneath Asean’s digital infrastructure",
+      "source": "Inquirer Business AI/Tech",
+      "date": "2026-12-20T02:02:00.000Z",
+      "summary": "MANILA, Philippines — In August 2026, an IBM study reported that the average cost of a data breach in Southeast Asia climbed to a record US$4.12 million—a figure that barely captures the real financial damage facing regional enterprises. For chief executives, lenders and institutional investors, that headline figure...",
+      "tags": [
+        "cybersecurity"
+      ],
+      "priority_score": 21.3,
+      "priority_reasons": [
+        "reported_or_regulatory_development",
+        "systemic_importance",
+        "cybersecurity_or_resilience_signal",
+        "safety_or_governance",
+        "enterprise_scale_signal",
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This belongs in the top group because it is a reported or official development with consequences beyond vendor positioning."
+    },
+    {
+      "title": "You know you need cybersecurity help. CyberSG Atlas helps you work out what to look for",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-18T03:04:09.000Z",
+      "summary": "Most business owners can describe their cybersecurity worry in a sentence. Staff are getting emails asking for urgent payments. Client records sit on a handful of laptops. What they usually cannot do is turn that worry into the right product category or provider to search for. That gap is what the CyberSG Talent, In...",
+      "tags": [
+        "cybersecurity",
+        "enterprise_tech",
+        "consumer_tech_shift"
+      ],
+      "priority_score": 17.3,
+      "priority_reasons": [
+        "policy_shift",
+        "material_technology_effect",
+        "cybersecurity_or_resilience_signal",
+        "safety_or_governance",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because cybersecurity pressure can quickly change operating risk, compliance expectations, and public trust."
+    },
+    {
+      "title": "Huawei Cloud deepens ecosystem collaboration in Asia Pacific to build an open agentic cloud",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-11T08:00:22.000Z",
+      "summary": "Huawei Cloud INSPIRE APAC 2026 concluded on December 10, 2026, in Singapore. At the event, Huawei Cloud launched a suite of enterprise-grade agent platforms and products for the APAC market, and teamed up with regional customers and partners to kick off the Huawei Cloud AgentArts Co-Innovation Program and the Huawei...",
+      "tags": [
+        "ai_automation",
+        "enterprise_tech",
+        "startups_vc"
+      ],
+      "priority_score": 15.7,
+      "priority_reasons": [
+        "reported_material_development",
+        "infrastructure_move",
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "broad_ecosystem_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This belongs in the top group because its effects reach across multiple parts of the technology ecosystem, such as businesses, governments, infrastructure operators, consumers, or regulators."
+    },
+    {
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "source": "TechCrunch AI",
+      "date": "2026-12-17T17:42:57.000Z",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "tags": [
+        "tech_infrastructure"
+      ],
+      "priority_score": 12.6,
+      "priority_reasons": [
+        "reported_or_regulatory_development",
+        "infrastructure_move",
+        "policy_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This belongs in the top group because it is a reported or official development with consequences beyond vendor positioning."
+    },
+    {
+      "title": "What AI changed for a business with no developer and no marketing team",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-14T04:00:35.000Z",
+      "summary": "For years, every small change to my business website meant a message to a freelancer, a wait and another bill. A new class, a new price, a fixed typo. I also paid US$500 a month for an SEO service that sent me advice I could have found on Google myself. A quick note on who […] The post What AI changed for a business...",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 11.4,
+      "priority_reasons": [
+        "model_or_platform_change",
+        "policy_shift",
+        "enterprise_scale_signal",
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because it changes how more than one important group can build, buy, deploy, secure, or govern technology."
+    },
+    {
+      "title": "Sea is building the data centre its CEO said it didn’t need",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-11T08:52:00.000Z",
+      "summary": "A month ago, Forrest Li told investors that Sea would not pour money into concrete. On the group’s third-quarter earnings call, he said Sea Cloud would lean on partners and customer prepayments to fund its computing gear, and would build dedicated capacity only when customers made firm commitments. On Thursday, Sea...",
+      "tags": [
+        "general_ai_tech"
+      ],
+      "priority_score": 10.2,
+      "priority_reasons": [
+        "reported_or_regulatory_development",
+        "infrastructure_move",
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This belongs in the top group because it is a reported or official development with consequences beyond vendor positioning."
+    },
+    {
+      "title": "AI Mode now writes your customer’s shortlist. Here is the part you control",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-11T02:00:20.000Z",
+      "summary": "Google’s conversational search is live in Singapore and Hong Kong. It brings the shortlist habit of ChatGPT and Perplexity into the search box most customers already use, and a business owner controls less of it than the SEO trade likes to say, but far more than nothing. For as long as most of us have […] The post A...",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 9.7,
+      "priority_reasons": [
+        "reported_material_development",
+        "model_or_platform_change",
+        "enterprise_scale_signal",
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This matters because it is a concrete development in infrastructure, deployment, market behavior, or investment rather than vendor commentary."
+    },
+    {
+      "title": "Born in Vietnam, incorporated elsewhere: Why startups move their holding companies offshore",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-18T01:00:52.000Z",
+      "summary": "A startup can be built in Vietnam, staffed in Vietnam, and sell to customers around the world yet its parent company may be incorporated in Singapore, Cayman Islands or another jurisdiction. This structure has become familiar in Vietnam’s venture ecosystem, raising an important question: why do founders move their c...",
+      "tags": [
+        "startups_vc"
+      ],
+      "priority_score": 9.6,
+      "priority_reasons": [
+        "reported_or_regulatory_development",
+        "policy_shift",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This belongs in the top group because it is a reported or official development with consequences beyond vendor positioning."
+    }
+  ],
+  "secondary_signals": [
+    {
+      "title": "Political tensions beyond Sara Duterte’s conviction may cloud investor confidence",
+      "source": "Malaya Business AI/Tech",
+      "date": "2026-12-19T06:56:50.000Z",
+      "summary": "Political uncertainty could keep weighing on investor confidence even after the conviction and removal of former Vice President Sara Duterte, as the 2028 elections and the 2027 national budget emerge as fresh flashpoints, financial analyst Astro del Castillo said. “The game of thrones will continue beyond impeachmen...",
+      "tags": [
+        "general_ai_tech"
+      ],
+      "priority_score": 9.3,
+      "priority_reasons": [
+        "reported_or_regulatory_development",
+        "infrastructure_move",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful as a reported or official development rather than vendor-authored positioning."
+    },
+    {
+      "title": "From Cantonese to the rest of Asia: Votee AI takes its language playbook to Southeast Asia",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-10T07:58:41.000Z",
+      "summary": "Hong Kong-based enterprise AI firm Votee AI has signed a memorandum of understanding (MoU) with AI Singapore (AISG) to explore building large language models (LLMs) for Southeast Asian languages. The deal pairs a startup best known for its Cantonese AI work with the state-backed programme behind SEA-LION, the region...",
+      "tags": [
+        "enterprise_tech",
+        "startups_vc"
+      ],
+      "priority_score": 8.7,
+      "priority_reasons": [
+        "reported_material_development",
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
+    },
+    {
+      "title": "Enterprises trust AI to assist. Only one in 10 lets it act alone",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-10T04:55:37.000Z",
+      "summary": "There is a polite fiction in most boardroom talk about AI agents: that autonomy is just around the corner. A new global study from Tata Consultancy Services (TCS) suggests that corner is a lot further away than the keynote slides imply. The study, TCS Enterprise AI Study: Intelligence that is Real, polled 1,333 seni...",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 8.7,
+      "priority_reasons": [
+        "reported_material_development",
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it points to a concrete development in infrastructure, deployment, market behavior, or investment."
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "source": "OpenAI Blog",
+      "date": "2026-12-04T16:00:00.000Z",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 8.7,
+      "priority_reasons": [
+        "vendor_announcement_supporting_signal",
+        "material_technology_effect",
+        "enterprise_scale_signal",
+        "broad_ecosystem_impact",
+        "editorial_source_confirmation",
+        "minor_or_routine"
+      ],
+      "note": "Useful because it has broad practical impact across the technology ecosystem."
+    },
+    {
+      "title": "The AI race will hit a power wall before it hits a chip wall, says DigitalBridge’s Ganzi",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-10T04:26:14.000Z",
+      "summary": "For two years, the AI arms race has been scored in chips and parameters. Ask the people paying for the data centres underneath it what will run out first, and they name neither. They name electricity. “We will run out of power. That is absolutely true,” said Marc Ganzi, CEO of DigitalBridge, at GITEX GLOBAL […] The...",
+      "tags": [
+        "tech_infrastructure"
+      ],
+      "priority_score": 8.2,
+      "priority_reasons": [
+        "reported_or_regulatory_development",
+        "infrastructure_move",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful as a reported or official development rather than vendor-authored positioning."
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "source": "OpenAI Blog",
+      "date": "2026-12-17T00:00:00.000Z",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "tags": [
+        "ai_automation",
+        "tech_infrastructure"
+      ],
+      "priority_score": 8.1,
+      "priority_reasons": [
+        "vendor_announcement_supporting_signal",
+        "model_or_platform_change",
+        "enterprise_scale_signal",
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it affects more than one important audience or buyer group."
+    },
+    {
+      "title": "Five technology trends to expect in 2027",
+      "source": "Inquirer Tech",
+      "date": "2026-12-15T14:34:33.000Z",
+      "summary": "MANILA, Philippines — The International Business Machines Corporation (IBM) has identified five technology trends expected to shape businesses in 2027, highlighting the growing need to manage artificial intelligence (AI) costs, strengthen security and prepare for emerging technologies. In its 2027 Technology Outlook...",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 6.9,
+      "priority_reasons": [
+        "safety_or_governance",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Shows practical adoption or rollout worth tracking."
+    },
+    {
+      "title": "From Singapore to Africa: What it really takes to scale workplace safety AI",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-11T03:00:09.000Z",
+      "summary": "Workplace safety AI is often evaluated on its detection capabilities. For industrial businesses operating across remote and complex sites, an equally important consideration is whether those capabilities can be scaled and sustained under actual working conditions. A mine cannot be relocated for better internet conne...",
+      "tags": [
+        "general_ai_tech"
+      ],
+      "priority_score": 6.2,
+      "priority_reasons": [
+        "safety_or_governance",
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Shows practical adoption or rollout worth tracking."
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "Google AI Blog",
+      "date": "2026-12-16T16:00:00.000Z",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "tags": [
+        "ai_automation",
+        "cybersecurity"
+      ],
+      "priority_score": 6.1,
+      "priority_reasons": [
+        "vendor_authored_context",
+        "policy_shift",
+        "material_technology_effect",
+        "cybersecurity_or_resilience_signal",
+        "safety_or_governance",
+        "editorial_source_confirmation",
+        "vendor_thought_leadership_demoted"
+      ],
+      "note": "Worth tracking for operating risk, compliance, or resilience implications."
+    },
+    {
+      "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+      "source": "BusinessWorld AI/Tech",
+      "date": "2026-12-18T08:43:22.000Z",
+      "summary": "CHINA’S Huawei Technologies aims to double the volume of AI chips it ships in 2027 to more than…",
+      "tags": [
+        "tech_infrastructure"
+      ],
+      "priority_score": 4.8,
+      "priority_reasons": [
+        "infrastructure_move",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful supporting editorial signal."
+    },
+    {
+      "title": "“Confidently wrong”: What SEA founders learnt after handing their businesses to AI agents",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-14T01:00:44.000Z",
+      "summary": "If 2025 was the year every founder put “AI-powered” on the pitch deck, 2026 was the year AI showed up on the org chart. We asked 25 founders across Southeast Asia a simple question. Which part of your business did you hand over to AI or AI agents this year? What worked, what broke and […] The post “Confidently wrong...",
+      "tags": [
+        "enterprise_tech"
+      ],
+      "priority_score": 4.4,
+      "priority_reasons": [
+        "enterprise_scale_signal",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Shows practical adoption or rollout worth tracking."
+    },
+    {
+      "title": "2026 at e27: The year Southeast Asia’s tech ecosystem got honest",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-16T06:36:44.000Z",
+      "summary": "2026 was not the year Southeast Asia’s tech ecosystem got easier. It was the year it got more honest. Capital came back, but mostly to a handful of companies. AI moved out of the pitch deck and into procurement. Founders, investors and governments spent the year asking a harder question than “what’s next?” They aske...",
+      "tags": [
+        "startups_vc"
+      ],
+      "priority_score": 3.6,
+      "priority_reasons": [
+        "material_technology_effect",
+        "practical_usability_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful supporting editorial signal."
+    },
+    {
+      "title": "A primer on post-quantum security",
+      "source": "Inquirer Tech",
+      "date": "2026-12-13T11:54:51.000Z",
+      "summary": "There’s a difference between math that exists on paper and a program someone can run. Most of the recent AI quantum mathematics is of the first kind. A quantum threat to the cryptography we use today is also theoretical. It’s an attack still waiting on a machine that does not yet exist at the required",
+      "tags": [
+        "general_ai_tech"
+      ],
+      "priority_score": 2.4,
+      "priority_reasons": [
+        "safety_or_governance",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful supporting editorial signal."
+    },
+    {
+      "title": "AI design tool promises editable content at lower cost",
+      "source": "Inquirer Tech",
+      "date": "2026-12-09T14:34:55.000Z",
+      "summary": "MANILA, Philippines — Visual communication platform Canva has introduced Cora, a new artificial intelligence (AI) assistant designed to handle creative projects across its suite of applications, following an eight-month overhaul aimed at reducing the cost of operating its AI services. Announced on December 9, Cora a...",
+      "tags": [
+        "general_ai_tech"
+      ],
+      "priority_score": 2.2,
+      "priority_reasons": [
+        "multi_group_impact",
+        "editorial_source_confirmation"
+      ],
+      "note": "Useful because it affects more than one important audience or buyer group."
+    },
+    {
+      "title": "Why more data is stifling Southeast Asia’s marketers (and how to pivot)",
+      "source": "e27 SEA Tech",
+      "date": "2026-12-17T01:00:39.000Z",
+      "summary": "One of the more useful pieces of advice I have received in my career was to ‘keep it simple’. And I think that’s equally good advice for anyone in our industry today. Since AI came onto the scene promising relief from information overload, I think many people have gained a false sense of security. In […] The post Wh...",
+      "tags": [
+        "general_ai_tech"
+      ],
+      "priority_score": 1.6,
+      "priority_reasons": [
+        "safety_or_governance",
+        "editorial_source_confirmation",
+        "minor_or_routine"
+      ],
+      "note": "Useful supporting editorial signal."
+    }
+  ]
+}

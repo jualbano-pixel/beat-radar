@@ -1,0 +1,37 @@
+[
+  {
+    "theme_id": "energy_fuel_prices_easing",
+    "theme_label": "Fuel prices are easing through rollbacks",
+    "theme_summary": "Pump-price movement is pointing downward, with diesel, gasoline, and fuel-monitor stories reinforcing the same cost direction.",
+    "story_count": 2,
+    "cluster_ids": [
+      "energy_001"
+    ],
+    "story_ids": [
+      "5a28a703602a",
+      "810862486c50"
+    ],
+    "associated_stories": [
+      {
+        "id": "5a28a703602a",
+        "title": "Diesel prices seen falling up to P3.20 per liter Tuesday",
+        "url": "https://malaya.com.ph/business/business-news/diesel-prices-seen-falling-up-to-p3-20-per-liter-tuesday",
+        "source": "Malaya Business",
+        "published_at": "2026-12-19T06:39:33.000Z"
+      },
+      {
+        "id": "810862486c50",
+        "title": "Bigger diesel rollbacks seen next week",
+        "url": "https://business.inquirer.net/627084/bigger-diesel-rollbacks-seen-next-week",
+        "source": "Inquirer Business Energy",
+        "published_at": "2026-12-18T11:18:30.000Z"
+      }
+    ],
+    "dominant_reason_codes": [],
+    "dominant_angle_signals": [],
+    "top_story_refs": [
+      "5a28a703602a"
+    ],
+    "theme_type": "primary"
+  }
+]

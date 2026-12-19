@@ -12,7 +12,7 @@
     "beat": "ai_tech",
     "url": "https://www.bsp.gov.ph/_layouts/15/listfeed.aspx?List=9b0a2117-49d8-4e96-80ba-8651a0e3e17a&View=8c968884-887d-4d63-8c00-ba05ea3c2d93",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "Department of Information and Communications Technology AI Policy",
@@ -27,7 +27,7 @@
     "beat": "ai_tech",
     "url": "https://dict.gov.ph/feed/",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "Department of Trade and Industry AI Economy",
@@ -42,7 +42,7 @@
     "beat": "ai_tech",
     "url": "https://www.dti.gov.ph/category/dti-news/",
     "type": "html",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "NEDA Digital Economy",
@@ -57,7 +57,7 @@
     "beat": "ai_tech",
     "url": "https://neda.gov.ph/feed/",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "IBPAP IT-BPM AI Transition",
@@ -70,7 +70,7 @@
     "beat": "ai_tech",
     "url": "https://www.ibpap.org/knowledge-hub/",
     "type": "html",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "Philippine Economic Zone Authority Digital Infrastructure",
@@ -85,7 +85,7 @@
     "beat": "ai_tech",
     "url": "https://www.peza.gov.ph/press-releases?page=1",
     "type": "html",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "Board of Investments Digital Economy",
@@ -100,7 +100,7 @@
     "beat": "ai_tech",
     "url": "https://boi.gov.ph/feed/",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "Department of Labor and Employment Workforce Transition",
@@ -115,7 +115,7 @@
     "beat": "ai_tech",
     "url": "https://www.dole.gov.ph/feed/",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "TESDA Skills and Workforce Transition",
@@ -125,12 +125,12 @@
     "normalizedCount": 0,
     "droppedCount": 0,
     "keptCount": 0,
-    "error": "Request failed with status code 404",
+    "error": "Request failed with status code 403",
     "errorKind": "http_error",
     "beat": "ai_tech",
     "url": "https://www.tesda.gov.ph/News",
     "type": "html",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "ASEAN Digital Economy and AI Governance",
@@ -143,7 +143,7 @@
     "beat": "ai_tech",
     "url": "https://asean.org/feed/",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "ERIA Digital Economy",
@@ -156,7 +156,7 @@
     "beat": "ai_tech",
     "url": "https://www.eria.org/news-and-views/category/all/digital-economy/",
     "type": "html",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "Asian Development Bank Digital Economy",
@@ -169,7 +169,7 @@
     "beat": "ai_tech",
     "url": "https://www.adb.org/rss/news",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "BusinessWorld AI/Tech",
@@ -182,7 +182,7 @@
     "beat": "ai_tech",
     "url": "https://www.bworldonline.com/feed/",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "Inquirer Tech",
@@ -190,12 +190,12 @@
     "health": "healthy",
     "fetchedCount": 40,
     "normalizedCount": 40,
-    "droppedCount": 32,
-    "keptCount": 8,
+    "droppedCount": 35,
+    "keptCount": 5,
     "beat": "ai_tech",
     "url": "https://technology.inquirer.net/feed",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "Inquirer Business AI/Tech",
@@ -203,12 +203,12 @@
     "health": "healthy",
     "fetchedCount": 40,
     "normalizedCount": 40,
-    "droppedCount": 38,
-    "keptCount": 2,
+    "droppedCount": 39,
+    "keptCount": 1,
     "beat": "ai_tech",
     "url": "https://business.inquirer.net/feed",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "Philippine Star Business AI/Tech",
@@ -216,12 +216,12 @@
     "health": "healthy",
     "fetchedCount": 20,
     "normalizedCount": 20,
-    "droppedCount": 17,
-    "keptCount": 3,
+    "droppedCount": 20,
+    "keptCount": 0,
     "beat": "ai_tech",
     "url": "https://www.philstar.com/rss/business",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "Malaya Business AI/Tech",
@@ -229,12 +229,12 @@
     "health": "healthy",
     "fetchedCount": 10,
     "normalizedCount": 10,
-    "droppedCount": 10,
-    "keptCount": 0,
+    "droppedCount": 9,
+    "keptCount": 1,
     "beat": "ai_tech",
     "url": "https://malaya.com.ph/feed/",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "e27 SEA Tech",
@@ -242,25 +242,25 @@
     "health": "healthy",
     "fetchedCount": 50,
     "normalizedCount": 50,
-    "droppedCount": 39,
-    "keptCount": 11,
+    "droppedCount": 35,
+    "keptCount": 15,
     "beat": "ai_tech",
     "url": "https://e27.co/feed/",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "OpenAI Blog",
     "success": true,
     "health": "healthy",
-    "fetchedCount": 1459,
-    "normalizedCount": 1459,
-    "droppedCount": 1455,
-    "keptCount": 4,
+    "fetchedCount": 1481,
+    "normalizedCount": 1481,
+    "droppedCount": 1478,
+    "keptCount": 3,
     "beat": "ai_tech",
     "url": "https://openai.com/news/rss.xml",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "Google AI Blog",
@@ -273,7 +273,7 @@
     "beat": "ai_tech",
     "url": "https://blog.google/technology/ai/rss/",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "Microsoft Blog AI",
@@ -286,7 +286,7 @@
     "beat": "ai_tech",
     "url": "https://blogs.microsoft.com/feed/",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   },
   {
     "source": "TechCrunch AI",
@@ -294,11 +294,11 @@
     "health": "healthy",
     "fetchedCount": 20,
     "normalizedCount": 20,
-    "droppedCount": 18,
-    "keptCount": 2,
+    "droppedCount": 19,
+    "keptCount": 1,
     "beat": "ai_tech",
     "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
     "type": "rss",
-    "checkedAt": "2026-12-13T06:10:26.022Z"
+    "checkedAt": "2026-12-19T19:28:43.271Z"
   }
 ]

@@ -1,110 +1,81 @@
 {
   "top_stories": [
     {
-      "title": "Meralco bills rise again in December",
+      "title": "BSP caps 2026 with fresh rate hike to 5.75%",
       "source": "Inquirer Business Energy",
-      "date": "2026-12-11T14:18:38.000Z",
-      "summary": "MANILA, Philippines — Manila Electric Co. (Meralco) customers will face another power rate hike in December, marking the third straight month of increases. On Friday, the Pangilinan-led firm announced a P0.0393 per kWh adjustment, raising the overall rate for a typical household to P15.5903 per kWh from P15.5510 in...",
+      "date": "2026-12-18T02:30:00.000Z",
+      "summary": "MANILA, Philippines — The Bangko Sentral ng Pilipinas (BSP) finished 2026 with a fresh interest rate hike, citing the need for a “measured” tightening to prevent inflation from further spreading to other key consumer items. The Monetary Board, the top policymaking body of the BSP, voted to raise the overnight borrow...",
       "tags": [
         "general_ph_sea_energy"
       ],
-      "priority_score": 5.6,
+      "priority_score": 7.6,
       "priority_reasons": [
         "policy_shift",
-        "practical_usability_impact"
-      ],
-      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
-    },
-    {
-      "title": "Diesel seen down P3.50 per liter, gasoline up slightly on Dec. 15",
-      "source": "Malaya Business",
-      "date": "2026-12-12T07:15:00.000Z",
-      "summary": "Diesel prices may fall by as much as P3.50 per liter on December 15, while gasoline could rise by up to P0.40 per liter as shifting supply and Middle East tensions pull regional fuel costs in opposite directions. A petroleum executive based the estimates on four trading days of the Mean of Platts Singapore, the […]...",
-      "tags": [
-        "general_ph_sea_energy"
-      ],
-      "priority_score": 4.6,
-      "priority_reasons": [
-        "policy_shift"
-      ],
-      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
-    },
-    {
-      "title": "Diesel on track for new rollback Dec. 15",
-      "source": "Inquirer Business Energy",
-      "date": "2026-12-12T05:48:00.000Z",
-      "summary": "Local petroleum products may have mixed price movements next week, with diesel slated for a rollback of up to P3.50 a liter. In an advisory on Friday, Jetti Petroleum president Leo Bellas said diesel prices could drop by P3.30 to P3.50 per liter next week. Gasoline, meanwhile, is expected to inch up by 20 to",
-      "tags": [
-        "general_ph_sea_energy"
-      ],
-      "priority_score": 4.6,
-      "priority_reasons": [
-        "policy_shift"
-      ],
-      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
-    },
-    {
-      "title": "Diesel set for up to P3.50 rollback next week",
-      "source": "Inquirer Business Energy",
-      "date": "2026-12-11T10:13:39.000Z",
-      "summary": "MANILA, Philippines — Motorists may get a rollback of up to P3.50 per liter for diesel next week, while gasoline prices could increase again. In an advisory on Friday, Jetti Petroleum president Leo Bellas said diesel prices could drop by P3.30 to P3.50 per liter next week. READ: Iran says 3 oil tankers struck mines in",
-      "tags": [
-        "general_ph_sea_energy"
-      ],
-      "priority_score": 4.6,
-      "priority_reasons": [
-        "policy_shift"
-      ],
-      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
-    },
-    {
-      "title": "Japan helps boost finfish, abalone production in Tawi-Tawi",
-      "source": "Philippine Star Business Energy",
-      "date": "2026-12-12T09:39:00.000Z",
-      "summary": "Stakeholders are optimistic about a boost in supplies of finfish and abalone in Tawi-Tawi after the rehabilitation of old hatcheries for both species in its capital town, Bongao, by the Japanese government.",
-      "tags": [
-        "general_ph_sea_energy"
-      ],
-      "priority_score": 3.6,
-      "priority_reasons": [
         "material_technology_effect",
         "practical_usability_impact"
       ],
+      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
+    },
+    {
+      "title": "NGCP seeks regulators’ go signal for ‘Project Airbag’",
+      "source": "Inquirer Business Energy",
+      "date": "2026-12-18T02:22:00.000Z",
+      "summary": "MANILA, Philippines — The National Grid Corp. of the Philippines (NGCP) is formally seeking regulatory approval for the initial phase of its planned P71-billion “Project Airbag” initiative. The project is aimed at reinforcing the country’s transmission network amid a surge in renewable energy capacity. READ: Sy pitc...",
+      "tags": [
+        "digital_policy"
+      ],
+      "priority_score": 7.1,
+      "priority_reasons": [
+        "policy_shift",
+        "multi_group_impact"
+      ],
+      "why_it_matters": "This matters because it changes how more than one important group can build, buy, deploy, secure, or govern technology."
+    },
+    {
+      "title": "Diesel prices seen falling up to P3.20 per liter Tuesday",
+      "source": "Malaya Business",
+      "date": "2026-12-19T06:39:33.000Z",
+      "summary": "Diesel prices may drop by as much as P3.20 per liter next week, while gasoline could post a smaller rollback, as ample global supplies and softer demand weigh on international oil markets, according to Jetti Petroleum Corp. A Jetti executive estimated that diesel could fall by P3 to P3.20 per liter and gasoline by P...",
+      "tags": [
+        "general_ph_sea_energy"
+      ],
+      "priority_score": 4.6,
+      "priority_reasons": [
+        "policy_shift"
+      ],
+      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
+    },
+    {
+      "title": "Bigger diesel rollbacks seen next week",
+      "source": "Inquirer Business Energy",
+      "date": "2026-12-18T11:18:30.000Z",
+      "summary": "MANILA, Philippines — Motorists can expect bigger relief at the pump next week, with another rollback of up to P3.20 per liter. Based on estimates from Jetti Petroleum president Leo Bellas, diesel prices could drop by P3 to P3.20 a liter. READ: Fresh diesel, gasoline rollbacks set this week Gasoline may also see pri...",
+      "tags": [
+        "general_ph_sea_energy"
+      ],
+      "priority_score": 4.6,
+      "priority_reasons": [
+        "policy_shift"
+      ],
+      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
+    },
+    {
+      "title": "BSP may be done raising rates, analysts say",
+      "source": "Inquirer Business Energy",
+      "date": "2026-12-19T02:22:00.000Z",
+      "summary": "MANILA, Philippines — The Bangko Sentral ng Pilipinas (BSP) may be done raising interest rates, with analysts expecting the central bank to shift its focus toward supporting the sluggish economy. In a note, BMI, a unit of the Fitch Group, said last Thursday’s quarter-point rate hike could be the final move in the cu...",
+      "tags": [
+        "general_ph_sea_energy"
+      ],
+      "priority_score": 0.6,
+      "priority_reasons": [],
       "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
     },
     {
-      "title": "Meralco power rates to rise by nearly 4 centavos per kWh in December",
-      "source": "BusinessWorld Energy",
-      "date": "2026-12-11T06:27:17.000Z",
-      "summary": "MANILA ELECTRIC CO. (Meralco) announced on Friday a P0.0393-per-kilowatt-hour (kWh) increase in electricity rates for December, reflecting higher…",
-      "tags": [
-        "general_ph_sea_energy"
-      ],
-      "priority_score": 1.1,
-      "priority_reasons": [
-        "broader_trend"
-      ],
-      "why_it_matters": "This surfaced because it looks like part of a larger theme rather than a one-off. Multiple related signals suggest it has wider editorial significance."
-    },
-    {
-      "title": "BanKo extends system maintenance until Dec. 14",
-      "source": "BusinessWorld Energy",
-      "date": "2026-12-11T05:16:59.000Z",
-      "summary": "BANK of the Philippine Islands (BPI) subsidiary BPI Direct BanKo, Inc., A Savings Bank (BanKo) has extended its…",
-      "tags": [
-        "general_ph_sea_energy"
-      ],
-      "priority_score": 1.1,
-      "priority_reasons": [
-        "broader_trend"
-      ],
-      "why_it_matters": "This surfaced because it looks like part of a larger theme rather than a one-off. Multiple related signals suggest it has wider editorial significance."
-    },
-    {
-      "title": "Meralco to hike rates in December, for 3rd straight month",
+      "title": "BSP delivers fresh rate hike to fight inflation",
       "source": "Inquirer Business Energy",
-      "date": "2026-12-12T05:40:00.000Z",
-      "summary": "Consumers of Manila Electric Co. (Meralco) may need to cut back on their Christmas light displays as the power distributor is again increasing electricity rates in December, its third consecutive month of hikes. The Pangilinan-led firm announced on Friday a P0.0393-per-kWh adjustment, pushing the overall rate for a...",
+      "date": "2026-12-17T14:37:17.000Z",
+      "summary": "MANILA, Philippines — The Bangko Sentral ng Pilipinas (BSP) delivered another quarter-point rate hike on Thursday––sustaining its battle against inflation while staying mindful of the sluggish economy. The decision brought the overnight borrowing rate to 5.75 percent. Since April, the BSP has raised its key rate by...",
       "tags": [
         "general_ph_sea_energy"
       ],
@@ -113,46 +84,5 @@
       "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
     }
   ],
-  "secondary_signals": [
-    {
-      "title": "Meralco power rates to rise by nearly 4 centavos per kWh in December",
-      "source": "BusinessWorld Energy",
-      "date": "2026-12-11T06:27:17.000Z",
-      "summary": "MANILA ELECTRIC CO. (Meralco) announced on Friday a P0.0393-per-kilowatt-hour (kWh) increase in electricity rates for December, reflecting higher…",
-      "tags": [
-        "general_ph_sea_energy"
-      ],
-      "priority_score": 1.1,
-      "priority_reasons": [
-        "broader_trend"
-      ],
-      "note": "Useful supporting signal within a broader theme."
-    },
-    {
-      "title": "BanKo extends system maintenance until Dec. 14",
-      "source": "BusinessWorld Energy",
-      "date": "2026-12-11T05:16:59.000Z",
-      "summary": "BANK of the Philippine Islands (BPI) subsidiary BPI Direct BanKo, Inc., A Savings Bank (BanKo) has extended its…",
-      "tags": [
-        "general_ph_sea_energy"
-      ],
-      "priority_score": 1.1,
-      "priority_reasons": [
-        "broader_trend"
-      ],
-      "note": "Useful supporting signal within a broader theme."
-    },
-    {
-      "title": "Meralco subsidiary primed to win in power supply auction",
-      "source": "Inquirer Business Energy",
-      "date": "2026-12-11T02:14:00.000Z",
-      "summary": "MANILA, Philippines — Meralco PowerGen Corp. (MGEN) moved closer to developing a 1,200-megawatt (MW) coal-fired power plant in Quezon province after emerging as a top bidder in its parent firm’s baseload capacity auction. Manila Electric Co. (Meralco), the country’s largest electricity distributor, announced on Thur...",
-      "tags": [
-        "general_ph_sea_energy"
-      ],
-      "priority_score": 0.6,
-      "priority_reasons": [],
-      "note": "Useful supporting editorial signal."
-    }
-  ]
+  "secondary_signals": []
 }
