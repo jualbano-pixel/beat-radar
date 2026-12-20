@@ -1,0 +1,124 @@
+{
+  "top_stories": [
+    {
+      "title": "Bigger diesel rollbacks seen next week",
+      "source": "Inquirer Business",
+      "date": "2026-12-18T11:18:30.000Z",
+      "summary": "MANILA, Philippines — Motorists can expect bigger relief at the pump next week, with another rollback of up to P3.20 per liter. Based on estimates from Jetti Petroleum president Leo Bellas, diesel prices could drop by P3 to P3.20 a liter. READ: Fresh diesel, gasoline rollbacks set this week Gasoline may also see pri...",
+      "tags": [
+        "pricing_pressure",
+        "product_market_signal"
+      ],
+      "priority_score": 4.8,
+      "priority_reasons": [
+        "policy_shift",
+        "editorial_source_confirmation"
+      ],
+      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
+    },
+    {
+      "title": "ACMobility’s mobile EV chargers will be available at DMCI condos soon",
+      "source": "TopGear Philippines",
+      "date": "2026-12-16T10:03:00.000Z",
+      "summary": "Residents will soon be able to book a charging session through the Evro app",
+      "tags": [
+        "ev_transition_gap"
+      ],
+      "priority_score": 1.4,
+      "priority_reasons": [
+        "practical_usability_impact"
+      ],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "The Denza Z Racing takes Porsche’s Nürburgring EV lap record",
+      "source": "TopGear Philippines",
+      "date": "2026-12-19T15:19:00.000Z",
+      "summary": "By nearly five seconds at that",
+      "tags": [
+        "ev_transition_gap"
+      ],
+      "priority_score": 0.6,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "Can the new Levante give Maserati its ‘Urus’ moment?",
+      "source": "TopGear Philippines",
+      "date": "2026-12-18T16:01:00.000Z",
+      "summary": "Maserati’s fortunes rest on the shoulders of this sharp-looking SUV",
+      "tags": [
+        "consumer_demand_shift"
+      ],
+      "priority_score": 0.6,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "Is the new Microverdi the most complete electric micro-SUV?",
+      "source": "TopGear Philippines",
+      "date": "2026-12-18T08:05:00.000Z",
+      "summary": "The Microlino’s newest sibling has arrived",
+      "tags": [
+        "consumer_demand_shift"
+      ],
+      "priority_score": 0.6,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "The all-new Pajero’s first off-road challenge will be the 2027 Africa Eco Race",
+      "source": "TopGear Philippines",
+      "date": "2026-12-18T04:34:00.000Z",
+      "summary": "This is a data-gathering endeavor for the Pajero ahead of AXCR 2027",
+      "tags": [
+        "motoring_infrastructure"
+      ],
+      "priority_score": 0.6,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "Nissan PH sold 268 Navara Pro PHEVs in November, now tops PHEV pickup sales",
+      "source": "TopGear Philippines",
+      "date": "2026-12-17T23:53:00.000Z",
+      "summary": "The carmaker also jumped to second in the local pickup segment",
+      "tags": [
+        "consumer_demand_shift"
+      ],
+      "priority_score": 0.6,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "The HR-V will be the first Honda crossover to get S+ Shift technology",
+      "source": "TopGear Philippines",
+      "date": "2026-12-17T06:22:00.000Z",
+      "summary": "The crossover’s Japanese equivalent gets it on two of its updated e:HEV trims",
+      "tags": [
+        "general_philippine_motoring"
+      ],
+      "priority_score": 0.4,
+      "priority_reasons": [],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    }
+  ],
+  "secondary_signals": [
+    {
+      "title": "Paul Smith edition Mini Cooper now available in PH; prices start at P3.55-M",
+      "source": "TopGear Philippines",
+      "date": "2026-12-17T06:40:00.000Z",
+      "summary": "Fully electric and internal-combustion engine options are available",
+      "tags": [
+        "pricing_pressure",
+        "product_market_signal"
+      ],
+      "priority_score": -3.6,
+      "priority_reasons": [
+        "minor_or_routine",
+        "routine_launch_without_broader_impact"
+      ],
+      "note": "Useful supporting editorial signal."
+    }
+  ]
+}

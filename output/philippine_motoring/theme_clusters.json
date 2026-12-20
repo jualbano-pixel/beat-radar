@@ -6,124 +6,132 @@
     "story_count": 3,
     "cluster_ids": [],
     "story_ids": [
-      "73730d0b0e82",
-      "515bdfc86243",
-      "84436ee93530"
+      "56b496e35e19",
+      "460bd030915d",
+      "8c351c2d6174"
     ],
     "associated_stories": [
       {
-        "id": "73730d0b0e82",
-        "title": "Size comparo: How big is the BYD Ti7 versus the Toyota Land Cruiser Prado?",
-        "url": "https://www.topgear.com.ph/features/feature-articles/size-comparo-byd-ti-7-toyota-land-cruiser-prado-a2588-20261211",
+        "id": "8c351c2d6174",
+        "title": "Nissan PH sold 268 Navara Pro PHEVs in November, now tops PHEV pickup sales",
+        "url": "https://www.topgear.com.ph/news/industry-news/nissan-philippines-november-sales-growth-a4354-20261218",
         "source": "TopGear Philippines",
-        "published_at": "2026-12-11T12:20:00.000Z"
+        "published_at": "2026-12-17T23:53:00.000Z"
       },
       {
-        "id": "515bdfc86243",
-        "title": "The 2027 Kia Seltos earns a five-star ANCAP safety rating",
-        "url": "https://www.topgear.com.ph/news/car-news/kia-seltos-2027-ancap-safety-rating-a6938-20261211",
+        "id": "56b496e35e19",
+        "title": "Can the new Levante give Maserati its ‘Urus’ moment?",
+        "url": "https://www.topgear.com.ph/news/car-news/maserati-levante-2028-tguk-a2608-20261219",
         "source": "TopGear Philippines",
-        "published_at": "2026-12-11T06:31:00.000Z"
+        "published_at": "2026-12-18T16:01:00.000Z"
       },
       {
-        "id": "84436ee93530",
-        "title": "Five stars: The 2027 GWM Haval H7’s ANCAP Safety results are out",
-        "url": "https://www.topgear.com.ph/news/car-news/gwm-haval-h7-ancap-safety-rating-a6938-20261211",
+        "id": "460bd030915d",
+        "title": "Is the new Microverdi the most complete electric micro-SUV?",
+        "url": "https://www.topgear.com.ph/news/car-news/microlino-microverdi-tiny-suv-tguk-a6947-20261218",
         "source": "TopGear Philippines",
-        "published_at": "2026-12-11T01:52:00.000Z"
+        "published_at": "2026-12-18T08:05:00.000Z"
       }
     ],
     "dominant_reason_codes": [
-      "ongoing_story_advance",
-      "policy_regulatory_move",
-      "watchlist_signal"
+      "watchlist_signal",
+      "market_signal"
     ],
     "dominant_angle_signals": [
       "consumer demand shifting by segment",
-      "regulation moving into ownership reality"
+      "EV transition gap visible"
     ],
     "top_story_refs": [
-      "73730d0b0e82",
-      "515bdfc86243",
-      "84436ee93530"
+      "8c351c2d6174",
+      "56b496e35e19",
+      "460bd030915d"
     ]
   },
   {
     "theme_id": "ev_transition_gap",
     "theme_label": "EV transition gap",
-    "theme_summary": "EV transition gap is the shared editorial thread across 2 related stories. The strongest signal is EV transition gap visible.",
-    "story_count": 2,
+    "theme_summary": "EV transition gap is the shared editorial thread across 3 related stories. The strongest signal is EV transition gap visible.",
+    "story_count": 3,
     "cluster_ids": [],
     "story_ids": [
-      "c9ab278e6f57",
-      "72fc4cd71fa3"
+      "ac7c95587524",
+      "ab902ade53e6",
+      "a70059ebf3a2"
     ],
     "associated_stories": [
       {
-        "id": "c9ab278e6f57",
-        "title": "First drive: The Suzuki Ignis is a fun little EV with 90hp and 220km of range",
-        "url": "https://www.topgear.com.ph/drives/car-reviews/suzuki-ignis-ev-tguk-a3832-20261213-lfrm",
+        "id": "a70059ebf3a2",
+        "title": "ACMobility’s mobile EV chargers will be available at DMCI condos soon",
+        "url": "https://www.topgear.com.ph/news/industry-news/acmobility-power-on-wheels-dmci-condos-a6941-20261216",
         "source": "TopGear Philippines",
-        "published_at": "2026-12-12T16:15:00.000Z"
+        "published_at": "2026-12-16T10:03:00.000Z"
       },
       {
-        "id": "72fc4cd71fa3",
-        "title": "VinFast PH refreshes VF3 with more essential features for 2027",
-        "url": "https://www.topgear.com.ph/news/car-news/vinfast-vf3-2027-update-a6941-20261209",
+        "id": "ab902ade53e6",
+        "title": "The HR-V will be the first Honda crossover to get S+ Shift technology",
+        "url": "https://www.topgear.com.ph/news/car-news/honda-vezel-2027-s-shift-trims-a6941-20261217",
         "source": "TopGear Philippines",
-        "published_at": "2026-12-09T06:17:00.000Z"
+        "published_at": "2026-12-17T06:22:00.000Z"
+      },
+      {
+        "id": "ac7c95587524",
+        "title": "The Denza Z Racing takes Porsche’s Nürburgring EV lap record",
+        "url": "https://www.topgear.com.ph/news/car-news/denza-z-racing-nurburgring-lap-record-tguk-a6957-20261219",
+        "source": "TopGear Philippines",
+        "published_at": "2026-12-19T15:19:00.000Z"
       }
     ],
     "dominant_reason_codes": [
-      "market_signal",
-      "ongoing_story_advance"
+      "watchlist_signal",
+      "meaningful_shift",
+      "execution_consequence"
     ],
     "dominant_angle_signals": [
       "EV transition gap visible"
     ],
     "top_story_refs": [
-      "c9ab278e6f57",
-      "72fc4cd71fa3"
+      "a70059ebf3a2",
+      "ab902ade53e6",
+      "ac7c95587524"
     ]
   },
   {
-    "theme_id": "infrastructure_constraint",
-    "theme_label": "infrastructure constraint",
-    "theme_summary": "infrastructure constraint is the shared editorial thread across 2 related stories. The strongest signal is infrastructure constraint showing.",
+    "theme_id": "pricing_pressure",
+    "theme_label": "pricing pressure",
+    "theme_summary": "pricing pressure is the shared editorial thread across 2 related stories. The strongest signal is pricing pressure building.",
     "story_count": 2,
     "cluster_ids": [],
     "story_ids": [
-      "bf968f6f29c3",
-      "4eb915e4c277"
+      "810862486c50",
+      "377974bffcf1"
     ],
     "associated_stories": [
       {
-        "id": "4eb915e4c277",
-        "title": "MMFF Parade 2026: Temporary lane closures, stop-and-go schemes set for Dec. 19",
-        "url": "https://www.topgear.com.ph/news/motoring-news/mmff-parade-2027-alternate-routes-a6941-20261210",
-        "source": "TopGear Philippines",
-        "published_at": "2026-12-10T03:29:00.000Z"
+        "id": "810862486c50",
+        "title": "Bigger diesel rollbacks seen next week",
+        "url": "https://business.inquirer.net/627084/bigger-diesel-rollbacks-seen-next-week",
+        "source": "Inquirer Business",
+        "published_at": "2026-12-18T11:18:30.000Z"
       },
       {
-        "id": "bf968f6f29c3",
-        "title": "The new Genesis G90 looks cleaner than ever",
-        "url": "https://www.topgear.com.ph/news/car-news/genesis-g90-new-look-tguk-a6957-20261213",
+        "id": "377974bffcf1",
+        "title": "Paul Smith edition Mini Cooper now available in PH; prices start at P3.55-M",
+        "url": "https://www.topgear.com.ph/news/car-news/mini-cooper-2027-paul-smith-a6888-20261217",
         "source": "TopGear Philippines",
-        "published_at": "2026-12-12T16:01:00.000Z"
+        "published_at": "2026-12-17T06:40:00.000Z"
       }
     ],
     "dominant_reason_codes": [
-      "watchlist_signal",
-      "policy_regulatory_move"
+      "local_business_relevance",
+      "product_signal"
     ],
     "dominant_angle_signals": [
-      "infrastructure constraint showing",
-      "EV transition gap visible",
-      "regulation moving into ownership reality"
+      "pricing pressure building",
+      "product launch reveals market bet"
     ],
     "top_story_refs": [
-      "4eb915e4c277",
-      "bf968f6f29c3"
+      "810862486c50",
+      "377974bffcf1"
     ]
   }
 ]

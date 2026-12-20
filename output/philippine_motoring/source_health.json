@@ -5,12 +5,12 @@
     "health": "healthy",
     "fetchedCount": 30,
     "normalizedCount": 30,
-    "droppedCount": 20,
-    "keptCount": 10,
+    "droppedCount": 22,
+    "keptCount": 8,
     "beat": "philippine_motoring",
     "url": "https://www.topgear.com.ph/feed/rss1",
     "type": "rss",
-    "checkedAt": "2026-12-14T01:36:39.640Z"
+    "checkedAt": "2026-12-20T15:34:21.147Z"
   },
   {
     "source": "CarGuide PH",
@@ -23,7 +23,7 @@
     "beat": "philippine_motoring",
     "url": "https://feeds.feedburner.com/Carguideph",
     "type": "rss",
-    "checkedAt": "2026-12-14T01:36:39.640Z"
+    "checkedAt": "2026-12-20T15:34:21.147Z"
   },
   {
     "source": "BusinessMirror Motoring",
@@ -38,7 +38,7 @@
     "beat": "philippine_motoring",
     "url": "https://businessmirror.com.ph/life/motoring/feed/",
     "type": "rss",
-    "checkedAt": "2026-12-14T01:36:39.640Z"
+    "checkedAt": "2026-12-20T15:34:21.147Z"
   },
   {
     "source": "Inquirer Business",
@@ -51,7 +51,7 @@
     "beat": "philippine_motoring",
     "url": "https://business.inquirer.net/feed",
     "type": "rss",
-    "checkedAt": "2026-12-14T01:36:39.640Z"
+    "checkedAt": "2026-12-20T15:34:21.147Z"
   },
   {
     "source": "Philstar Business",
@@ -64,7 +64,7 @@
     "beat": "philippine_motoring",
     "url": "https://www.philstar.com/rss/business",
     "type": "rss",
-    "checkedAt": "2026-12-14T01:36:39.640Z"
+    "checkedAt": "2026-12-20T15:34:21.147Z"
   },
   {
     "source": "BusinessWorld Online",
@@ -77,7 +77,7 @@
     "beat": "philippine_motoring",
     "url": "https://www.bworldonline.com/feed/",
     "type": "rss",
-    "checkedAt": "2026-12-14T01:36:39.640Z"
+    "checkedAt": "2026-12-20T15:34:21.147Z"
   },
   {
     "source": "Land Transportation Office",
@@ -92,7 +92,7 @@
     "beat": "philippine_motoring",
     "url": "https://lto.gov.ph/news/feed/",
     "type": "rss",
-    "checkedAt": "2026-12-14T01:36:39.640Z"
+    "checkedAt": "2026-12-20T15:34:21.147Z"
   },
   {
     "source": "Land Transportation Franchising and Regulatory Board",
@@ -107,6 +107,6 @@
     "beat": "philippine_motoring",
     "url": "https://ltfrb.gov.ph/feed/",
     "type": "rss",
-    "checkedAt": "2026-12-14T01:36:39.640Z"
+    "checkedAt": "2026-12-20T15:34:21.147Z"
   }
 ]
