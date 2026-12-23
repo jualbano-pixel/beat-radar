@@ -1,77 +1,42 @@
 {
   "top_stories": [
     {
-      "title": "SEC cracks down on unauthorized lending app InstaPondo over 290% monthly interest rate",
-      "source": "Manila Bulletin Business Property JSON Fallback",
-      "date": "2026-12-15T16:08:00.000Z",
-      "summary": "The Securities and Exchange Commission (SEC) has ordered AGA RA Ltd., the developer of the lending application InstaPondo-AI review limited, to stop conducting unauthorized online lending transactions and imposing interest rates higher than those prescribed by law. In a cease-and-desist order...",
+      "title": "DA eyes World Bank funds for ₱700-million tramlines to cut spoilage",
+      "source": "Manila Bulletin Business Property",
+      "date": "2026-12-22T09:32:00.000Z",
+      "summary": "The Department of Agriculture (DA) is looking to secure funding from a $1-billion World Bank-backed program to support the construction of tramlines aimed at reducing post-harvest losses. Agriculture Secretary Francisco Tiu Laurel said the DA plans to draw from the Philippine Sustainable Agriculture Transformation (...",
       "tags": [
-        "enterprise_tech",
-        "digital_policy"
+        "startups_vc"
       ],
-      "priority_score": 10.1,
+      "priority_score": 6.8,
       "priority_reasons": [
         "policy_shift",
-        "enterprise_scale_signal",
-        "multi_group_impact"
-      ],
-      "why_it_matters": "This matters because it changes how more than one important group can build, buy, deploy, secure, or govern technology."
-    },
-    {
-      "title": "Vista Land settles bond dues at the grace-period deadline",
-      "source": "Inquirer Business Property",
-      "date": "2026-12-17T02:34:00.000Z",
-      "summary": "MANILA, Philippines — Villar-led Vista Land & Lifescapes Inc. has settled P3.17 billion in retail bonds using shareholder advances, completing the payment on the final day of its grace period to avert a default. In a regulatory disclosure on Wednesday, the property developer said it had “obtained financing, in the f...",
-      "tags": [
-        "enterprise_tech",
-        "digital_policy"
-      ],
-      "priority_score": 8.8,
-      "priority_reasons": [
-        "policy_shift",
-        "enterprise_scale_signal",
-        "practical_usability_impact",
+        "material_technology_effect",
         "editorial_source_confirmation"
       ],
       "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
     },
     {
-      "title": "Vista Land clears P3.17-B bond payment",
-      "source": "Inquirer Business Property",
-      "date": "2026-12-16T11:33:52.000Z",
-      "summary": "MANILA, Philippines — Vista Land & Lifescapes Inc. has settled P3.17 billion in retail bonds after securing financing through shareholder advances. The Villar-led property developer confirmed that it paid the bonds on Dec. 15. READ: PhilRatings, PDEx verify Vista Land bond payment “[The company] has obtained financi...",
+      "title": "Developers seen to favor provincial housing projects in 2027 amid Metro Manila oversupply",
+      "source": "BusinessWorld Property",
+      "date": "2026-12-23T09:50:27.000Z",
+      "summary": "Developers are expected to favor horizontal residential projects in provincial markets in 2027, targeting areas with stronger housing…",
       "tags": [
         "enterprise_tech"
       ],
-      "priority_score": 8.8,
+      "priority_score": 4.8,
       "priority_reasons": [
-        "policy_shift",
         "enterprise_scale_signal",
         "practical_usability_impact",
         "editorial_source_confirmation"
       ],
-      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
+      "why_it_matters": "This is a strong editorial signal because it shows technology moving into real-world deployment at scale. It points to traction beyond experimentation."
     },
     {
-      "title": "ACEN weighs cashing out of AREIT stake to fund solar, storage",
-      "source": "Manila Bulletin Business Property JSON Fallback",
-      "date": "2026-12-15T15:40:00.000Z",
-      "summary": "ACEN Corp., the listed renewable energy arm of Ayala Corp., approved a potential divestment of up to 100 percent of its stake in real estate investment trust AREIT, Inc. while earmarking fresh capital for distributed solar and battery storage projects. In a disclosure to the Philippine Stock...",
-      "tags": [
-        "general_property_real_estate"
-      ],
-      "priority_score": 5.1,
-      "priority_reasons": [
-        "material_technology_effect",
-        "multi_group_impact"
-      ],
-      "why_it_matters": "This matters because it changes how more than one important group can build, buy, deploy, secure, or govern technology."
-    },
-    {
-      "title": "PhilRatings, PDEx verify Vista Land bond payment",
-      "source": "Inquirer Business Property",
-      "date": "2026-12-15T23:24:48.000Z",
-      "summary": "MANILA, Philippines — PhilRatings has yet to receive confirmation whether or not Vista Land and Lifescapes Inc. has fully paid its P3.17 billion in matured bonds. PhilRatings said it was coordinating closely with the Philippine Dealing & Exchange Corp. (PDEX) to verify the payment status. READ: Vista Land confirms c...",
+      "title": "Robinsons Land fully spends ₱7.7-billion RCR share sale proceeds ahead of ₱20.2-billion Manila mall swap",
+      "source": "Manila Bulletin Business Property",
+      "date": "2026-12-22T02:22:00.000Z",
+      "summary": "Robinsons Land Corp. (RLC) exhausted its ₱7.66 billion in proceeds from the block sale of shares in RL Commercial REIT Inc. (RCR) weeks before stockholders vote on a flagship mall swap. Last Monday, Dec. 21, RCR shares slumped 5.88 percent to a 52-week low of ₱5.60, down from ₱5.95 last Friday, Dec. 18. On Jan. 22,...",
       "tags": [
         "general_property_real_estate"
       ],
@@ -83,79 +48,74 @@
       "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
     },
     {
-      "title": "Vista Land dodges default on day five, but faces ₱8.2 billion test next",
-      "source": "Manila Bulletin Business Property JSON Fallback",
-      "date": "2026-12-16T13:23:00.000Z",
-      "summary": "Villar-led Vista Land & Lifescapes, Inc. (VLL) repaid ₱3.17 billion in retail bonds using shareholder advances on Tuesday, Dec. 15, avoiding default after a 21-notch credit downgrade while facing a heavy debt maturity schedule through next year. In a disclosure to the Philippine Stock Exchange...",
+      "title": "Hopes high on Central Luzon's emergence as major manufacturing hub",
+      "source": "Philippine Star Property",
+      "date": "2026-12-23T00:00:00.000Z",
+      "summary": "Central Luzon is positioning itself as a major destination for manufacturing and logistics investments, with the region expected to account for the country’s largest addition to industrial land supply over the next two years.",
       "tags": [
         "general_property_real_estate"
       ],
-      "priority_score": 4.6,
+      "priority_score": 2.8,
       "priority_reasons": [
-        "policy_shift"
+        "material_technology_effect",
+        "editorial_source_confirmation"
       ],
-      "why_it_matters": "This could change the rules or incentives around how AI companies build and ship products. It has consequences beyond a single product cycle."
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
     },
     {
-      "title": "ACEN sells entire stake in AREIT",
-      "source": "Inquirer Business Property",
-      "date": "2026-12-16T02:03:00.000Z",
-      "summary": "MANILA, Philippines — ACEN Corp. is divesting its entire stake in the real estate investment trust (REIT) unit of sister firm Ayala Land Inc. (ALI) to raise fresh capital for its renewable energy expansion. In a regulatory filing on Tuesday, the power generation arm of the Ayala Group said its board’s executive comm...",
+      "title": "PSEi extends weekly win streak to 3 on property rally, foreign buying",
+      "source": "Manila Bulletin Business Property JSON Fallback",
+      "date": "2026-12-23T18:16:00.000Z",
+      "summary": "Local equities captured a third straight weekly win on Wednesday, Dec. 23, before the Christmas break as buyers favored property stocks while foreign funds snapped up Mynt Inc. (GCASH). The Philippine Stock Exchange index (PSEi) rose 67.42 points, or 1.21 percent, to finish at 5,662.67—its...",
+      "tags": [
+        "general_property_real_estate"
+      ],
+      "priority_score": 1.6,
+      "priority_reasons": [
+        "practical_usability_impact"
+      ],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "JG Summit buys 49% of DHL Supply Chain Philippines to expand beyond Luzon",
+      "source": "Malaya Business Property",
+      "date": "2026-12-23T05:29:00.000Z",
+      "summary": "JG Summit Holdings Inc. is acquiring a 49-percent stake in DHL Supply Chain Philippines Inc., expanding the Gokongwei conglomerate’s logistics partnership with DHL beyond Luzon into the Visayas and Mindanao. In a regulatory disclosure, JG Summit said it signed a sale and purchase agreement on Dec. 22 to buy 464,663...",
       "tags": [
         "digital_policy"
       ],
-      "priority_score": 3.8,
+      "priority_score": 0.8,
       "priority_reasons": [
-        "material_technology_effect",
-        "practical_usability_impact",
         "editorial_source_confirmation"
       ],
       "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
     },
     {
-      "title": "PNB Holdings fully leases out PNB Makati Center retail spaces",
-      "source": "BusinessWorld Property",
-      "date": "2026-12-16T13:19:14.000Z",
-      "summary": "LUCIO TAN-LED PNB Holdings Corp. has fully leased out approximately 4,780 square meters (sq.m.) of retail space at…",
+      "title": "JG Summit eyes 49% in DHL Supply Chain unit",
+      "source": "Inquirer Business Property",
+      "date": "2026-12-23T02:04:00.000Z",
+      "summary": "MANILA, Philippines — JG Summit Holdings Inc. is deepening its push into Philippine logistics through a proposed 49-percent stake in DHL Supply Chain’s local contract logistics unit, though no deal value was disclosed. On Tuesday, the Gokongwei-led conglomerate and DHL Supply Chain announced plans to jointly own DHL...",
       "tags": [
         "general_property_real_estate"
       ],
-      "priority_score": 1.8,
+      "priority_score": 0.8,
       "priority_reasons": [
-        "practical_usability_impact",
         "editorial_source_confirmation"
       ],
+      "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
+    },
+    {
+      "title": "Central Luzon's 610-hectare bet: Can it outpace Southern Luzon?",
+      "source": "Manila Bulletin Business Property JSON Fallback",
+      "date": "2026-12-23T14:28:00.000Z",
+      "summary": "Central Luzon is poised to anchor the Philippines’ next wave of industrial expansion, with projected new land supply in 2027 and 2028 set to more than triple the pipeline in traditional southern manufacturing provinces. Property consultancy Colliers Philippines forecasts that the region will add...",
+      "tags": [
+        "general_property_real_estate"
+      ],
+      "priority_score": 0.6,
+      "priority_reasons": [],
       "why_it_matters": "This surfaced because it appears to have meaningful ecosystem impact and is stronger than the average item in the daily radar."
     }
   ],
-  "secondary_signals": [
-    {
-      "title": "Metrobank, ICBC expand cross-border banking ties",
-      "source": "Philippine Star Property",
-      "date": "2026-12-16T16:00:00.000Z",
-      "summary": "Metropolitan Bank & Trust Co. (Metrobank) has expanded its partnership with the Manila branch of Industrial and Commercial Bank of China (ICBC) to help Philippine and Chinese companies access financing and banking services as they venture into each other’s markets.",
-      "tags": [
-        "general_property_real_estate"
-      ],
-      "priority_score": 0.8,
-      "priority_reasons": [
-        "editorial_source_confirmation"
-      ],
-      "note": "Useful supporting editorial signal."
-    },
-    {
-      "title": "Property lending may pick up in ’27",
-      "source": "BusinessWorld Property",
-      "date": "2026-12-16T13:48:17.000Z",
-      "summary": "REAL ESTATE lending in the Philippines is expected to gradually recover next year, with banks likely to favor industrial and logistics developments, as well as affordable housing projects, amid elevated borrowing costs and persistent oversupply, analysts said.",
-      "tags": [
-        "general_property_real_estate"
-      ],
-      "priority_score": 0.8,
-      "priority_reasons": [
-        "editorial_source_confirmation"
-      ],
-      "note": "Useful supporting editorial signal."
-    }
-  ]
+  "secondary_signals": []
 }

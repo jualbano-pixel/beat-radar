@@ -1,0 +1,42 @@
+[
+  {
+    "theme_id": "technology_investment",
+    "theme_label": "technology investment and startups",
+    "theme_summary": "technology investment and startups is the shared editorial thread across 2 related stories. The strongest signal is investment caution showing.",
+    "story_count": 2,
+    "cluster_ids": [],
+    "story_ids": [
+      "6a0be507dc29",
+      "f89daefe2413"
+    ],
+    "associated_stories": [
+      {
+        "id": "6a0be507dc29",
+        "title": "Hopes high on Central Luzon's emergence as major manufacturing hub",
+        "url": "https://www.philstar.com/business/2026/12/23/2578673/hopes-high-central-luzons-emergence-major-manufacturing-hub",
+        "source": "Philippine Star Property",
+        "published_at": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "id": "f89daefe2413",
+        "title": "DA eyes World Bank funds for ₱700-million tramlines to cut spoilage",
+        "url": "https://mb.com.ph/article/10949536/business/trade-industry/da-eyes-world-bank-funds-for-700-million-tramlines-to-cut-spoilage",
+        "source": "Manila Bulletin Business Property",
+        "published_at": "2026-12-22T09:32:00.000Z"
+      }
+    ],
+    "dominant_reason_codes": [
+      "market_signal",
+      "policy_regulatory_move"
+    ],
+    "dominant_angle_signals": [
+      "investment caution showing",
+      "supply risk rising",
+      "local operators exposed"
+    ],
+    "top_story_refs": [
+      "6a0be507dc29",
+      "f89daefe2413"
+    ]
+  }
+]

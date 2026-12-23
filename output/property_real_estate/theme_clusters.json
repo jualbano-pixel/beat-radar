@@ -1,88 +1,42 @@
 [
   {
-    "theme_id": "enterprise_technology",
-    "theme_label": "enterprise technology adoption",
-    "theme_summary": "enterprise technology adoption is the shared editorial thread across 3 related stories. The strongest signal is developer workflow changing.",
-    "story_count": 3,
-    "cluster_ids": [],
-    "story_ids": [
-      "22fd4b5a2db3",
-      "dbfe601cd21a",
-      "a66869e263f7"
-    ],
-    "associated_stories": [
-      {
-        "id": "22fd4b5a2db3",
-        "title": "Vista Land settles bond dues at the grace-period deadline",
-        "url": "https://business.inquirer.net/626870/vista-land-settles-bond-dues-at-the-grace-period-deadline",
-        "source": "Inquirer Business Property",
-        "published_at": "2026-12-17T02:34:00.000Z"
-      },
-      {
-        "id": "dbfe601cd21a",
-        "title": "Vista Land clears P3.17-B bond payment",
-        "url": "https://business.inquirer.net/626823/vista-land-clears-p3-17-b-bond-payment",
-        "source": "Inquirer Business Property",
-        "published_at": "2026-12-16T11:33:52.000Z"
-      },
-      {
-        "id": "a66869e263f7",
-        "title": "SEC cracks down on unauthorized lending app InstaPondo over 290% monthly interest rate",
-        "url": "https://mb.com.ph/2026/12/15/sec-cracks-down-on-unauthorized-lending-app-instapondo-over-290-monthly-interest-rate",
-        "source": "Manila Bulletin Business Property JSON Fallback",
-        "published_at": "2026-12-15T16:08:00.000Z"
-      }
-    ],
-    "dominant_reason_codes": [
-      "policy_regulatory_move"
-    ],
-    "dominant_angle_signals": [
-      "developer workflow changing",
-      "enterprise adoption pressure rising",
-      "policy pressure building"
-    ],
-    "top_story_refs": [
-      "22fd4b5a2db3",
-      "dbfe601cd21a",
-      "a66869e263f7"
-    ]
-  },
-  {
-    "theme_id": "cybersecurity_resilience",
-    "theme_label": "cybersecurity and resilience",
-    "theme_summary": "cybersecurity and resilience is the shared editorial thread across 2 related stories. The strongest signal is transition friction emerging.",
+    "theme_id": "technology_investment",
+    "theme_label": "technology investment and startups",
+    "theme_summary": "technology investment and startups is the shared editorial thread across 2 related stories. The strongest signal is investment caution showing.",
     "story_count": 2,
     "cluster_ids": [],
     "story_ids": [
-      "9c7b8dfb889a",
-      "11ee014e94e0"
+      "6a0be507dc29",
+      "f89daefe2413"
     ],
     "associated_stories": [
       {
-        "id": "9c7b8dfb889a",
-        "title": "PhilRatings, PDEx verify Vista Land bond payment",
-        "url": "https://business.inquirer.net/626791/philratings-pdex-verify-vista-land-bond-payment",
-        "source": "Inquirer Business Property",
-        "published_at": "2026-12-15T23:24:48.000Z"
+        "id": "6a0be507dc29",
+        "title": "Hopes high on Central Luzon's emergence as major manufacturing hub",
+        "url": "https://www.philstar.com/business/2026/12/23/2578673/hopes-high-central-luzons-emergence-major-manufacturing-hub",
+        "source": "Philippine Star Property",
+        "published_at": "2026-12-23T00:00:00.000Z"
       },
       {
-        "id": "11ee014e94e0",
-        "title": "Vista Land dodges default on day five, but faces ₱8.2 billion test next",
-        "url": "https://mb.com.ph/2026/12/16/vista-land-dodges-default-on-day-five-but-faces-82-billion-test-next",
-        "source": "Manila Bulletin Business Property JSON Fallback",
-        "published_at": "2026-12-16T13:23:00.000Z"
+        "id": "f89daefe2413",
+        "title": "DA eyes World Bank funds for ₱700-million tramlines to cut spoilage",
+        "url": "https://mb.com.ph/article/10949536/business/trade-industry/da-eyes-world-bank-funds-for-700-million-tramlines-to-cut-spoilage",
+        "source": "Manila Bulletin Business Property",
+        "published_at": "2026-12-22T09:32:00.000Z"
       }
     ],
     "dominant_reason_codes": [
+      "market_signal",
       "policy_regulatory_move"
     ],
     "dominant_angle_signals": [
-      "transition friction emerging",
+      "investment caution showing",
+      "supply risk rising",
       "local operators exposed"
     ],
     "top_story_refs": [
-      "9c7b8dfb889a",
-      "11ee014e94e0"
+      "6a0be507dc29",
+      "f89daefe2413"
     ]
   }
 ]
